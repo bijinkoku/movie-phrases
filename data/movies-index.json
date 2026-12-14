@@ -1,0 +1,80 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "nameJa": "英語",
+      "nameNative": "English",
+      "flag": "🇺🇸",
+      "tier": 1,
+      "speechLang": "en-US"
+    }
+  ],
+  "movies": [
+    {
+      "id": "the-shawshank-redemption",
+      "lang": "en",
+      "region": "US",
+      "tier": 1,
+      "status": "published",
+      "titleJa": "ショーシャンクの空に",
+      "titleOriginal": "The Shawshank Redemption",
+      "year": 1994,
+      "genre": ["ヒューマンドラマ", "希望・友情"],
+      "level": "初中級〜中級",
+      "phraseCount": 80,
+      "duration": "約25分",
+      "tagline": "絶望の中で希望を語り、静かな覚悟を伝える実用英語80選",
+      "themeColor": "#1e3a5f",
+      "accentColor": "#f59e0b",
+      "bgGradient": ["#09111f", "#1e3a5f"],
+      "coverImage": "",
+      "motifIcon": "🌧️",
+      "dataPath": "data/en/the-shawshank-redemption.json",
+      "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%AF%E3%81%AE%E7%A9%BA%E3%81%AB+Prime+Video"
+    },
+    {
+      "id": "pulp-fiction",
+      "lang": "en",
+      "region": "US",
+      "tier": 1,
+      "status": "published",
+      "titleJa": "パルプ・フィクション",
+      "titleOriginal": "Pulp Fiction",
+      "year": 1994,
+      "genre": ["会話劇", "クライムコメディ"],
+      "level": "中級〜中上級",
+      "phraseCount": 80,
+      "duration": "約25分",
+      "tagline": "ネイティブの雑談・ツッコミ・相槌がそのまま使えるリアル会話80選",
+      "themeColor": "#eab308",
+      "accentColor": "#ef4444",
+      "bgGradient": ["#141418", "#3a2410"],
+      "coverImage": "",
+      "motifIcon": "🥤",
+      "dataPath": "data/en/pulp-fiction.json",
+      "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%AB%E3%83%97%E3%83%BB%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+Prime+Video"
+    },
+    {
+      "id": "the-sixth-sense",
+      "lang": "en",
+      "region": "US",
+      "tier": 1,
+      "status": "published",
+      "titleJa": "シックス・センス",
+      "titleOriginal": "The Sixth Sense",
+      "year": 1999,
+      "genre": ["サスペンス", "心理ドラマ"],
+      "level": "初中級〜中級",
+      "phraseCount": 80,
+      "duration": "約25分",
+      "tagline": "静かな会話に宿る、心の違和感と本音を伝える英語80選",
+      "themeColor": "#991b1b",
+      "accentColor": "#e2e8f0",
+      "bgGradient": ["#0b0d12", "#2b1015"],
+      "coverImage": "",
+      "motifIcon": "🚪",
+      "dataPath": "data/en/the-sixth-sense.json",
+      "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%B9+Prime+Video"
+    }
+  ]
+}

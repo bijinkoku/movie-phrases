@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>作品別フレーズ聞き流し｜Movie Phrases</title>
+  <meta name="description" content="映画の名場面に登場する日常で使える実用フレーズ80選。Part 1（日英聞き流し）とPart 2（原語のみ復習）の2部構成で学習できます。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">🎬</span>
+        <span class="brand-text">
+          <strong>Movie Phrases</strong>
+          <small>映画で覚える実用フレーズ聞き流し</small>
+        </span>
+      </a>
+      <nav class="header-nav">
+        <a href="index.html">← 作品一覧へ戻る</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="movie-hero" class="movie-hero">
+      <div class="container movie-hero-grid">
+        <div id="movie-cover" class="movie-cover-stage"></div>
+        <div class="movie-hero-meta">
+          <div id="movie-badges" class="meta-badges"></div>
+          <h1 id="movie-title-ja" class="movie-title-ja">読み込み中...</h1>
+          <p id="movie-title-original" class="movie-title-original"></p>
+          <p id="movie-description" class="movie-description"></p>
+          <div class="movie-actions">
+            <button id="hero-play-btn" class="btn btn-primary" type="button">▶ 連続聞き流し（原語のみ）</button>
+            <a id="watch-link" class="btn btn-outline" href="#" target="_blank" rel="noopener noreferrer">🎞️ Prime Videoで作品を観る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="player-bar-wrap">
+      <div class="container player-panel">
+        <div class="player-top">
+          <div class="player-controls">
+            <button id="play-toggle-btn" class="btn btn-primary" type="button">▶ 再生</button>
+            <button id="prev-btn" class="btn btn-ghost" type="button" aria-label="前のフレーズ">⏮</button>
+            <button id="next-btn" class="btn btn-ghost" type="button" aria-label="次のフレーズ">⏭</button>
+            <button id="stop-btn" class="btn btn-ghost" type="button">■ 停止</button>
+          </div>
+          <div class="player-modes">
+            <label class="mode-switch">
+              <span>モード</span>
+              <select id="play-mode-select">
+                <option value="part2" selected>原語のみ聞き流し（おすすめ・シャドーイング）</option>
+                <option value="part1">日英聞き流し（原語→日本語→原語×2）</option>
+              </select>
+            </label>
+            <label class="mode-switch">
+              <span>速度</span>
+              <select id="play-rate-select">
+                <option value="0.85">0.85x ゆっくり</option>
+                <option value="1.0" selected>1.0x 標準</option>
+                <option value="1.15">1.15x すこし速め</option>
+              </select>
+            </label>
+            <label class="mode-switch">
+              <span>音声</span>
+              <select id="voice-select" aria-label="読み上げ音声の選択">
+                <option value="">自動（標準）</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="now-playing">
+          <span id="now-playing-index" class="now-index">01 / 80</span>
+          <div class="now-text">
+            <strong id="now-playing-en">再生ボタンを押すと聞き流しが始まります</strong>
+            <small id="now-playing-ja">チャプターで絞り込んだ範囲だけを連続再生することもできます</small>
+          </div>
+        </div>
+
+        <div id="mp3-box" class="mp3-box" hidden>
+          <div class="mp3-box-head">
+            <div>
+              <p class="mp3-box-title">🎧 本番音質フル音源（自然な日本語＋英語・約25分）</p>
+              <p class="mp3-box-sub">Part 1（日英聞き流し）＋ Part 2（原語のみ復習）を1本に収録</p>
+            </div>
+            <a id="mp3-download-link" class="btn btn-outline btn-sm" href="#" download>⬇️ MP3保存</a>
+          </div>
+          <audio id="mp3-audio" controls preload="metadata"></audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div id="chapter-tabs" class="chapter-tabs" role="tablist" aria-label="チャプター絞り込み"></div>
+          <div class="search-tools">
+            <input id="phrase-search" type="search" placeholder="フレーズ・日本語・ニュアンスで検索..." aria-label="フレーズ検索" />
+            <button id="fav-filter-btn" class="btn btn-ghost" type="button" aria-pressed="false">★ お気に入りのみ</button>
+          </div>
+        </div>
+
+        <div id="phrase-stats" class="phrase-stats"></div>
+        <div id="phrase-list" class="phrase-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><a href="index.html">Movie Phrases</a> — 映画の名場面で覚える実用フレーズ聞き流し</p>
+      <p class="footer-note">※ブラウザ読み上げは端末の音声合成（Web Speech API）を使用しています。自然な日本語＋英語の通し聞き流しは本番音質MP3プレイヤーをご利用ください。</p>
+    </div>
+  </footer>
+
+  <!-- Floating Continuous Playback Bar (world-daily-app style) -->
+  <div id="floating-audio-bar" class="floating-audio-bar" hidden role="region" aria-label="連続聞き流しコントロール">
+    <div class="floating-audio-info">
+      <div class="floating-audio-status">
+        <span class="floating-audio-dot" aria-hidden="true"></span>
+        <span id="floating-audio-status">連続聞き流し中</span>
+      </div>
+      <div id="floating-audio-text" class="floating-audio-text"></div>
+    </div>
+    <div class="floating-audio-actions">
+      <button id="floating-prev-btn" type="button" class="floating-nav-btn" aria-label="前のフレーズ">⏮</button>
+      <button id="floating-next-btn" type="button" class="floating-nav-btn" aria-label="次のフレーズ">⏭</button>
+      <button id="floating-stop-btn" type="button" class="floating-stop-btn" aria-label="連続聞き流しを停止">■ 停止</button>
+    </div>
+  </div>
+
+  <script src="js/movie.js"></script>
+</body>
+</html>

@@ -7,16 +7,22 @@
     "titleJa": "パルプ・フィクション",
     "titleOriginal": "Pulp Fiction",
     "year": 1994,
-    "genre": ["会話劇", "クライムコメディ"],
+    "genre": [
+      "会話劇",
+      "クライムコメディ"
+    ],
     "level": "中級〜中上級",
     "tagline": "ネイティブの雑談・ツッコミ・相槌がそのまま使えるリアル会話80選",
     "description": "ダイナーでの脱力した雑談、キレのあるツッコミ、気まずい沈黙の切り抜け方から、予想外のトラブルをクールに片づける即断フレーズまで。『パルプ・フィクション』ならではの小気味よい会話劇のリズムで、ネイティブのリアルな掛け合い80選を身につけます。",
     "themeColor": "#eab308",
     "accentColor": "#ef4444",
-    "bgGradient": ["#141418", "#3a2410"],
+    "bgGradient": [
+      "#141418",
+      "#3a2410"
+    ],
     "motifIcon": "🥤",
     "homageThumbnail": {
-      "status": "queued",
+      "status": "ready",
       "motif": "レトロなアメリカンダイナーの赤いネオンとチェック柄の床、カウンターに置かれたミルクシェイクと黄色い光",
       "coverPath": "assets/covers/en-pulp-fiction.png"
     },
@@ -87,7 +93,10 @@
       "pronunciationTip": "フォゲリッ イッツ トゥー リスキー（Forget it はひと息でつなぐ）",
       "nuance": "相手の無茶な提案をバッサリ却下するときの定番。雑談の冗談から仕事の計画まで幅広く使える。",
       "casual": 3,
-      "alt": ["No way, too risky.", "Skip it, it's not worth the risk."]
+      "alt": [
+        "No way, too risky.",
+        "Skip it, it's not worth the risk."
+      ]
     },
     {
       "id": "pf-02",
@@ -98,7 +107,10 @@
       "pronunciationTip": "ユー オールウェイズ セイ ザット（always に強勢）",
       "nuance": "お決まりの口癖や言い訳に軽くツッコミを入れるときの自然なひとこと。親しい間柄のテンポが出る。",
       "casual": 3,
-      "alt": ["You say that every time.", "Here you go again."]
+      "alt": [
+        "You say that every time.",
+        "Here you go again."
+      ]
     },
     {
       "id": "pf-03",
@@ -109,7 +121,10 @@
       "pronunciationTip": "アイム シリアス ディス タイム（this time をはっきり）",
       "nuance": "いつも冗談ばかり言っている人が「今回は本当だよ」と念押しする定番表現。",
       "casual": 2,
-      "alt": ["I mean it this time.", "No, really, I'm not kidding."]
+      "alt": [
+        "I mean it this time.",
+        "No, really, I'm not kidding."
+      ]
     },
     {
       "id": "pf-04",
@@ -120,7 +135,10 @@
       "pronunciationTip": "ホールドン レミ フィニッシュ（let me は軽くレミ）",
       "nuance": "会話の途中で遮られたときに、自分の話を続けるための超実用フレーズ。議論や会議でも大活躍。",
       "casual": 2,
-      "alt": ["Wait, hear me out.", "Let me finish my point."]
+      "alt": [
+        "Wait, hear me out.",
+        "Let me finish my point."
+      ]
     },
     {
       "id": "pf-05",
@@ -131,7 +149,10 @@
       "pronunciationTip": "ザット メイクス ノウ センス アトール（at all はつなげてアトール）",
       "nuance": "相手の理屈がおかしいときにサラッと返す定番のツッコミ。感情的になりすぎず使える。",
       "casual": 2,
-      "alt": ["That doesn't make any sense.", "I don't follow your logic."]
+      "alt": [
+        "That doesn't make any sense.",
+        "I don't follow your logic."
+      ]
     },
     {
       "id": "pf-06",
@@ -142,7 +163,10 @@
       "pronunciationTip": "シンク アバウリッ フォラ セカンド（about it と for a が連結）",
       "nuance": "自分の説を熱弁するときに相手を引き込む前置き。ダイナーの雑談の王道リズム。",
       "casual": 3,
-      "alt": ["Just think about it.", "Stop and think for a minute."]
+      "alt": [
+        "Just think about it.",
+        "Stop and think for a minute."
+      ]
     },
     {
       "id": "pf-07",
@@ -153,7 +177,10 @@
       "pronunciationTip": "ユーヴ ガラ ポイント ゼア（got a は軽くガラ）",
       "nuance": "相手の意見に「たしかにね」と納得したときの大人な返し。会話が一気にこなれる。",
       "casual": 2,
-      "alt": ["Fair point.", "That's actually a good point."]
+      "alt": [
+        "Fair point.",
+        "That's actually a good point."
+      ]
     },
     {
       "id": "pf-08",
@@ -164,7 +191,10 @@
       "pronunciationTip": "キャナイ ゲラ リーフィル ヒア（Can I get a を滑らかに）",
       "nuance": "アメリカンダイナーやカフェでコーヒーのおかわりを頼むときの鉄板表現。旅行でもそのまま使える。",
       "casual": 2,
-      "alt": ["Could I get a top-up?", "More coffee, please?"]
+      "alt": [
+        "Could I get a top-up?",
+        "More coffee, please?"
+      ]
     },
     {
       "id": "pf-09",
@@ -175,7 +205,10 @@
       "pronunciationTip": "ザッツ ビサイド ザ ポイント（beside の d は軽め）",
       "nuance": "議論が脱線したときに軌道修正するスマートなひとこと。日常でもビジネスでも重宝する。",
       "casual": 2,
-      "alt": ["That's not the point.", "You're missing the point."]
+      "alt": [
+        "That's not the point.",
+        "You're missing the point."
+      ]
     },
     {
       "id": "pf-10",
@@ -186,7 +219,10 @@
       "pronunciationTip": "ドント イーヴン ゲッミー スターティッド（get me は短く）",
       "nuance": "文句や語りたいことが山ほどある話題を振られたときの、ネイティブらしいユーモラスな返し。",
       "casual": 3,
-      "alt": ["Don't get me going on that.", "We'd be here all day."]
+      "alt": [
+        "Don't get me going on that.",
+        "We'd be here all day."
+      ]
     },
     {
       "id": "pf-11",
@@ -197,7 +233,10 @@
       "pronunciationTip": "イッツ ザ リトル ディファレンシズ（little に強勢）",
       "nuance": "海外旅行や異文化体験を語るときに、細かな違いの面白さを一言でまとめる名表現。",
       "casual": 2,
-      "alt": ["It's all in the small details.", "The tiny differences stand out."]
+      "alt": [
+        "It's all in the small details.",
+        "The tiny differences stand out."
+      ]
     },
     {
       "id": "pf-12",
@@ -208,7 +247,10 @@
       "pronunciationTip": "ワッドゥ ゼイ コーリッ ゼア（call it がつながる）",
       "nuance": "外国や地域ごとの呼び方の違いを尋ねるときの超自然な疑問文。雑談がぐっと広がる。",
       "casual": 2,
-      "alt": ["How do they refer to it?", "What's it called over there?"]
+      "alt": [
+        "How do they refer to it?",
+        "What's it called over there?"
+      ]
     },
     {
       "id": "pf-13",
@@ -219,7 +261,10 @@
       "pronunciationTip": "ゼイ ユーズ ザ メトリック システム（metric に強勢）",
       "nuance": "アメリカとヨーロッパ・日本の単位の違いを説明するときの定番フレーズ。海外との会話で頻出。",
       "casual": 2,
-      "alt": ["Everything's in metric over there.", "They don't use pounds or inches."]
+      "alt": [
+        "Everything's in metric over there.",
+        "They don't use pounds or inches."
+      ]
     },
     {
       "id": "pf-14",
@@ -230,7 +275,10 @@
       "pronunciationTip": "ユー ウドゥント ビリーヴ ワッゼイ プット オン イット",
       "nuance": "食文化の違いや驚きのエピソードを切り出すときの最高のつかみフレーズ。",
       "casual": 3,
-      "alt": ["Wait till you hear what they eat it with.", "You'll never guess what they put on it."]
+      "alt": [
+        "Wait till you hear what they eat it with.",
+        "You'll never guess what they put on it."
+      ]
     },
     {
       "id": "pf-15",
@@ -241,7 +289,10 @@
       "pronunciationTip": "アイヴ シーン ネム ドゥ イット（them が弱くネムに）",
       "nuance": "相手が疑っているときに「本当だよ、この目で見たんだ」と裏付けを添える自然な言い方。",
       "casual": 3,
-      "alt": ["I saw it with my own eyes.", "No joke, I watched them do it."]
+      "alt": [
+        "I saw it with my own eyes.",
+        "No joke, I watched them do it."
+      ]
     },
     {
       "id": "pf-16",
@@ -252,7 +303,10 @@
       "pronunciationTip": "セイム スィング ディファレント ネイム（2拍のリズムで）",
       "nuance": "文化や会社による呼び方の違いをスパッと説明する便利な対比フレーズ。",
       "casual": 2,
-      "alt": ["It's basically the same thing.", "Different label, same stuff."]
+      "alt": [
+        "It's basically the same thing.",
+        "Different label, same stuff."
+      ]
     },
     {
       "id": "pf-17",
@@ -263,7 +317,10 @@
       "pronunciationTip": "ザット アクチュアリー サウンズ プリティ グッド",
       "nuance": "最初は変だと思った食べ物やアイデアに「案外いいかも」と態度を変えるリアルな反応。",
       "casual": 2,
-      "alt": ["I'd actually try that.", "Not gonna lie, that sounds good."]
+      "alt": [
+        "I'd actually try that.",
+        "Not gonna lie, that sounds good."
+      ]
     },
     {
       "id": "pf-18",
@@ -274,7 +331,10 @@
       "pronunciationTip": "ハヴュ エヴァー ビン オーヴァー ゼア（Have you が縮む）",
       "nuance": "外国や別の都市の話題になったときに、相手の経験を気軽に聞く自然な質問。",
       "casual": 2,
-      "alt": ["Ever been there yourself?", "Have you traveled there before?"]
+      "alt": [
+        "Ever been there yourself?",
+        "Have you traveled there before?"
+      ]
     },
     {
       "id": "pf-19",
@@ -285,7 +345,10 @@
       "pronunciationTip": "イッツ ア ホウル ディファレント ヴァイブ",
       "nuance": "街や店の空気感の違いを一言で表す現代的なネイティブ表現。vibe は超頻出ワード。",
       "casual": 3,
-      "alt": ["It feels like another world.", "The energy there is totally different."]
+      "alt": [
+        "It feels like another world.",
+        "The energy there is totally different."
+      ]
     },
     {
       "id": "pf-20",
@@ -296,7 +359,10 @@
       "pronunciationTip": "ユーヴ ガラ トライ イット サムタイム（got to がガラに）",
       "nuance": "グルメやスポットをおすすめするときの定番。熱量がありつつ押しつけがましくない。",
       "casual": 2,
-      "alt": ["You really need to try it.", "Definitely give it a shot."]
+      "alt": [
+        "You really need to try it.",
+        "Definitely give it a shot."
+      ]
     },
     {
       "id": "pf-21",
@@ -307,7 +373,10 @@
       "pronunciationTip": "アー ユー キディン ミー（kidding の g はほぼ落とす）",
       "nuance": "驚き・呆れ・ツッコミの万能リアクション。声のトーン次第で笑いにも怒りにもなる。",
       "casual": 3,
-      "alt": ["You've got to be kidding.", "No way, seriously?"]
+      "alt": [
+        "You've got to be kidding.",
+        "No way, seriously?"
+      ]
     },
     {
       "id": "pf-22",
@@ -318,7 +387,10 @@
       "pronunciationTip": "セイ ワット（語尾を上げて驚きのニュアンス）",
       "nuance": "聞き取れなかったというより「今なんて言った!?」と耳を疑うときのカジュアルな返し。",
       "casual": 3,
-      "alt": ["Wait, what did you just say?", "Come again?"]
+      "alt": [
+        "Wait, what did you just say?",
+        "Come again?"
+      ]
     },
     {
       "id": "pf-23",
@@ -329,7 +401,10 @@
       "pronunciationTip": "ノウ ウェイ ザット ハプンド（No way に強い抑揚）",
       "nuance": "相手の武勇伝や信じがたい話に半信半疑でツッコむときの定番表現。",
       "casual": 3,
-      "alt": ["I don't buy that for a second.", "There's no way that's true."]
+      "alt": [
+        "I don't buy that for a second.",
+        "There's no way that's true."
+      ]
     },
     {
       "id": "pf-24",
@@ -340,7 +415,10 @@
       "pronunciationTip": "ザッツ ナッ イーヴン クロウス（not even がなめらかに）",
       "nuance": "相手のたとえ話や推測が大きく外れているときに、テンポよく否定するひとこと。",
       "casual": 3,
-      "alt": ["Not even in the same ballpark.", "You're way off."]
+      "alt": [
+        "Not even in the same ballpark.",
+        "You're way off."
+      ]
     },
     {
       "id": "pf-25",
@@ -351,7 +429,10 @@
       "pronunciationTip": "ウェイラ ミニッ バックアップ（Wait a がウェイラに）",
       "nuance": "相手がサラッと重要なことを言ったときに「待った！」と話を巻き戻すリアルな会話表現。",
       "casual": 3,
-      "alt": ["Hold everything, rewind.", "Wait, go back to that part."]
+      "alt": [
+        "Hold everything, rewind.",
+        "Wait, go back to that part."
+      ]
     },
     {
       "id": "pf-26",
@@ -362,7 +443,10 @@
       "pronunciationTip": "ユア メイキン ディス アップ（this up がつながる）",
       "nuance": "嘘っぽいエピソードを聞いたときの軽いツッコミ。冗談めかして笑う場面でもよく使う。",
       "casual": 3,
-      "alt": ["No way, you're bluffing.", "Stop messing with me."]
+      "alt": [
+        "No way, you're bluffing.",
+        "Stop messing with me."
+      ]
     },
     {
       "id": "pf-27",
@@ -373,7 +457,10 @@
       "pronunciationTip": "ナウ ユア トーキン（Now に強勢を置く）",
       "nuance": "相手の提案にグッと乗ったときのゴキゲンな相槌。食事や遊びの相談で抜群に映える。",
       "casual": 3,
-      "alt": ["That's what I'm talking about.", "I like the sound of that."]
+      "alt": [
+        "That's what I'm talking about.",
+        "I like the sound of that."
+      ]
     },
     {
       "id": "pf-28",
@@ -384,7 +471,10 @@
       "pronunciationTip": "アイル ギヴ ユー ザット（give you が軽くつながる）",
       "nuance": "議論の中で相手の言い分の一部を「まあ、たしかにね」と渋々でも認めるこなれた返し。",
       "casual": 2,
-      "alt": ["Fair enough, I'll admit that.", "Okay, you win that one."]
+      "alt": [
+        "Fair enough, I'll admit that.",
+        "Okay, you win that one."
+      ]
     },
     {
       "id": "pf-29",
@@ -395,7 +485,10 @@
       "pronunciationTip": "チェッカウッ ザ ビッグ ブレイン オン ユー",
       "nuance": "相手が冴えたことを言ったときに、ちょっとした皮肉や感心を込めて茶化す映画的なユーモア表現。",
       "casual": 3,
-      "alt": ["Look at you, Mr. Smarty-pants.", "Somebody's been doing their homework."]
+      "alt": [
+        "Look at you, Mr. Smarty-pants.",
+        "Somebody's been doing their homework."
+      ]
     },
     {
       "id": "pf-30",
@@ -406,7 +499,10 @@
       "pronunciationTip": "テルミー アバウリッ（about it を一息で）",
       "nuance": "文字通り「教えて」ではなく「いや本当にそうだよね！」と強く共感するときの超定番相槌。",
       "casual": 3,
-      "alt": ["You're telling me.", "I know exactly what you mean."]
+      "alt": [
+        "You're telling me.",
+        "I know exactly what you mean."
+      ]
     },
     {
       "id": "pf-31",
@@ -417,7 +513,10 @@
       "pronunciationTip": "ドンチュ ヘイト ザット（Don't you がドンチュ）",
       "nuance": "ちょっとした気まずさや日常のあるあるを共有して、相手との距離を縮める絶妙な問いかけ。",
       "casual": 2,
-      "alt": ["Isn't that the worst?", "Doesn't that bug you too?"]
+      "alt": [
+        "Isn't that the worst?",
+        "Doesn't that bug you too?"
+      ]
     },
     {
       "id": "pf-32",
@@ -428,7 +527,10 @@
       "pronunciationTip": "ワイ ドゥ ウィ ハフトゥ フィル エヴリ サイレンス",
       "nuance": "気まずい沈黙をあえて話題にしてしまう、知的でちょっと色気のある会話フレーズ。",
       "casual": 2,
-      "alt": ["Silence doesn't have to be awkward.", "We don't always have to keep talking."]
+      "alt": [
+        "Silence doesn't have to be awkward.",
+        "We don't always have to keep talking."
+      ]
     },
     {
       "id": "pf-33",
@@ -439,7 +541,10 @@
       "pronunciationTip": "ディス プレイス ハザ クール ヴァイブ",
       "nuance": "レストランやバーに入って最初のひと言に最適。相手との空気を自然に温められる。",
       "casual": 2,
-      "alt": ["I really like this spot.", "What a great atmosphere."]
+      "alt": [
+        "I really like this spot.",
+        "What a great atmosphere."
+      ]
     },
     {
       "id": "pf-34",
@@ -450,7 +555,10 @@
       "pronunciationTip": "マインディファイ テイカ シップ（Mind if I が滑らかにつながる）",
       "nuance": "相手のドリンクをちょっと味見したいときのスマートな頼み方。take a bite なら食べ物にも使える。",
       "casual": 2,
-      "alt": ["Can I try a sip of that?", "Let me taste that."]
+      "alt": [
+        "Can I try a sip of that?",
+        "Let me taste that."
+      ]
     },
     {
       "id": "pf-35",
@@ -461,7 +569,10 @@
       "pronunciationTip": "ザッツァ プリティ グッド ミルクシェイク",
       "nuance": "最初は値段に文句を言いつつ、飲んでみて素直に認める名場面風のリアルな感想フレーズ。",
       "casual": 2,
-      "alt": ["Okay, that's actually really good.", "Worth every penny."]
+      "alt": [
+        "Okay, that's actually really good.",
+        "Worth every penny."
+      ]
     },
     {
       "id": "pf-36",
@@ -472,7 +583,10 @@
       "pronunciationTip": "アイル ビー ライッ バック（right の t は軽く止める）",
       "nuance": "化粧室や電話でちょっと席を外すときの鉄板表現。どんな場面でも自然に使える。",
       "casual": 2,
-      "alt": ["Give me a second.", "Back in a minute."]
+      "alt": [
+        "Give me a second.",
+        "Back in a minute."
+      ]
     },
     {
       "id": "pf-37",
@@ -483,7 +597,10 @@
       "pronunciationTip": "ドゥ ユー フィール ライク ダンシン",
       "nuance": "feel like -ing で「〜したい気分？」と軽く誘う表現。eating / walking など何にでも応用できる。",
       "casual": 2,
-      "alt": ["Wanna hit the dance floor?", "Up for a dance?"]
+      "alt": [
+        "Wanna hit the dance floor?",
+        "Up for a dance?"
+      ]
     },
     {
       "id": "pf-38",
@@ -494,7 +611,10 @@
       "pronunciationTip": "レッツ ジャスト キーピッ シンプル（keep it がキーピッ）",
       "nuance": "考えすぎず気楽に楽しもう、あるいは仕事で話を整理しようというときの万能フレーズ。",
       "casual": 2,
-      "alt": ["No need to overthink it.", "Let's keep things easy."]
+      "alt": [
+        "No need to overthink it.",
+        "Let's keep things easy."
+      ]
     },
     {
       "id": "pf-39",
@@ -505,7 +625,10 @@
       "pronunciationTip": "アイ ハダ リアリー グレイッ タイム（had a がハダ）",
       "nuance": "食事やデートの別れ際にさらっと伝える定番の感謝。心がこもっていて重くなりすぎない。",
       "casual": 2,
-      "alt": ["Tonight was a blast.", "Thanks for a great evening."]
+      "alt": [
+        "Tonight was a blast.",
+        "Thanks for a great evening."
+      ]
     },
     {
       "id": "pf-40",
@@ -516,7 +639,10 @@
       "pronunciationTip": "レッツ キープ ディス ビトゥイーン アス",
       "nuance": "秘密を共有して小さな共犯関係を結ぶときの定番表現。日常の相談事でもよく使われる。",
       "casual": 2,
-      "alt": ["This stays between you and me.", "Don't mention this to anyone."]
+      "alt": [
+        "This stays between you and me.",
+        "Don't mention this to anyone."
+      ]
     },
     {
       "id": "pf-41",
@@ -527,7 +653,10 @@
       "pronunciationTip": "プレイ イッ クール（it の t は止めて短く）",
       "nuance": "緊張する場面やピンチの直前に「落ち着いてクールに振る舞え」と自分に言い聞かせる名表現。",
       "casual": 3,
-      "alt": ["Keep your cool.", "Act natural."]
+      "alt": [
+        "Keep your cool.",
+        "Act natural."
+      ]
     },
     {
       "id": "pf-42",
@@ -538,7 +667,10 @@
       "pronunciationTip": "ドント プッシュ ユア ラック（push と luck に強勢）",
       "nuance": "うまくいっているときに欲張りすぎる相手へ釘を刺す、映画でも日常でも定番のひとこと。",
       "casual": 3,
-      "alt": ["Quit while you're ahead.", "Don't test your luck."]
+      "alt": [
+        "Quit while you're ahead.",
+        "Don't test your luck."
+      ]
     },
     {
       "id": "pf-43",
@@ -549,7 +681,10 @@
       "pronunciationTip": "ザッツァ ボウルド ムーヴ（bold に強勢）",
       "nuance": "相手の思い切った行動に感心しつつ、少し面白がるニュアンスのクールなコメント。",
       "casual": 2,
-      "alt": ["Gutsy move.", "You've got nerve."]
+      "alt": [
+        "Gutsy move.",
+        "You've got nerve."
+      ]
     },
     {
       "id": "pf-44",
@@ -560,7 +695,10 @@
       "pronunciationTip": "ナッ マイ プロブレム（Not の t は軽く止める）",
       "nuance": "面倒ごとをサラッと受け流すドライな切り返し。冗談っぽく言うとユーモアになる。",
       "casual": 3,
-      "alt": ["That's on you.", "Don't look at me."]
+      "alt": [
+        "That's on you.",
+        "Don't look at me."
+      ]
     },
     {
       "id": "pf-45",
@@ -571,7 +709,10 @@
       "pronunciationTip": "ユー ルック ライク ユーヴ シーナ ゴウスト",
       "nuance": "真っ青になって驚いている相手を軽くからかうときの定番イディオム。",
       "casual": 2,
-      "alt": ["What's got you so spooked?", "You're pale as a sheet."]
+      "alt": [
+        "What's got you so spooked?",
+        "You're pale as a sheet."
+      ]
     },
     {
       "id": "pf-46",
@@ -582,7 +723,10 @@
       "pronunciationTip": "リラックス アイヴ ガリッ カヴァード（got it がガリッ）",
       "nuance": "不安がる相手を余裕のトーンで安心させる頼もしいひとこと。仕事でもよく使える。",
       "casual": 2,
-      "alt": ["Don't sweat it, I got this.", "Consider it handled."]
+      "alt": [
+        "Don't sweat it, I got this.",
+        "Consider it handled."
+      ]
     },
     {
       "id": "pf-47",
@@ -593,7 +737,10 @@
       "pronunciationTip": "イージアー セッド ザン ダン（リズムよくひと息で）",
       "nuance": "理想論を言われたときにニヤッと返す、英語圏の超定番フレーズ。",
       "casual": 2,
-      "alt": ["Sounds easy on paper.", "If only it were that simple."]
+      "alt": [
+        "Sounds easy on paper.",
+        "If only it were that simple."
+      ]
     },
     {
       "id": "pf-48",
@@ -604,7 +751,10 @@
       "pronunciationTip": "ウォッチ ユア トウン（tone をはっきり落とす）",
       "nuance": "相手の生意気な態度を静かに牽制するときのクールなひとこと。",
       "casual": 2,
-      "alt": ["Easy with the attitude.", "Mind how you talk to me."]
+      "alt": [
+        "Easy with the attitude.",
+        "Mind how you talk to me."
+      ]
     },
     {
       "id": "pf-49",
@@ -615,7 +765,10 @@
       "pronunciationTip": "アイム ナッ バイイン イット（buying it がつながる）",
       "nuance": "buy＝「信じる」の口語用法。怪しい言い訳をクールに見抜くときに抜群にかっこいい。",
       "casual": 3,
-      "alt": ["Nice try, I don't buy it.", "Yeah, right."]
+      "alt": [
+        "Nice try, I don't buy it.",
+        "Yeah, right."
+      ]
     },
     {
       "id": "pf-50",
@@ -626,7 +779,10 @@
       "pronunciationTip": "ウィア クール ライッ（right の語尾を上げる）",
       "nuance": "ちょっとした衝突や誤解のあとに「もう大丈夫だよな？」と確認するネイティブの定番。",
       "casual": 3,
-      "alt": ["We're good, right?", "No hard feelings?"]
+      "alt": [
+        "We're good, right?",
+        "No hard feelings?"
+      ]
     },
     {
       "id": "pf-51",
@@ -637,7 +793,10 @@
       "pronunciationTip": "ワッ ジャスト ハプンド（What の t は軽く止める）",
       "nuance": "予想外のハプニングが起きた瞬間のとっさの反応。驚きから呆然まで幅広く使える。",
       "casual": 3,
-      "alt": ["Wait, what happened?", "Did that really just happen?"]
+      "alt": [
+        "Wait, what happened?",
+        "Did that really just happen?"
+      ]
     },
     {
       "id": "pf-52",
@@ -648,7 +807,10 @@
       "pronunciationTip": "ウィヴ ガラ シリアス シチュエイション ヒア",
       "nuance": "深刻なトラブルを周囲に伝えるときの映画的な定番フレーズ。ちょっとした緊急時にも。",
       "casual": 2,
-      "alt": ["We have a big problem.", "Things just went sideways."]
+      "alt": [
+        "We have a big problem.",
+        "Things just went sideways."
+      ]
     },
     {
       "id": "pf-53",
@@ -659,7 +821,10 @@
       "pronunciationTip": "ドント パニック ジャスト ブリーズ（breathe は濁る th）",
       "nuance": "焦りまくっている相手をその場で落ち着かせる短く力強いひとこと。",
       "casual": 2,
-      "alt": ["Take a breath, stay calm.", "Freaking out won't help."]
+      "alt": [
+        "Take a breath, stay calm.",
+        "Freaking out won't help."
+      ]
     },
     {
       "id": "pf-54",
@@ -670,7 +835,10 @@
       "pronunciationTip": "イッ ワザン アクシデント（was an がつながる）",
       "nuance": "うっかり大失敗してしまったときの切実な弁明。日常のミスから大事件まで使える。",
       "casual": 2,
-      "alt": ["I didn't mean to!", "It happened by mistake!"]
+      "alt": [
+        "I didn't mean to!",
+        "It happened by mistake!"
+      ]
     },
     {
       "id": "pf-55",
@@ -681,7 +849,10 @@
       "pronunciationTip": "ゲロフ ザ メイン ロウド（Get off がゲロフ）",
       "nuance": "ドライブ中や緊急時に進路変更を指示する短い命令表現。道の案内でも応用できる。",
       "casual": 3,
-      "alt": ["Take a side street!", "Pull over right now!"]
+      "alt": [
+        "Take a side street!",
+        "Pull over right now!"
+      ]
     },
     {
       "id": "pf-56",
@@ -692,7 +863,10 @@
       "pronunciationTip": "ウィ キャンッ ステイ ヒア（can't の t は軽く止める）",
       "nuance": "その場をすぐ離れるべきだと判断したときの緊迫したひと言。",
       "casual": 2,
-      "alt": ["We need to get out of here.", "Let's move, now."]
+      "alt": [
+        "We need to get out of here.",
+        "Let's move, now."
+      ]
     },
     {
       "id": "pf-57",
@@ -703,7 +877,10 @@
       "pronunciationTip": "フー キャン ウィ コール ライッ ナウ",
       "nuance": "困ったときに頼れる人を探す緊迫の質問。トラブル対応のリアルなやり取りに役立つ。",
       "casual": 2,
-      "alt": ["Who do we call for help?", "Is there anyone nearby?"]
+      "alt": [
+        "Who do we call for help?",
+        "Is there anyone nearby?"
+      ]
     },
     {
       "id": "pf-58",
@@ -714,7 +891,10 @@
       "pronunciationTip": "ストップ ブレイミン ミー（blaming の g は弱め）",
       "nuance": "ピンチのときに責任のなすりつけ合いになるリアルな会話フレーズ。",
       "casual": 3,
-      "alt": ["Don't put this on me!", "This isn't my fault!"]
+      "alt": [
+        "Don't put this on me!",
+        "This isn't my fault!"
+      ]
     },
     {
       "id": "pf-59",
@@ -725,7 +905,10 @@
       "pronunciationTip": "ザッツ ナッ ヘルピン（not は短く強めに）",
       "nuance": "文句や余計な口出しをしてくる相手をピシャリと制するときの超実用フレーズ。",
       "casual": 2,
-      "alt": ["You're not helping.", "That doesn't solve anything."]
+      "alt": [
+        "You're not helping.",
+        "That doesn't solve anything."
+      ]
     },
     {
       "id": "pf-60",
@@ -736,7 +919,10 @@
       "pronunciationTip": "ジャスト ギミ トゥー ミニッツ（give me はギミ）",
       "nuance": "頭を整理して解決策を出すために、短い猶予を求めるリアルなひとこと。",
       "casual": 2,
-      "alt": ["Give me a couple of minutes.", "Hang on, I'm thinking."]
+      "alt": [
+        "Give me a couple of minutes.",
+        "Hang on, I'm thinking."
+      ]
     },
     {
       "id": "pf-61",
@@ -747,7 +933,10 @@
       "pronunciationTip": "アイ ソルヴ プロブレムズ（3語を落ち着いて区切る）",
       "nuance": "プロフェッショナルな仕事人が自己紹介するときの、無駄を削ぎ落としたカッコいい決め台詞。",
       "casual": 1,
-      "alt": ["I fix things.", "I'm here to handle this."]
+      "alt": [
+        "I fix things.",
+        "I'm here to handle this."
+      ]
     },
     {
       "id": "pf-62",
@@ -758,7 +947,10 @@
       "pronunciationTip": "レッツ ゲッ ストレイッ トゥ ザ ポイント",
       "nuance": "時間がないときに前置きを省いて本題へ入る、仕事でも超重宝するスマート表現。",
       "casual": 1,
-      "alt": ["Let's cut to the chase.", "Skip the small talk."]
+      "alt": [
+        "Let's cut to the chase.",
+        "Skip the small talk."
+      ]
     },
     {
       "id": "pf-63",
@@ -769,7 +961,10 @@
       "pronunciationTip": "ハウ マッチ タイム ドゥ ウィ ハヴ",
       "nuance": "段取りを組む前にまずタイムリミットを確認する、プロの基本質問。",
       "casual": 2,
-      "alt": ["What's our deadline?", "How long before they get back?"]
+      "alt": [
+        "What's our deadline?",
+        "How long before they get back?"
+      ]
     },
     {
       "id": "pf-64",
@@ -780,7 +975,10 @@
       "pronunciationTip": "ウォーク ミー スルー イッ ステップ バイ ステップ",
       "nuance": "状況を正確に把握したいときに使うビジネス・日常共通の超優秀フレーズ。",
       "casual": 2,
-      "alt": ["Start from the beginning.", "Give me the details."]
+      "alt": [
+        "Start from the beginning.",
+        "Give me the details."
+      ]
     },
     {
       "id": "pf-65",
@@ -791,7 +989,10 @@
       "pronunciationTip": "ヒアズ ザ プラン（短く歯切れよく）",
       "nuance": "全員の注目を集めて段取りを共有するときの合図。チーム作業でもそのまま使える。",
       "casual": 2,
-      "alt": ["Here's what we do.", "Listen up, here's the game plan."]
+      "alt": [
+        "Here's what we do.",
+        "Listen up, here's the game plan."
+      ]
     },
     {
       "id": "pf-66",
@@ -802,7 +1003,10 @@
       "pronunciationTip": "ドゥ イグザクトリー アズ アイ セイ",
       "nuance": "緊急時に迷いを断ち切って指示に従ってもらうときのキッパリした表現。",
       "casual": 2,
-      "alt": ["Follow my lead.", "Just do what I tell you."]
+      "alt": [
+        "Follow my lead.",
+        "Just do what I tell you."
+      ]
     },
     {
       "id": "pf-67",
@@ -813,7 +1017,10 @@
       "pronunciationTip": "ノウ タイム トゥ ウェイスト（time と waste に強勢）",
       "nuance": "テキパキ動き出すときの掛け声。主語を省くことでスピード感が出る。",
       "casual": 2,
-      "alt": ["Let's get moving.", "Clock's ticking."]
+      "alt": [
+        "Let's get moving.",
+        "Clock's ticking."
+      ]
     },
     {
       "id": "pf-68",
@@ -824,7 +1031,10 @@
       "pronunciationTip": "プリティ プリーズ ウィズ シュガー オン トップ",
       "nuance": "命令口調をやわらげて「ほら、丁寧にお願いしたから動いてくれ」とニヤッと促す英語独特の言い回し。",
       "casual": 3,
-      "alt": ["If you'd be so kind.", "Would you mind, please?"]
+      "alt": [
+        "If you'd be so kind.",
+        "Would you mind, please?"
+      ]
     },
     {
       "id": "pf-69",
@@ -835,7 +1045,10 @@
       "pronunciationTip": "ユー ガイズ ディダ ソリッド ジョブ（did a がディダ）",
       "nuance": "やり切った仲間をクールに労うひと言。solid は「しっかりした・確実な」という高評価ワード。",
       "casual": 2,
-      "alt": ["Nice work, both of you.", "Well done, guys."]
+      "alt": [
+        "Nice work, both of you.",
+        "Well done, guys."
+      ]
     },
     {
       "id": "pf-70",
@@ -846,7 +1059,10 @@
       "pronunciationTip": "レッツ ナッ セレブレイッ ジャスト イェット",
       "nuance": "一段落しても最後まで気を抜かないプロ意識を表す、仕事でも使える名フレーズ。",
       "casual": 2,
-      "alt": ["We're not out of the woods yet.", "Don't get ahead of ourselves."]
+      "alt": [
+        "We're not out of the woods yet.",
+        "Don't get ahead of ourselves."
+      ]
     },
     {
       "id": "pf-71",
@@ -857,7 +1073,10 @@
       "pronunciationTip": "ザット ワザ ミラクル（was a がワザ）",
       "nuance": "あり得ない幸運で九死に一生を得たとき、しみじみと噛みしめるシンプルな一言。",
       "casual": 2,
-      "alt": ["We got insanely lucky.", "I can't believe we pulled through."]
+      "alt": [
+        "We got insanely lucky.",
+        "I can't believe we pulled through."
+      ]
     },
     {
       "id": "pf-72",
@@ -868,7 +1087,10 @@
       "pronunciationTip": "コーリッ ワッチュ ウォント（call it と what you が連結）",
       "nuance": "「奇跡だ」「ただの偶然だ」と意見が割れたときに、相手の解釈に委ねるクールな表現。",
       "casual": 2,
-      "alt": ["Think whatever you want.", "Believe what you want to believe."]
+      "alt": [
+        "Think whatever you want.",
+        "Believe what you want to believe."
+      ]
     },
     {
       "id": "pf-73",
@@ -879,7 +1101,10 @@
       "pronunciationTip": "アイム ダン ウィズ ディス ライフ（done に強い決意）",
       "nuance": "これまでの習慣や環境からきっぱり卒業する決意を伝える表現。仕事や人間関係の区切りにも。",
       "casual": 2,
-      "alt": ["I'm walking away from all this.", "I've had enough of this."]
+      "alt": [
+        "I'm walking away from all this.",
+        "I've had enough of this."
+      ]
     },
     {
       "id": "pf-74",
@@ -890,7 +1115,10 @@
       "pronunciationTip": "イッツ タイム フォラ フレッシュ スタート",
       "nuance": "過去を引きずらず新しい章へ踏み出す前向きなフレーズ。転職や引っ越しにもぴったり。",
       "casual": 2,
-      "alt": ["Time to turn the page.", "I'm ready to start over."]
+      "alt": [
+        "Time to turn the page.",
+        "I'm ready to start over."
+      ]
     },
     {
       "id": "pf-75",
@@ -901,7 +1129,10 @@
       "pronunciationTip": "アイム トライイン リアル ハード トゥ ビー ナイス",
       "nuance": "怒りを抑えて冷静に対話しようとしているときに使う、ユーモアと迫力のある口語表現。",
       "casual": 3,
-      "alt": ["I'm really trying to stay calm here.", "Work with me here."]
+      "alt": [
+        "I'm really trying to stay calm here.",
+        "Work with me here."
+      ]
     },
     {
       "id": "pf-76",
@@ -912,7 +1143,10 @@
       "pronunciationTip": "レッツ セトル ディス ピースフリー",
       "nuance": "緊迫した交渉の場で、争わずに落としどころを探る大人のフレーズ。",
       "casual": 1,
-      "alt": ["Let's work this out calmly.", "Nobody needs to get hurt."]
+      "alt": [
+        "Let's work this out calmly.",
+        "Nobody needs to get hurt."
+      ]
     },
     {
       "id": "pf-77",
@@ -923,7 +1157,10 @@
       "pronunciationTip": "テイキッ アン ウォーカウェイ（Take it と walk away が連結）",
       "nuance": "相手に逃げ道と解決策を渡して、静かにその場を収める映画的なひとこと。",
       "casual": 2,
-      "alt": ["Take the deal and leave.", "Just walk away while you can."]
+      "alt": [
+        "Take the deal and leave.",
+        "Just walk away while you can."
+      ]
     },
     {
       "id": "pf-78",
@@ -934,7 +1171,10 @@
       "pronunciationTip": "アー ウィ クリア オン ザット（clear に強勢）",
       "nuance": "最終合意をビシッと確認するときの定番表現。ビジネス交渉でもそのまま使える。",
       "casual": 2,
-      "alt": ["Do we have a deal?", "We're on the same page, right?"]
+      "alt": [
+        "Do we have a deal?",
+        "We're on the same page, right?"
+      ]
     },
     {
       "id": "pf-79",
@@ -945,7 +1185,10 @@
       "pronunciationTip": "アイ シンク ウィア ダン ヒア（done を落ち着いて）",
       "nuance": "場を立ち去る前のスマートな締めのひとこと。クールな余韻が残る。",
       "casual": 2,
-      "alt": ["Our work here is done.", "Let's wrap this up and go."]
+      "alt": [
+        "Our work here is done.",
+        "Let's wrap this up and go."
+      ]
     },
     {
       "id": "pf-80",
@@ -956,7 +1199,10 @@
       "pronunciationTip": "レッツ ゲラウラ ヒア（get out of がゲラウラに連結）",
       "nuance": "物語の幕引きにも、店を出る日常シーンにも使える、ネイティブ最頻出の決めフレーズ。",
       "casual": 3,
-      "alt": ["Let's head out.", "Time to roll."]
+      "alt": [
+        "Let's head out.",
+        "Time to roll."
+      ]
     }
   ]
 }

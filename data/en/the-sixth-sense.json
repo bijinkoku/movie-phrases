@@ -7,16 +7,22 @@
     "titleJa": "シックス・センス",
     "titleOriginal": "The Sixth Sense",
     "year": 1999,
-    "genre": ["サスペンス", "心理ドラマ"],
+    "genre": [
+      "サスペンス",
+      "心理ドラマ"
+    ],
     "level": "初中級〜中級",
     "tagline": "静かな会話に宿る、心の違和感と本音を伝える英語80選",
     "description": "言い出せない不安、そっと寄り添う傾聴の言葉、すれ違う家族の想い、そしてすべてがつながる静かな気づき。『シックス・センス』の繊細な心理会話に沿って、相手の気持ちに寄り添い本音を伝える実用英語80フレーズを収録しました。",
     "themeColor": "#991b1b",
     "accentColor": "#e2e8f0",
-    "bgGradient": ["#0b0d12", "#2b1015"],
+    "bgGradient": [
+      "#0b0d12",
+      "#2b1015"
+    ],
     "motifIcon": "🚪",
     "homageThumbnail": {
-      "status": "queued",
+      "status": "ready",
       "motif": "霧の立ち込める静かな廊下の先にある真紅のドアノブと、冷たく澄んだ蒼白い光",
       "coverPath": "assets/covers/en-the-sixth-sense.png"
     },
@@ -87,7 +93,10 @@
       "pronunciationTip": "サムスィング フィールズ オフ（off を少し長めに）",
       "nuance": "はっきり説明できないけれど「違和感がある」ときのネイティブ最頻出表現。日常でも仕事でも重宝する。",
       "casual": 2,
-      "alt": ["Something isn't right.", "I have a strange feeling."]
+      "alt": [
+        "Something isn't right.",
+        "I have a strange feeling."
+      ]
     },
     {
       "id": "ss-02",
@@ -98,7 +107,10 @@
       "pronunciationTip": "ディジュ フィール ザット（Did you がディジュに縮む）",
       "nuance": "ふと冷気が走ったり揺れを感じたりしたとき、隣の人にそっと確認する自然なひとこと。",
       "casual": 2,
-      "alt": ["Did you sense that?", "Wait, did you just feel that?"]
+      "alt": [
+        "Did you sense that?",
+        "Wait, did you just feel that?"
+      ]
     },
     {
       "id": "ss-03",
@@ -109,7 +121,10 @@
       "pronunciationTip": "イッ サドゥンリー ガッ コウルディン ヒア",
       "nuance": "部屋の空気の変化をさりげなく伝える表現。日常の空調の話でもそのまま使える。",
       "casual": 2,
-      "alt": ["Is it just me, or is it freezing?", "It got chilly all of a sudden."]
+      "alt": [
+        "Is it just me, or is it freezing?",
+        "It got chilly all of a sudden."
+      ]
     },
     {
       "id": "ss-04",
@@ -120,7 +135,10 @@
       "pronunciationTip": "アイ ディドゥントゥ ヒア ユー カミン（come in が連結）",
       "nuance": "人が静かに部屋に入ってきたときの定番表現。日常のオフィスや家庭でも非常によく使う。",
       "casual": 2,
-      "alt": ["Oh, I didn't see you there.", "When did you get here?"]
+      "alt": [
+        "Oh, I didn't see you there.",
+        "When did you get here?"
+      ]
     },
     {
       "id": "ss-05",
@@ -131,7 +149,10 @@
       "pronunciationTip": "ワイ ウォンチュ トーク トゥ ミー（won't you がウォンチュ）",
       "nuance": "すれ違いや沈黙に戸惑い、相手の本音を切実に求める感情のこもった問いかけ。",
       "casual": 2,
-      "alt": ["Why are you shutting me out?", "Please talk to me."]
+      "alt": [
+        "Why are you shutting me out?",
+        "Please talk to me."
+      ]
     },
     {
       "id": "ss-06",
@@ -142,7 +163,10 @@
       "pronunciationTip": "アイム ソーリー アイム レイッ（late の t は軽く止める）",
       "nuance": "すれ違いの始まりを象徴するシンプルな謝罪。日常会話の基本中の基本。",
       "casual": 2,
-      "alt": ["Sorry to keep you waiting.", "I lost track of time."]
+      "alt": [
+        "Sorry to keep you waiting.",
+        "I lost track of time."
+      ]
     },
     {
       "id": "ss-07",
@@ -153,7 +177,10 @@
       "pronunciationTip": "ユア ナッ リスニン トゥ ミー（listening の t は発音しない）",
       "nuance": "心が通い合っていない寂しさや苛立ちを伝える、人間関係で頻出のフレーズ。",
       "casual": 2,
-      "alt": ["Are you even listening?", "You're not hearing me."]
+      "alt": [
+        "Are you even listening?",
+        "You're not hearing me."
+      ]
     },
     {
       "id": "ss-08",
@@ -164,7 +191,10 @@
       "pronunciationTip": "ディス ドア ウォンッ オウプン（won't は「どうしても〜しない」）",
       "nuance": "物が頑固に動かないときの won't の使い方。日常のトラブル説明にとても便利。",
       "casual": 2,
-      "alt": ["The door is stuck.", "I can't get this door open."]
+      "alt": [
+        "The door is stuck.",
+        "I can't get this door open."
+      ]
     },
     {
       "id": "ss-09",
@@ -175,7 +205,10 @@
       "pronunciationTip": "アイ マスタヴ レフティッ サムウェア（must have がマスタヴ）",
       "nuance": "鍵や大切なものが見つからないときの自然な推測表現。must have + 過去分詞の好例。",
       "casual": 2,
-      "alt": ["I can't remember where I put it.", "It's got to be around here."]
+      "alt": [
+        "I can't remember where I put it.",
+        "It's got to be around here."
+      ]
     },
     {
       "id": "ss-10",
@@ -186,7 +219,10 @@
       "pronunciationTip": "イズ エヴリスィング オウケイ（語尾をやさしく上げる）",
       "nuance": "様子が少し違う相手にそっと声をかける、思いやりのこもった万能フレーズ。",
       "casual": 2,
-      "alt": ["Are you doing okay?", "You seem a little quiet."]
+      "alt": [
+        "Are you doing okay?",
+        "You seem a little quiet."
+      ]
     },
     {
       "id": "ss-11",
@@ -197,7 +233,10 @@
       "pronunciationTip": "テイク ユア タイム（やさしく間をとって）",
       "nuance": "相手を急かさず安心感を与える魔法のひとこと。カウンセリングでも日常でも大活躍。",
       "casual": 2,
-      "alt": ["No rush at all.", "Whenever you're ready."]
+      "alt": [
+        "No rush at all.",
+        "Whenever you're ready."
+      ]
     },
     {
       "id": "ss-12",
@@ -208,7 +247,10 @@
       "pronunciationTip": "ユー ドン ハフトゥ トーク イフ ユー ドン ウォントゥ",
       "nuance": "警戒している相手の緊張をそっと解く、傾聴のプロらしいやさしい声かけ。",
       "casual": 2,
-      "alt": ["We can just sit here quietly.", "There's no pressure to talk."]
+      "alt": [
+        "We can just sit here quietly.",
+        "There's no pressure to talk."
+      ]
     },
     {
       "id": "ss-13",
@@ -219,7 +261,10 @@
       "pronunciationTip": "キャナイ シッ ダウン（sit の t は軽く止める）",
       "nuance": "相手のパーソナルスペースを尊重しながら許可を求める、丁寧でやわらかな問いかけ。",
       "casual": 2,
-      "alt": ["Do you mind if I sit here?", "Is this seat taken?"]
+      "alt": [
+        "Do you mind if I sit here?",
+        "Is this seat taken?"
+      ]
     },
     {
       "id": "ss-14",
@@ -230,7 +275,10 @@
       "pronunciationTip": "レッツ プレイ ア リトル ゲイム",
       "nuance": "固い空気をほぐして相手との距離を縮めたいときの、親しみやすい提案フレーズ。",
       "casual": 2,
-      "alt": ["Want to try something fun?", "Let's try a simple exercise."]
+      "alt": [
+        "Want to try something fun?",
+        "Let's try a simple exercise."
+      ]
     },
     {
       "id": "ss-15",
@@ -241,7 +289,10 @@
       "pronunciationTip": "アマイ ゲティン クロウス（Am I が滑らかにつながる）",
       "nuance": "相手の気持ちを推測しながら「合ってる？」とそっと確かめる、温かみのある表現。",
       "casual": 2,
-      "alt": ["Am I on the right track?", "Did I get that right?"]
+      "alt": [
+        "Am I on the right track?",
+        "Did I get that right?"
+      ]
     },
     {
       "id": "ss-16",
@@ -252,7 +303,10 @@
       "pronunciationTip": "ワッツ オン ユア マインド（on your を軽くつなぐ）",
       "nuance": "悩みや考え事を抱えていそうな相手に、さりげなく心を開かせるネイティブの定番。",
       "casual": 2,
-      "alt": ["Penny for your thoughts.", "Want to talk about it?"]
+      "alt": [
+        "Penny for your thoughts.",
+        "Want to talk about it?"
+      ]
     },
     {
       "id": "ss-17",
@@ -263,7 +317,10 @@
       "pronunciationTip": "アイム ヒア トゥ ヘルプ ユー（help に温かみを込めて）",
       "nuance": "不安を抱える相手にまっすぐ安心を届けるシンプルで力強いメッセージ。",
       "casual": 1,
-      "alt": ["I want to help you.", "You don't have to face this alone."]
+      "alt": [
+        "I want to help you.",
+        "You don't have to face this alone."
+      ]
     },
     {
       "id": "ss-18",
@@ -274,7 +331,10 @@
       "pronunciationTip": "ユー キャン トラスト ミー（trust を落ち着いて）",
       "nuance": "信頼関係を築く大切な場面で、誠実さをまっすぐ伝える基本フレーズ。",
       "casual": 2,
-      "alt": ["You're safe with me.", "I won't let you down."]
+      "alt": [
+        "You're safe with me.",
+        "I won't let you down."
+      ]
     },
     {
       "id": "ss-19",
@@ -285,7 +345,10 @@
       "pronunciationTip": "アイ ウォンッ ラファッ ユー（laugh at がつながる）",
       "nuance": "言い出しにくい本音を打ち明ける前の不安をやさしく取り除く一言。",
       "casual": 2,
-      "alt": ["I'm not going to judge you.", "I'm taking you seriously."]
+      "alt": [
+        "I'm not going to judge you.",
+        "I'm taking you seriously."
+      ]
     },
     {
       "id": "ss-20",
@@ -296,7 +359,10 @@
       "pronunciationTip": "テイカ ステップ フォーワード イファイム ライッ",
       "nuance": "言葉にしにくい気持ちを小さな合図で確かめ合う、映画の印象的な傾聴シーン風の表現。",
       "casual": 2,
-      "alt": ["Just nod if that's true.", "Let me know if I'm right."]
+      "alt": [
+        "Just nod if that's true.",
+        "Let me know if I'm right."
+      ]
     },
     {
       "id": "ss-21",
@@ -307,7 +373,10 @@
       "pronunciationTip": "アイ ドン ウォナ ビー スケアード エニモア",
       "nuance": "ずっと抱えてきた恐怖や不安から解放されたいという切実な願いを表す表現。",
       "casual": 2,
-      "alt": ["I'm tired of being afraid.", "I just want the fear to stop."]
+      "alt": [
+        "I'm tired of being afraid.",
+        "I just want the fear to stop."
+      ]
     },
     {
       "id": "ss-22",
@@ -318,7 +387,10 @@
       "pronunciationTip": "ノウバディ ビリーヴズ ミー（Nobody に重みを置く）",
       "nuance": "理解されない孤独感をたった3語で言い切る、胸に刺さるフレーズ。",
       "casual": 2,
-      "alt": ["No one listens to me.", "Everyone thinks I'm making it up."]
+      "alt": [
+        "No one listens to me.",
+        "Everyone thinks I'm making it up."
+      ]
     },
     {
       "id": "ss-23",
@@ -329,7 +401,10 @@
       "pronunciationTip": "ゼイ スィンカイマ フリーク（think I'm a が連結）",
       "nuance": "周囲と違うことで浮いてしまう苦しさを打ち明ける、リアルな口語表現。",
       "casual": 3,
-      "alt": ["People look at me like I'm weird.", "I don't fit in anywhere."]
+      "alt": [
+        "People look at me like I'm weird.",
+        "I don't fit in anywhere."
+      ]
     },
     {
       "id": "ss-24",
@@ -340,7 +415,10 @@
       "pronunciationTip": "アイ ジャスト ウォナ ビー ノーマル",
       "nuance": "特別な重荷を抱えた人がふとこぼす、普遍的で共感を呼ぶ本音フレーズ。",
       "casual": 2,
-      "alt": ["I wish things were normal.", "Why can't I just be like everyone else?"]
+      "alt": [
+        "I wish things were normal.",
+        "Why can't I just be like everyone else?"
+      ]
     },
     {
       "id": "ss-25",
@@ -351,7 +429,10 @@
       "pronunciationTip": "ドント リーヴ ミー アロウン（leave me をやさしく）",
       "nuance": "不安な夜や心細いときに、そばにいてほしいと素直に伝えるシンプルな表現。",
       "casual": 2,
-      "alt": ["Please stay with me.", "Don't go yet."]
+      "alt": [
+        "Please stay with me.",
+        "Don't go yet."
+      ]
     },
     {
       "id": "ss-26",
@@ -362,7 +443,10 @@
       "pronunciationTip": "イッ ハプンズ オール ザ タイム",
       "nuance": "「たまたまじゃない、いつものことなんだ」と静かに伝える、日常会話でも頻出の表現。",
       "casual": 2,
-      "alt": ["It happens every day.", "It's not just a one-time thing."]
+      "alt": [
+        "It happens every day.",
+        "It's not just a one-time thing."
+      ]
     },
     {
       "id": "ss-27",
@@ -373,7 +457,10 @@
       "pronunciationTip": "アイ キャンッ スリーパッ ナイト（sleep at が連結）",
       "nuance": "悩みやストレスで眠れない状態をそのまま伝える、医療や相談の場でも使える定番。",
       "casual": 2,
-      "alt": ["I haven't been sleeping well.", "I keep waking up at night."]
+      "alt": [
+        "I haven't been sleeping well.",
+        "I keep waking up at night."
+      ]
     },
     {
       "id": "ss-28",
@@ -384,7 +471,10 @@
       "pronunciationTip": "プリーズ ドンッ ビー マダッ ミー（mad at がつながる）",
       "nuance": "言いにくいことを切り出す前に、相手の反応を怖がる繊細な気持ちを表す表現。",
       "casual": 2,
-      "alt": ["Promise you won't get mad.", "I didn't mean to upset you."]
+      "alt": [
+        "Promise you won't get mad.",
+        "I didn't mean to upset you."
+      ]
     },
     {
       "id": "ss-29",
@@ -395,7 +485,10 @@
       "pronunciationTip": "イッツ ハードゥ トゥ イクスプレイン",
       "nuance": "頭や心の中にある複雑な感覚を言葉にできないとき、会話で本当によく使う表現。",
       "casual": 2,
-      "alt": ["I don't know how to put it.", "You wouldn't understand."]
+      "alt": [
+        "I don't know how to put it.",
+        "You wouldn't understand."
+      ]
     },
     {
       "id": "ss-30",
@@ -406,7 +499,10 @@
       "pronunciationTip": "アイム ナッ クレイジー（not をはっきり強調）",
       "nuance": "誰にも信じてもらえない真実を抱えながら、必死に正気を訴える切実なひとこと。",
       "casual": 2,
-      "alt": ["I know what I saw.", "I'm not losing my mind."]
+      "alt": [
+        "I know what I saw.",
+        "I'm not losing my mind."
+      ]
     },
     {
       "id": "ss-31",
@@ -417,7 +513,10 @@
       "pronunciationTip": "アイ ウォナ テル ユー マイ シークレット ナウ",
       "nuance": "ようやく心を許した相手へ、一番大切な秘密を打ち明ける決意のフレーズ。",
       "casual": 2,
-      "alt": ["I'm ready to tell you the truth.", "There's something I need to tell you."]
+      "alt": [
+        "I'm ready to tell you the truth.",
+        "There's something I need to tell you."
+      ]
     },
     {
       "id": "ss-32",
@@ -428,7 +527,10 @@
       "pronunciationTip": "アイ シー デッド ピーポー（ささやくように静かに）",
       "nuance": "映画史に残る有名な短い告白。英語の語順と響きのシンプルさを体で覚える代表例。",
       "casual": 2,
-      "alt": ["I see people who aren't alive.", "I can see things others can't."]
+      "alt": [
+        "I see people who aren't alive.",
+        "I can see things others can't."
+      ]
     },
     {
       "id": "ss-33",
@@ -439,7 +541,10 @@
       "pronunciationTip": "ハウ オフン ドゥ ユー シー ゼム（often の t は落とすことが多い）",
       "nuance": "相手の告白を否定せず、冷静に事実を受け止めようとする専門家の質問表現。",
       "casual": 1,
-      "alt": ["Does it happen often?", "When do you usually see them?"]
+      "alt": [
+        "Does it happen often?",
+        "When do you usually see them?"
+      ]
     },
     {
       "id": "ss-34",
@@ -450,7 +555,10 @@
       "pronunciationTip": "ゼイ ドン ノウ ゼア デッド（don't の t は軽く止める）",
       "nuance": "物語の核心につながる静かな洞察。「〜に気づいていない」の自然な口語表現。",
       "casual": 2,
-      "alt": ["They have no idea.", "They haven't realized it yet."]
+      "alt": [
+        "They have no idea.",
+        "They haven't realized it yet."
+      ]
     },
     {
       "id": "ss-35",
@@ -461,7 +569,10 @@
       "pronunciationTip": "ゼイ オウンリー シー ワッゼイ ウォナ シー",
       "nuance": "人間心理の本質を突く名言。日常の思い込みやバイアスについて語るときにもそのまま使える。",
       "casual": 2,
-      "alt": ["People believe what they want to believe.", "We only notice what we want to notice."]
+      "alt": [
+        "People believe what they want to believe.",
+        "We only notice what we want to notice."
+      ]
     },
     {
       "id": "ss-36",
@@ -472,7 +583,10 @@
       "pronunciationTip": "サンク ユー フォー テリン ミー（やさしく感謝を込めて）",
       "nuance": "重い相談や本音を打ち明けてくれた相手に対して、最初に返したい最高の受け止めフレーズ。",
       "casual": 2,
-      "alt": ["I'm glad you told me.", "It means a lot that you trusted me."]
+      "alt": [
+        "I'm glad you told me.",
+        "It means a lot that you trusted me."
+      ]
     },
     {
       "id": "ss-37",
@@ -483,7 +597,10 @@
       "pronunciationTip": "アイ ビリーヴ ユー（3語をまっすぐ丁寧に）",
       "nuance": "孤独だった相手の心を救う、シンプルで何より温かい信頼の言葉。",
       "casual": 2,
-      "alt": ["I know you're telling the truth.", "I'm on your side."]
+      "alt": [
+        "I know you're telling the truth.",
+        "I'm on your side."
+      ]
     },
     {
       "id": "ss-38",
@@ -494,7 +611,10 @@
       "pronunciationTip": "ユア ナッ アロウニン ディス（alone in が連結）",
       "nuance": "悩んでいる友人や家族の背中をそっと支える、ネイティブがよく使う心強い励まし。",
       "casual": 2,
-      "alt": ["We're in this together.", "I'm right here with you."]
+      "alt": [
+        "We're in this together.",
+        "I'm right here with you."
+      ]
     },
     {
       "id": "ss-39",
@@ -505,7 +625,10 @@
       "pronunciationTip": "アイヴ ネヴァー トウルド エニワン エルス",
       "nuance": "特別な信頼を寄せる相手にだけ打ち明けるときの、少し緊張感のある表現。",
       "casual": 2,
-      "alt": ["You're the only one who knows.", "I've kept this to myself for so long."]
+      "alt": [
+        "You're the only one who knows.",
+        "I've kept this to myself for so long."
+      ]
     },
     {
       "id": "ss-40",
@@ -516,7 +639,10 @@
       "pronunciationTip": "アイム グラッ アイ キャン トーク トゥ ユー",
       "nuance": "心の重荷が少し軽くなったときに伝える、素直であたたかな感謝の言葉。",
       "casual": 2,
-      "alt": ["It really helps talking to you.", "I feel a lot better now."]
+      "alt": [
+        "It really helps talking to you.",
+        "I feel a lot better now."
+      ]
     },
     {
       "id": "ss-41",
@@ -527,7 +653,10 @@
       "pronunciationTip": "ハウ ワズ スクール トゥデイ（軽やかに）",
       "nuance": "家族の日常会話の定番中の定番。school を work に変えれば大人同士でもそのまま使える。",
       "casual": 2,
-      "alt": ["Did you have a good day?", "How did things go today?"]
+      "alt": [
+        "Did you have a good day?",
+        "How did things go today?"
+      ]
     },
     {
       "id": "ss-42",
@@ -538,7 +667,10 @@
       "pronunciationTip": "テル ミー ザ トゥルース（truth の th は息を抜く）",
       "nuance": "心配する親やパートナーが、隠し事を感じ取ったときにまっすぐ問いかける表現。",
       "casual": 2,
-      "alt": ["Be honest with me.", "Don't hide anything from me."]
+      "alt": [
+        "Be honest with me.",
+        "Don't hide anything from me."
+      ]
     },
     {
       "id": "ss-43",
@@ -549,7 +681,10 @@
       "pronunciationTip": "アイム ジャスト ウォリード アバウチュ（about you がアバウチュ）",
       "nuance": "少しきつく聞こえてしまった後で「心配してるだけだよ」と本心を伝える温かいフォロー。",
       "casual": 2,
-      "alt": ["I just care about you.", "I'm only trying to look out for you."]
+      "alt": [
+        "I just care about you.",
+        "I'm only trying to look out for you."
+      ]
     },
     {
       "id": "ss-44",
@@ -560,7 +695,10 @@
       "pronunciationTip": "アイ ディドゥントゥ テイキッ アイ プロミス",
       "nuance": "身に覚えのない疑いをかけられたとき、誠実に否定する日常フレーズ。",
       "casual": 2,
-      "alt": ["I swear it wasn't me.", "I honestly didn't touch it."]
+      "alt": [
+        "I swear it wasn't me.",
+        "I honestly didn't touch it."
+      ]
     },
     {
       "id": "ss-45",
@@ -571,7 +709,10 @@
       "pronunciationTip": "ルッカッ ミー ウェナイム トーキン トゥ ユー",
       "nuance": "真剣に向き合いたいときに、目を逸らす相手へ呼びかけるリアルな家庭の会話。",
       "casual": 2,
-      "alt": ["Please look at me.", "Don't look away."]
+      "alt": [
+        "Please look at me.",
+        "Don't look away."
+      ]
     },
     {
       "id": "ss-46",
@@ -582,7 +723,10 @@
       "pronunciationTip": "アイム トライイン マイ ベスト（best に気持ちを込めて）",
       "nuance": "うまくいかず追い詰められながらも踏ん張っている人がこぼす、共感度の高いフレーズ。",
       "casual": 2,
-      "alt": ["I'm doing the best I can.", "Give me a little credit."]
+      "alt": [
+        "I'm doing the best I can.",
+        "Give me a little credit."
+      ]
     },
     {
       "id": "ss-47",
@@ -593,7 +737,10 @@
       "pronunciationTip": "アイ ネヴァー メンッ トゥ ハーチュ（hurt you がハーチュ）",
       "nuance": "大切な人とのすれ違いを修復したいときの、誠実な謝罪フレーズ。",
       "casual": 2,
-      "alt": ["I didn't mean for that to happen.", "I'm really sorry I let you down."]
+      "alt": [
+        "I didn't mean for that to happen.",
+        "I'm really sorry I let you down."
+      ]
     },
     {
       "id": "ss-48",
@@ -604,7 +751,10 @@
       "pronunciationTip": "アー ウィ スタッキン トラフィック（stuck in が連結）",
       "nuance": "車の中でふと会話が始まる瞬間。日常のドライブや旅行でも超頻出。",
       "casual": 2,
-      "alt": ["Traffic isn't moving at all.", "Looks like a traffic jam."]
+      "alt": [
+        "Traffic isn't moving at all.",
+        "Looks like a traffic jam."
+      ]
     },
     {
       "id": "ss-49",
@@ -615,7 +765,10 @@
       "pronunciationTip": "アイム ソウ プラウダヴ ユー（proud of がプラウダヴ）",
       "nuance": "子どもや大切な人の成長を認めて抱きしめるような、英語圏で最も温かい褒め言葉。",
       "casual": 2,
-      "alt": ["You make me so proud.", "You did amazing."]
+      "alt": [
+        "You make me so proud.",
+        "You did amazing."
+      ]
     },
     {
       "id": "ss-50",
@@ -626,7 +779,10 @@
       "pronunciationTip": "ユア ネヴァー ア バードゥン トゥ ミー",
       "nuance": "「迷惑をかけてごめん」と縮こまる相手をまっすぐ肯定して安心させる、深い愛情表現。",
       "casual": 1,
-      "alt": ["Don't ever feel like a burden.", "I'm always glad to be here for you."]
+      "alt": [
+        "Don't ever feel like a burden.",
+        "I'm always glad to be here for you."
+      ]
     },
     {
       "id": "ss-51",
@@ -637,7 +793,10 @@
       "pronunciationTip": "ワッドゥ ユー スィンク ゼイ ウォント",
       "nuance": "表面的な怖さの奥にある「相手の本当の意図」に目を向ける、視点を変える問いかけ。",
       "casual": 2,
-      "alt": ["What are they trying to say?", "Why do you think they came to you?"]
+      "alt": [
+        "What are they trying to say?",
+        "Why do you think they came to you?"
+      ]
     },
     {
       "id": "ss-52",
@@ -648,7 +807,10 @@
       "pronunciationTip": "メイビー ゼイ ジャスト ニード ヘルプ",
       "nuance": "恐れを思いやりへと転換する、物語のターニングポイントになるやさしい仮説表現。",
       "casual": 2,
-      "alt": ["Maybe they're looking for someone to listen.", "They might just need a hand."]
+      "alt": [
+        "Maybe they're looking for someone to listen.",
+        "They might just need a hand."
+      ]
     },
     {
       "id": "ss-53",
@@ -659,7 +821,10 @@
       "pronunciationTip": "トライ リスニン トゥ ワッゼイ セイ",
       "nuance": "try + -ing で「試しに〜してみて」。人間関係のアドバイスにもそのまま使える。",
       "casual": 2,
-      "alt": ["Just hear them out.", "Listen closely to what they're saying."]
+      "alt": [
+        "Just hear them out.",
+        "Listen closely to what they're saying."
+      ]
     },
     {
       "id": "ss-54",
@@ -670,7 +835,10 @@
       "pronunciationTip": "アイ スィンク シーズ トライイン トゥ テル ユー サムスィング",
       "nuance": "言葉にならないサインに気づいたときの繊細な表現。",
       "casual": 2,
-      "alt": ["She has something important to say.", "It looks like she wants to tell you something."]
+      "alt": [
+        "She has something important to say.",
+        "It looks like she wants to tell you something."
+      ]
     },
     {
       "id": "ss-55",
@@ -681,7 +849,10 @@
       "pronunciationTip": "ターナップ ザ ヴォリューム（Turn up がターナップ）",
       "nuance": "かすかな音や声を聞き取ろうとするときの実用フレーズ。日常で毎日使える。",
       "casual": 2,
-      "alt": ["Make it a little louder.", "Can you turn that up?"]
+      "alt": [
+        "Make it a little louder.",
+        "Can you turn that up?"
+      ]
     },
     {
       "id": "ss-56",
@@ -692,7 +863,10 @@
       "pronunciationTip": "プレイ イッ バック ワン モア タイム",
       "nuance": "録音や動画の聞き逃した部分をもう一度確認したいときの自然な英語。",
       "casual": 2,
-      "alt": ["Rewind that part.", "Let's listen to that again."]
+      "alt": [
+        "Rewind that part.",
+        "Let's listen to that again."
+      ]
     },
     {
       "id": "ss-57",
@@ -703,7 +877,10 @@
       "pronunciationTip": "ディジュ ヒア ザット ウィスパー",
       "nuance": "静かな空間でかすかな音を捉えたときの緊張感のあるひとこと。",
       "casual": 2,
-      "alt": ["Wait, what was that sound?", "Did someone just say something?"]
+      "alt": [
+        "Wait, what was that sound?",
+        "Did someone just say something?"
+      ]
     },
     {
       "id": "ss-58",
@@ -714,7 +891,10 @@
       "pronunciationTip": "ドント イグノア ザ サインズ",
       "nuance": "小さな違和感やメッセージにきちんと向き合う大切さを語るフレーズ。",
       "casual": 2,
-      "alt": ["Pay attention to the clues.", "The signs were there all along."]
+      "alt": [
+        "Pay attention to the clues.",
+        "The signs were there all along."
+      ]
     },
     {
       "id": "ss-59",
@@ -725,7 +905,10 @@
       "pronunciationTip": "エヴリワン ディザーヴズ トゥ ビー ハード",
       "nuance": "「話を聞くこと」の価値を静かに語る、品格のある英語表現。",
       "casual": 1,
-      "alt": ["People just want to be understood.", "Everyone needs someone who listens."]
+      "alt": [
+        "People just want to be understood.",
+        "Everyone needs someone who listens."
+      ]
     },
     {
       "id": "ss-60",
@@ -736,7 +919,10 @@
       "pronunciationTip": "メイビー ザッツ ワイ ユア ヒア",
       "nuance": "つらい経験や特別な力に意味を見出す、静かで深い励ましの言葉。",
       "casual": 2,
-      "alt": ["Everything happens for a reason.", "Maybe this is your purpose."]
+      "alt": [
+        "Everything happens for a reason.",
+        "Maybe this is your purpose."
+      ]
     },
     {
       "id": "ss-61",
@@ -747,7 +933,10 @@
       "pronunciationTip": "アイム レディ トゥ フェイシッ（face it が連結）",
       "nuance": "逃げずに一歩踏み出す決意を静かに伝える、前向きで力強いフレーズ。",
       "casual": 2,
-      "alt": ["I'm not running away anymore.", "Let's do this."]
+      "alt": [
+        "I'm not running away anymore.",
+        "Let's do this."
+      ]
     },
     {
       "id": "ss-62",
@@ -758,7 +947,10 @@
       "pronunciationTip": "ステイ ライッ ビハインド ミー",
       "nuance": "不安な場所へ一緒に入るとき、相手を守りながら進む頼もしいひと言。",
       "casual": 2,
-      "alt": ["Stick close to me.", "I'll go first, follow me."]
+      "alt": [
+        "Stick close to me.",
+        "I'll go first, follow me."
+      ]
     },
     {
       "id": "ss-63",
@@ -769,7 +961,10 @@
       "pronunciationTip": "アイム ナッ アフレイダヴ ユー エニモア",
       "nuance": "恐れを乗り越えて相手と対等に向き合う瞬間の、凛とした名表現。",
       "casual": 2,
-      "alt": ["You can't scare me anymore.", "I'm done being scared."]
+      "alt": [
+        "You can't scare me anymore.",
+        "I'm done being scared."
+      ]
     },
     {
       "id": "ss-64",
@@ -780,7 +975,10 @@
       "pronunciationTip": "ハウ キャナイ ヘルプ ユー（やさしく尋ねる）",
       "nuance": "接客の基本フレーズでもあり、恐れを乗り越えて相手に手を差し伸べる最も温かい言葉。",
       "casual": 1,
-      "alt": ["What do you need me to do?", "Tell me how I can help."]
+      "alt": [
+        "What do you need me to do?",
+        "Tell me how I can help."
+      ]
     },
     {
       "id": "ss-65",
@@ -791,7 +989,10 @@
       "pronunciationTip": "ショウ ミー ウェア イティズ（it is が連結）",
       "nuance": "相手を信じて一歩踏み出し、手がかりを受け取るシンプルな表現。",
       "casual": 2,
-      "alt": ["Lead the way.", "Point me in the right direction."]
+      "alt": [
+        "Lead the way.",
+        "Point me in the right direction."
+      ]
     },
     {
       "id": "ss-66",
@@ -802,7 +1003,10 @@
       "pronunciationTip": "シー ウォンティッド ユー トゥ ハヴ ディス",
       "nuance": "大切な想いやメッセージを橋渡しするときの、丁寧で心のこもった表現。",
       "casual": 1,
-      "alt": ["She asked me to give this to you.", "This is from her."]
+      "alt": [
+        "She asked me to give this to you.",
+        "This is from her."
+      ]
     },
     {
       "id": "ss-67",
@@ -813,7 +1017,10 @@
       "pronunciationTip": "ユー ディッド ザ ライッ スィング",
       "nuance": "勇気を出して行動した相手をまっすぐ肯定する、あたたかな承認のひとこと。",
       "casual": 2,
-      "alt": ["You should be proud of yourself.", "That took a lot of courage."]
+      "alt": [
+        "You should be proud of yourself.",
+        "That took a lot of courage."
+      ]
     },
     {
       "id": "ss-68",
@@ -824,7 +1031,10 @@
       "pronunciationTip": "イッ ワズンタズ スケアリー アザイ ソート",
       "nuance": "勇気を出してやってみたあとのホッとした実感を伝える、日常でもよく使う比較表現。",
       "casual": 2,
-      "alt": ["That wasn't so bad after all.", "I'm glad I faced it."]
+      "alt": [
+        "That wasn't so bad after all.",
+        "I'm glad I faced it."
+      ]
     },
     {
       "id": "ss-69",
@@ -835,7 +1045,10 @@
       "pronunciationTip": "アイ フィール ソウ マッチ ライター ナウ",
       "nuance": "長年の重荷を下ろしたときの解放感を「軽くなった」と自然に表す素敵な英語。",
       "casual": 2,
-      "alt": ["It feels like a weight off my shoulders.", "I finally feel at peace."]
+      "alt": [
+        "It feels like a weight off my shoulders.",
+        "I finally feel at peace."
+      ]
     },
     {
       "id": "ss-70",
@@ -846,7 +1059,10 @@
       "pronunciationTip": "ユー ドン ニード ミー エニモア（少し寂しく温かく）",
       "nuance": "支えてきた相手の自立を喜びつつ、そっと手を離すときのしみじみとした名表現。",
       "casual": 2,
-      "alt": ["You're going to be just fine.", "You can handle things on your own now."]
+      "alt": [
+        "You're going to be just fine.",
+        "You can handle things on your own now."
+      ]
     },
     {
       "id": "ss-71",
@@ -857,7 +1073,10 @@
       "pronunciationTip": "ウェイッ ハウ ディッド ザット ハプン",
       "nuance": "足元の前提が静かに崩れ、真実に気づき始める瞬間の息を呑むひと言。",
       "casual": 2,
-      "alt": ["Wait a second, that doesn't add up.", "How could I have missed that?"]
+      "alt": [
+        "Wait a second, that doesn't add up.",
+        "How could I have missed that?"
+      ]
     },
     {
       "id": "ss-72",
@@ -868,7 +1087,10 @@
       "pronunciationTip": "エヴリスィング メイクス センス ナウ",
       "nuance": "バラバラだった記憶や違和感が一気につながった瞬間の、鳥肌が立つような名表現。",
       "casual": 2,
-      "alt": ["It all clicks now.", "Now I finally see it."]
+      "alt": [
+        "It all clicks now.",
+        "Now I finally see it."
+      ]
     },
     {
       "id": "ss-73",
@@ -879,7 +1101,10 @@
       "pronunciationTip": "イッ ワズ ライティン フロンタヴ ミー ザ ホウル タイム",
       "nuance": "見落としていた真実にハッとしたときの表現。日常の探し物から人生の気づきまで使える。",
       "casual": 2,
-      "alt": ["I didn't see it until now.", "How did I not notice before?"]
+      "alt": [
+        "I didn't see it until now.",
+        "How did I not notice before?"
+      ]
     },
     {
       "id": "ss-74",
@@ -890,7 +1115,10 @@
       "pronunciationTip": "トーク トゥ ハー ワイル シーズ アスリープ",
       "nuance": "素直になれない相手へ、静かな時間に想いを届けるためのやさしい提案。",
       "casual": 2,
-      "alt": ["She can still hear you.", "Tell her how you really feel."]
+      "alt": [
+        "She can still hear you.",
+        "Tell her how you really feel."
+      ]
     },
     {
       "id": "ss-75",
@@ -901,7 +1129,10 @@
       "pronunciationTip": "ワイ ディジュ リーヴ ミー（静かに感情を込めて）",
       "nuance": "喪失の悲しみを言葉にする、切なくも真っ直ぐな心の叫び。",
       "casual": 2,
-      "alt": ["I miss you so much.", "It's been so hard without you."]
+      "alt": [
+        "I miss you so much.",
+        "It's been so hard without you."
+      ]
     },
     {
       "id": "ss-76",
@@ -912,7 +1143,10 @@
       "pronunciationTip": "ユー ワー ネヴァー セカンド（never に深い愛を込めて）",
       "nuance": "仕事や忙しさですれ違ってしまった大切な人へ、一番伝えたかった本心の愛の言葉。",
       "casual": 1,
-      "alt": ["You always came first.", "You meant everything to me."]
+      "alt": [
+        "You always came first.",
+        "You meant everything to me."
+      ]
     },
     {
       "id": "ss-77",
@@ -923,7 +1157,10 @@
       "pronunciationTip": "アイヴ オールウェイズ ラヴドゥ ユー",
       "nuance": "過去から今へと続く変わらない想いを現在完了形で表す、王道の愛情フレーズ。",
       "casual": 2,
-      "alt": ["I love you more than anything.", "My feelings never changed."]
+      "alt": [
+        "I love you more than anything.",
+        "My feelings never changed."
+      ]
     },
     {
       "id": "ss-78",
@@ -934,7 +1171,10 @@
       "pronunciationTip": "イッツ オウケイ トゥ レッ ゴウ ナウ（let go をやさしく）",
       "nuance": "執着や後悔から心を解放して前へ進むための、癒しに満ちた名フレーズ。",
       "casual": 2,
-      "alt": ["You can rest now.", "It's time to move on."]
+      "alt": [
+        "You can rest now.",
+        "It's time to move on."
+      ]
     },
     {
       "id": "ss-79",
@@ -945,7 +1185,10 @@
       "pronunciationTip": "エヴリスィング イズ ゴウイン トゥ ビー オールライト",
       "nuance": "別れの寂しさを包み込み、残された人の未来をそっと照らす温かい言葉。",
       "casual": 2,
-      "alt": ["You're going to be okay.", "Things will get better."]
+      "alt": [
+        "You're going to be okay.",
+        "Things will get better."
+      ]
     },
     {
       "id": "ss-80",
@@ -956,7 +1199,10 @@
       "pronunciationTip": "グッナイッ スウィートハート（ささやくように）",
       "nuance": "静かな安らぎと感謝を込めて物語を閉じる、やさしく余韻の残るおやすみの挨拶。",
       "casual": 2,
-      "alt": ["Sleep tight, my love.", "Goodbye for now."]
+      "alt": [
+        "Sleep tight, my love.",
+        "Goodbye for now."
+      ]
     }
   ]
 }

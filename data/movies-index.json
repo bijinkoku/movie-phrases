@@ -27,7 +27,7 @@
       "themeColor": "#1e3a5f",
       "accentColor": "#f59e0b",
       "bgGradient": ["#09111f", "#1e3a5f"],
-      "coverImage": "",
+      "coverImage": "assets/covers/en-the-shawshank-redemption.png",
       "motifIcon": "🌧️",
       "dataPath": "data/en/the-shawshank-redemption.json",
       "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%AF%E3%81%AE%E7%A9%BA%E3%81%AB+Prime+Video"
@@ -49,7 +49,7 @@
       "themeColor": "#eab308",
       "accentColor": "#ef4444",
       "bgGradient": ["#141418", "#3a2410"],
-      "coverImage": "",
+      "coverImage": "assets/covers/en-pulp-fiction.png",
       "motifIcon": "🥤",
       "dataPath": "data/en/pulp-fiction.json",
       "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%AB%E3%83%97%E3%83%BB%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+Prime+Video"
@@ -71,7 +71,7 @@
       "themeColor": "#991b1b",
       "accentColor": "#e2e8f0",
       "bgGradient": ["#0b0d12", "#2b1015"],
-      "coverImage": "",
+      "coverImage": "assets/covers/en-the-sixth-sense.png",
       "motifIcon": "🚪",
       "dataPath": "data/en/the-sixth-sense.json",
       "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%B9+Prime+Video"

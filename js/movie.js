@@ -21,19 +21,39 @@
   const LANG_SPEECH_MAP = {
     en: {
       speechLang: "en-US",
+      flag: "🇺🇸",
+      langLabel: "英語",
       preferred: ["Samantha", "Google US English", "Ava", "Allison", "Alex", "Karen", "Daniel"],
     },
     "en-gb": {
       speechLang: "en-GB",
+      flag: "🇬🇧",
+      langLabel: "イギリス英語",
       preferred: ["Google UK English Female", "Serena", "Daniel", "Google UK English Male"],
     },
     ko: {
       speechLang: "ko-KR",
+      flag: "🇰🇷",
+      langLabel: "韓国語",
       preferred: ["Yuna", "Google 한국의", "Sora", "Minji", "SunHi"],
+    },
+    "zh-hk": {
+      speechLang: "zh-HK",
+      flag: "🇭🇰",
+      langLabel: "広東語",
+      preferred: ["Sinji", "Google 粵語（香港）", "HiuMaan", "WanLung"],
     },
     fr: {
       speechLang: "fr-FR",
+      flag: "🇫🇷",
+      langLabel: "フランス語",
       preferred: ["Thomas", "Google français", "Amélie", "Audrey", "Denise"],
+    },
+    hi: {
+      speechLang: "hi-IN",
+      flag: "🇮🇳",
+      langLabel: "ヒンディー語",
+      preferred: ["Lekha", "Google हिन्दी", "Swara", "Madhur"],
     },
   };
   const JA_PREFERRED_VOICES = [
@@ -113,17 +133,21 @@
 
   function renderHero() {
     const m = movieData.movie;
-    document.title = `『${m.titleJa}』英語フレーズ80選｜Movie Phrases`;
+    const cfg = getLangSpeechConfig();
+    document.title = `『${m.titleJa}』${cfg.langLabel || "実用"}フレーズ80選｜Movie Phrases`;
 
     const [c1, c2] = m.bgGradient || ["#09111f", "#1e3a5f"];
-    const coverStyle = m.homageThumbnail && m.homageThumbnail.status === "ready" && m.homageThumbnail.coverPath
-      ? `background-image: url('${m.homageThumbnail.coverPath}');`
+    const coverUrl = (m.homageThumbnail && m.homageThumbnail.status === "ready" && m.homageThumbnail.coverPath)
+      ? m.homageThumbnail.coverPath
+      : (m.coverImage || "");
+    const coverStyle = coverUrl
+      ? `background-image: url('${coverUrl}');`
       : `background: linear-gradient(135deg, ${c1} 0%, ${c2} 100%);`;
 
     els.cover.innerHTML = `
       <div class="cinema-poster" style="${coverStyle}">
         <div class="poster-top">
-          <span class="poster-lang">🇺🇸 ${m.region} · ${m.year}</span>
+          <span class="poster-lang">${cfg.flag || "🎬"} ${m.region} · ${m.year}</span>
           <span class="poster-status">80フレーズ · ${m.media.duration}</span>
         </div>
         <div class="poster-center">

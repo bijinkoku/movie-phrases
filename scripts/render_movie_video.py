@@ -28,6 +28,9 @@ SYNC_ROOT = Path("/Users/arasuke/Sync/AntigravityProjects/movie-phrases")
 FONT_JA_BOLD = "/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc"
 FONT_JA_REG = "/System/Library/Fonts/ヒラギノ角ゴシック W3.ttc"
 FONT_EN_BOLD = "/System/Library/Fonts/Avenir Next.ttc"
+FONT_KO_BOLD = "/System/Library/Fonts/AppleSDGothicNeo.ttc"
+FONT_CJK_BOLD = "/System/Library/Fonts/STHeiti Medium.ttc"
+FONT_HI_BOLD = "/System/Library/Fonts/Kohinoor.ttc"
 
 W, H = 1920, 1080
 
@@ -37,6 +40,39 @@ def load_font(path: str, size: int, index: int = 0) -> ImageFont.FreeTypeFont:
         return ImageFont.truetype(path, size=size, index=index)
     except Exception:
         return ImageFont.load_default()
+
+
+def get_lang_font_and_wrap(lang: str) -> tuple[ImageFont.FreeTypeFont, int]:
+    if lang == "ko":
+        return load_font(FONT_KO_BOLD, 68, index=6), 20
+    if lang in ("zh-hk", "zh-tw", "zh-cn"):
+        return load_font(FONT_CJK_BOLD, 68, index=0), 18
+    if lang == "hi":
+        return load_font(FONT_HI_BOLD, 62, index=0), 26
+    return load_font(FONT_EN_BOLD, 74, index=0), 34
+
+
+def wrap_by_width(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, max_w: int, max_lines: int = 3) -> list[str]:
+    words = text.split(" ") if " " in text and len(text.split(" ")) > 1 else list(text)
+    sep = " " if " " in text and len(text.split(" ")) > 1 else ""
+    lines: list[str] = []
+    cur = ""
+    for w in words:
+        cand = f"{cur}{sep}{w}" if cur else w
+        bb = draw.textbbox((0, 0), cand, font=font)
+        if (bb[2] - bb[0]) <= max_w:
+            cur = cand
+        else:
+            if cur:
+                lines.append(cur)
+            cur = w
+            if len(lines) >= max_lines:
+                break
+    if cur and len(lines) < max_lines:
+        lines.append(cur)
+    elif cur and len(lines) == max_lines and lines:
+        lines[-1] = lines[-1][:-1] + "…"
+    return lines
 
 
 def hex_to_rgb(h: str) -> tuple[int, int, int]:
@@ -73,7 +109,7 @@ def render_video(lang: str, slug: str) -> Path:
 
     f_part = load_font(FONT_JA_BOLD, 30)
     f_ch = load_font(FONT_JA_BOLD, 34)
-    f_en = load_font(FONT_EN_BOLD, 74, index=0)
+    f_en, _ = get_lang_font_and_wrap(lang)
     f_ja = load_font(FONT_JA_BOLD, 46)
     f_meta = load_font(FONT_JA_REG, 28)
 
@@ -102,8 +138,8 @@ def render_video(lang: str, slug: str) -> Path:
             # 中央カード
             draw.rounded_rectangle([(84, 240), (W - 84, 860)], radius=28, fill=(14, 19, 30), outline=(55, 68, 92), width=2)
 
-            # 英語メインテキスト（折り返し）
-            en_lines = textwrap.wrap(seg["text"], width=34)
+            # メインテキスト（ピクセル幅ベースの折り返し）
+            en_lines = wrap_by_width(draw, seg["text"], f_en, max_w=W - 260, max_lines=3)
             y = 350 if part == 1 else 440
             for line in en_lines[:3]:
                 bb = draw.textbbox((0, 0), line, font=f_en)
@@ -112,7 +148,7 @@ def render_video(lang: str, slug: str) -> Path:
                 y += 96
 
             # 日本語訳（Part 1は白・Part 2は控えめガイド）
-            ja_lines = textwrap.wrap(seg["ja"], width=28)
+            ja_lines = wrap_by_width(draw, seg["ja"], f_ja, max_w=W - 280, max_lines=2)
             jy = y + 48
             ja_col = (240, 232, 205) if part == 1 else (120, 134, 158)
             for line in ja_lines[:2]:

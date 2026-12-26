@@ -127,7 +127,7 @@ def render_thumbnail(data: dict, lang: str, slug: str, out_path: Path) -> None:
     print(f"[THUMB] Saved: {out_path}")
 
 
-async def synth_tts(text: str, voice: str, out_mp3: Path, max_retries: int = 5) -> None:
+async def synth_tts(text: str, voice: str, out_mp3: Path, max_retries: int = 8) -> None:
     import edge_tts
 
     if out_mp3.exists() and out_mp3.stat().st_size > 500:
@@ -138,14 +138,15 @@ async def synth_tts(text: str, voice: str, out_mp3: Path, max_retries: int = 5) 
     for attempt in range(1, max_retries + 1):
         try:
             communicate = edge_tts.Communicate(text=text, voice=voice)
-            await communicate.save(str(out_mp3))
+            await asyncio.wait_for(communicate.save(str(out_mp3)), timeout=25.0)
             if out_mp3.exists() and out_mp3.stat().st_size > 500:
-                await asyncio.sleep(0.12)
+                await asyncio.sleep(0.25)
                 return
         except Exception as err:
             last_err = err
-            wait_sec = min(10.0, 1.5 * attempt)
+            wait_sec = min(15.0, 2.0 * attempt)
             print(f"[TTS retry {attempt}/{max_retries}] {voice}: {type(err).__name__} -> wait {wait_sec:.1f}s", flush=True)
+            out_mp3.unlink(missing_ok=True)
             await asyncio.sleep(wait_sec)
     raise RuntimeError(f"TTS failed after {max_retries} attempts for voice={voice}: {last_err}")
 
@@ -218,18 +219,16 @@ async def build_audio_and_timeline(data: dict, lang: str, slug: str, out_dir: Pa
         make_silence(1.50, sil_150)
         make_silence(2.00, sil_200)
 
-        # TTS事前合成（一時キャッシュ活用＋リトライ対応）
+        # TTS事前合成（一時キャッシュ活用＋直列・安定リトライ対応）
         clips: dict[str, dict[str, Path]] = {}
         for idx, p in enumerate(phrases, 1):
             pid = p["id"]
             p_a_mp3 = cache_dir / f"{pid}_a.mp3"
             p_b_mp3 = cache_dir / f"{pid}_b.mp3"
             p_j_mp3 = cache_dir / f"{pid}_j.mp3"
-            await asyncio.gather(
-                synth_tts(p["text"], voices["vf"], p_a_mp3),
-                synth_tts(p["text"], voices["vm"], p_b_mp3),
-                synth_tts(p["ja"], VOICE_JA, p_j_mp3),
-            )
+            await synth_tts(p["text"], voices["vf"], p_a_mp3)
+            await synth_tts(p["text"], voices["vm"], p_b_mp3)
+            await synth_tts(p["ja"], VOICE_JA, p_j_mp3)
 
             p_a_wav = tmp_dir / f"{pid}_a.wav"
             p_b_wav = tmp_dir / f"{pid}_b.wav"

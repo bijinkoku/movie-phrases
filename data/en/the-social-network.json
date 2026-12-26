@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "the-social-network",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "ソーシャル・ネットワーク",
+    "titleOriginal": "The Social Network",
+    "year": 2010,
+    "genre": [
+      "ビジネスドラマ",
+      "IT・起業"
+    ],
+    "level": "中級",
+    "tagline": "スタートアップの熱狂と鋭い交渉を駆け抜ける実用英語80選",
+    "description": "キレのある議論からプロダクト開発の熱狂、急成長と投資交渉、そして共同創業者同士のすれ違いまで。『ソーシャル・ネットワーク』の知的なスピード感に沿って、IT・ビジネス・日常の議論で即戦力になる実用英語80フレーズを収録しました。",
+    "themeColor": "#1e3a8a",
+    "accentColor": "#38bdf8",
+    "bgGradient": [
+      "#0a1020",
+      "#1e3a8a"
+    ],
+    "motifIcon": "🌐",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "深夜の学生寮の窓に光る青いモニターの光と、世界中へ広がるネットワークの線画",
+      "coverPath": "assets/covers/en-the-social-network.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/the-social-network_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%BB%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "早口な議論と知的な衝突",
+      "icon": "⚡",
+      "desc": "テンポの速い会話で自分の意見をぶつけ、切り返す表現"
+    },
+    {
+      "id": "ch02",
+      "title": "アイデア誕生と開発の熱狂",
+      "icon": "💻",
+      "desc": "新しいサービスを着想し、一気に形にしていく表現"
+    },
+    {
+      "id": "ch03",
+      "title": "急成長とバズの手応え",
+      "icon": "📈",
+      "desc": "プロダクトが話題になり、一気に広がる瞬間の表現"
+    },
+    {
+      "id": "ch04",
+      "title": "起業とビジネスの現実",
+      "icon": "💼",
+      "desc": "収益化・投資家・成長戦略を巡るリアルなビジネス表現"
+    },
+    {
+      "id": "ch05",
+      "title": "価値観のズレと亀裂",
+      "icon": "💔",
+      "desc": "親友やパートナーとの間に生まれるすれ違いの表現"
+    },
+    {
+      "id": "ch06",
+      "title": "裏切りと権利の主張",
+      "icon": "⚖️",
+      "desc": "契約・持分・知的財産を巡って強く主張する表現"
+    },
+    {
+      "id": "ch07",
+      "title": "証言の場と鋭い追及",
+      "icon": "🎙️",
+      "desc": "質問をかわし、冷静に切り返すディベート・交渉表現"
+    },
+    {
+      "id": "ch08",
+      "title": "成功の代償と孤独",
+      "icon": "🌐",
+      "desc": "大きな成功のあとに残る本音と静かな余韻の表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "sn-01",
+      "chapter": "ch01",
+      "text": "That can't possibly be true.",
+      "ja": "そんなの絶対にありえないよ。",
+      "textbook": "That is completely impossible to believe.",
+      "pronunciationTip": "ザット キャント ポシブリィ ビー トゥルー",
+      "nuance": "相手の突飛な主張に対して「いや、それはさすがに無理がある」とツッコむときの自然な強調表現。",
+      "casual": 2,
+      "alt": [
+        "There's no way that's true.",
+        "I find that hard to believe."
+      ]
+    },
+    {
+      "id": "sn-02",
+      "chapter": "ch01",
+      "text": "What would account for that?",
+      "ja": "一体どうしてそうなるんだ？",
+      "textbook": "What could explain that phenomenon?",
+      "pronunciationTip": "ワット ウッド アカウント フォー ザット",
+      "nuance": "データや事実の理由・原因を論理的に尋ねるときに使える知的な表現。account for は「説明する・割合を占める」。",
+      "casual": 1,
+      "alt": [
+        "How do you explain that?",
+        "What's behind those numbers?"
+      ]
+    },
+    {
+      "id": "sn-03",
+      "chapter": "ch01",
+      "text": "Are you even listening to me?",
+      "ja": "ねえ、ちゃんと私の話聞いてる？",
+      "textbook": "Are you paying attention to what I am saying?",
+      "pronunciationTip": "アー ユー イーヴン リスニング トゥ ミー",
+      "nuance": "相手が自分の世界に入り込んで話を聞いていないときに、少し呆れながら呼び戻す日常頻出フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Did you hear a word I said?",
+        "Are you paying attention?"
+      ]
+    },
+    {
+      "id": "sn-04",
+      "chapter": "ch01",
+      "text": "That's not what I meant.",
+      "ja": "そういう意味で言ったんじゃない。",
+      "textbook": "You misunderstood my intention.",
+      "pronunciationTip": "ザッツ ノット ワット アイ メント",
+      "nuance": "言葉足らずや誤解をすぐさま訂正するときの定番表現。議論や会議で欠かせない一言。",
+      "casual": 2,
+      "alt": [
+        "You took that the wrong way.",
+        "Let me rephrase that."
+      ]
+    },
+    {
+      "id": "sn-05",
+      "chapter": "ch01",
+      "text": "Wait, let me finish.",
+      "ja": "待って、最後まで言わせて。",
+      "textbook": "Please allow me to complete my point.",
+      "pronunciationTip": "ウェイト レット ミー フィニッシュ（let me はレミに近くなる）",
+      "nuance": "話の腰を折られたときに、テンポを保ちながら発言権を取り戻す実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hold on, hear me out.",
+        "Let me finish my thought."
+      ]
+    },
+    {
+      "id": "sn-06",
+      "chapter": "ch01",
+      "text": "You're missing the point.",
+      "ja": "論点がずれているよ。",
+      "textbook": "You are failing to grasp the main issue.",
+      "pronunciationTip": "ユア ミッシング ザ ポイント",
+      "nuance": "細かい部分にこだわって本質を見失っている相手に対して、議論を本筋に戻す定番表現。",
+      "casual": 2,
+      "alt": [
+        "That's beside the point.",
+        "You're not getting what I'm saying."
+      ]
+    },
+    {
+      "id": "sn-07",
+      "chapter": "ch01",
+      "text": "Just hear me out.",
+      "ja": "とにかく最後まで聞いてくれ。",
+      "textbook": "Please listen to my full explanation.",
+      "pronunciationTip": "ジャスト ヒア ミー アウト（hear me out をひと息で）",
+      "nuance": "反対されそうなアイデアや本音を話す前に「一旦最後まで聞いて」と頼む超頻出フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Give me a chance to explain.",
+        "Listen to me for a second."
+      ]
+    },
+    {
+      "id": "sn-08",
+      "chapter": "ch01",
+      "text": "It's not that simple.",
+      "ja": "そんなに単純な話じゃないんだ。",
+      "textbook": "The situation is more complicated than that.",
+      "pronunciationTip": "イッツ ノット ザット シンプル",
+      "nuance": "相手が物事を軽く見ているときに、背景の複雑さを落ち着いて伝える定番表現。",
+      "casual": 2,
+      "alt": [
+        "There's more to it than that.",
+        "It's a bit more complicated."
+      ]
+    },
+    {
+      "id": "sn-09",
+      "chapter": "ch01",
+      "text": "You're being way too harsh.",
+      "ja": "それはさすがに言いすぎだよ。",
+      "textbook": "Your criticism is overly severe.",
+      "pronunciationTip": "ユア ビーイング ウェイ トゥー ハーシュ",
+      "nuance": "相手の言葉がきつすぎるときにたしなめる表現。way too ～ は「あまりにも〜すぎる」の口語強調。",
+      "casual": 3,
+      "alt": [
+        "That's a little harsh.",
+        "Take it easy on him."
+      ]
+    },
+    {
+      "id": "sn-10",
+      "chapter": "ch01",
+      "text": "I'm done with this conversation.",
+      "ja": "この話はもう終わりにする。",
+      "textbook": "I do not wish to continue this discussion.",
+      "pronunciationTip": "アイム ダン ウィズ ディス カンヴァセイション",
+      "nuance": "平行線の議論や感情的な衝突をきっぱり打ち切るときの強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "We're done talking.",
+        "I'm out of here."
+      ]
+    },
+    {
+      "id": "sn-11",
+      "chapter": "ch02",
+      "text": "I have an idea.",
+      "ja": "いいアイデアがあるんだ。",
+      "textbook": "I have thought of a proposal.",
+      "pronunciationTip": "アイ ハヴ アン アイディア（have an がつながってハヴァン）",
+      "nuance": "新しい企画や解決策をひらめいた瞬間に切り出す、シンプルで万能な一言。",
+      "casual": 2,
+      "alt": [
+        "Hear this out—I've got an idea.",
+        "What if we try this?"
+      ]
+    },
+    {
+      "id": "sn-12",
+      "chapter": "ch02",
+      "text": "I need that algorithm.",
+      "ja": "あのアルゴリズムが必要なんだ。",
+      "textbook": "I require the formula you created.",
+      "pronunciationTip": "アイ ニード ザット アルゴリズム",
+      "nuance": "開発や分析の現場で、仲間の技術や数式を借りたいときにストレートに伝えるIT英語表現。",
+      "casual": 2,
+      "alt": [
+        "Can I use your formula?",
+        "I need the logic you used."
+      ]
+    },
+    {
+      "id": "sn-13",
+      "chapter": "ch02",
+      "text": "Let's build it tonight.",
+      "ja": "今夜のうちに作ってしまおう。",
+      "textbook": "Let us start developing it right away tonight.",
+      "pronunciationTip": "レッツ ビルド イット トゥナイト（build it がつながる）",
+      "nuance": "スタートアップらしいスピード感で「思いついたら即実装しよう」と仲間を巻き込む一言。",
+      "casual": 3,
+      "alt": [
+        "Let's get a prototype up tonight.",
+        "Let's ship it tonight."
+      ]
+    },
+    {
+      "id": "sn-14",
+      "chapter": "ch02",
+      "text": "I'm wired in.",
+      "ja": "今、完全に集中モードに入っている（話しかけないで）。",
+      "textbook": "I am deeply focused on my work right now.",
+      "pronunciationTip": "アイム ワイヤード イン（wired in がつながる）",
+      "nuance": "ヘッドホンをつけてコーディングや作業に没頭している状態を指す、エンジニア界隈で愛されるクールな表現。",
+      "casual": 3,
+      "alt": [
+        "I'm in the zone.",
+        "I'm heads-down right now."
+      ]
+    },
+    {
+      "id": "sn-15",
+      "chapter": "ch02",
+      "text": "People want exclusivity.",
+      "ja": "人が求めているのは特別感（限定性）なんだ。",
+      "textbook": "Users are attracted to exclusive access.",
+      "pronunciationTip": "ピープル ウォント イクスクルーシヴィティ",
+      "nuance": "マーケティングやプロダクト設計で「選ばれた人だけが使える魅力」を語るときのキーワード。",
+      "casual": 1,
+      "alt": [
+        "Exclusivity drives demand.",
+        "People love feeling invited."
+      ]
+    },
+    {
+      "id": "sn-16",
+      "chapter": "ch02",
+      "text": "Keep it clean and simple.",
+      "ja": "すっきりシンプルに保とう。",
+      "textbook": "Maintain a clean and minimal design.",
+      "pronunciationTip": "キープ イット クリーン アン シンプル",
+      "nuance": "UIデザインやプレゼン資料、文章作りまで、無駄を削ぎ落としたいときに万能で使える表現。",
+      "casual": 2,
+      "alt": [
+        "Less is more.",
+        "Don't overcomplicate it."
+      ]
+    },
+    {
+      "id": "sn-17",
+      "chapter": "ch02",
+      "text": "We're onto something big.",
+      "ja": "これはすごいものをつかんだぞ。",
+      "textbook": "We have discovered a very promising opportunity.",
+      "pronunciationTip": "ウィア オントゥ サムシング ビッグ",
+      "nuance": "手応えを感じた瞬間にチームでワクワクを共有する定番フレーズ。be onto something は「いい線いっている」。",
+      "casual": 3,
+      "alt": [
+        "This could be huge.",
+        "We've really got something here."
+      ]
+    },
+    {
+      "id": "sn-18",
+      "chapter": "ch02",
+      "text": "Drop the 'the'. Just keep it cleaner.",
+      "ja": "余計な冠詞（飾り）は削ろう。その方がスマートだ。",
+      "textbook": "Remove unnecessary words to make the name sharper.",
+      "pronunciationTip": "ドロップ ザ ジー ジャスト キープ イット クリーナー",
+      "nuance": "ネーミングやコピーを研ぎ澄ますときの象徴的な言い回し。drop ～ で「〜を外す・削る」。",
+      "casual": 2,
+      "alt": [
+        "Cut the extra words—it's cleaner.",
+        "Shorten the name; it hits harder."
+      ]
+    },
+    {
+      "id": "sn-19",
+      "chapter": "ch02",
+      "text": "Can you pull an all-nighter?",
+      "ja": "徹夜いける？",
+      "textbook": "Are you able to work through the night?",
+      "pronunciationTip": "キャン ユー プル アン オールナイター",
+      "nuance": "締め切り前やリリース直前に仲間へ聞く超定番の口語表現。pull an all-nighter＝徹夜する。",
+      "casual": 3,
+      "alt": [
+        "Are you up for staying up late?",
+        "Can we push through tonight?"
+      ]
+    },
+    {
+      "id": "sn-20",
+      "chapter": "ch02",
+      "text": "Let's launch it and see what happens.",
+      "ja": "とりあえず公開して反応を見よう。",
+      "textbook": "Let us release it and observe the user response.",
+      "pronunciationTip": "レッツ ローンチ イット アン シー ワット ハプンズ",
+      "nuance": "完璧を待つよりまず世に出して検証するという、現代のビジネス・開発にそのまま使える姿勢のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's push it live and test the waters.",
+        "Let's ship it and iterate."
+      ]
+    },
+    {
+      "id": "sn-21",
+      "chapter": "ch03",
+      "text": "It's blowing up.",
+      "ja": "すごい勢いでバズってるよ。",
+      "textbook": "It is gaining popularity very rapidly.",
+      "pronunciationTip": "イッツ ブロウイング アップ",
+      "nuance": "SNS投稿やアプリ、ニュースなどが爆発的に拡散しているときにネイティブが真っ先に使う表現。",
+      "casual": 3,
+      "alt": [
+        "It's going viral.",
+        "The numbers are skyrocketing."
+      ]
+    },
+    {
+      "id": "sn-22",
+      "chapter": "ch03",
+      "text": "The server just crashed.",
+      "ja": "サーバーが落ちたぞ。",
+      "textbook": "Our server has stopped responding due to high traffic.",
+      "pronunciationTip": "ザ サーバー ジャスト クラッシュト",
+      "nuance": "アクセス殺到でシステムがダウンした瞬間のリアルな一言。IT現場では日常茶飯事の重要フレーズ。",
+      "casual": 2,
+      "alt": [
+        "The site went down.",
+        "We're getting way too much traffic."
+      ]
+    },
+    {
+      "id": "sn-23",
+      "chapter": "ch03",
+      "text": "Half the campus signed up.",
+      "ja": "キャンパスの半数が登録したんだ。",
+      "textbook": "Fifty percent of the students have registered.",
+      "pronunciationTip": "ハーフ ザ キャンパス サインド アップ（signed up がつながる）",
+      "nuance": "驚異的な広がり方を具体的な数字・割合で伝えるときの自然な表現。sign up＝登録する。",
+      "casual": 2,
+      "alt": [
+        "Everyone on campus is using it.",
+        "Sign-ups are through the roof."
+      ]
+    },
+    {
+      "id": "sn-24",
+      "chapter": "ch03",
+      "text": "We need to scale fast.",
+      "ja": "急いで規模を拡大しないといけない。",
+      "textbook": "We must expand our capacity quickly.",
+      "pronunciationTip": "ウィー ニード トゥ スケイル ファスト",
+      "nuance": "スタートアップやビジネスで「急成長に合わせて体制・システムを拡張する」と言うときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We have to grow quickly.",
+        "It's time to ramp things up."
+      ]
+    },
+    {
+      "id": "sn-25",
+      "chapter": "ch03",
+      "text": "People can't stop refreshing the page.",
+      "ja": "みんなページを更新する手が止まらないんだ。",
+      "textbook": "Users are constantly reloading the page.",
+      "pronunciationTip": "ピープル キャント ストップ リフレッシング ザ ペイジ",
+      "nuance": "サービスの中毒性や熱狂ぶりを生き生きと描写する表現。refresh the page は日常IT英語の基本。",
+      "casual": 2,
+      "alt": [
+        "Users are hooked on it.",
+        "People are glued to their screens."
+      ]
+    },
+    {
+      "id": "sn-26",
+      "chapter": "ch03",
+      "text": "Word is spreading fast.",
+      "ja": "口コミがすごい速さで広がっている。",
+      "textbook": "News about this is traveling very quickly.",
+      "pronunciationTip": "ワード イズ スプレッディング ファスト",
+      "nuance": "広告なしでも評判や噂が一気に広まっている状況を伝える、ビジネスにも日常にも便利なイディオム。",
+      "casual": 2,
+      "alt": [
+        "Everyone's talking about it.",
+        "It's catching on quickly."
+      ]
+    },
+    {
+      "id": "sn-27",
+      "chapter": "ch03",
+      "text": "Don't mess with the user experience.",
+      "ja": "ユーザー体験を台無しにするな。",
+      "textbook": "Do not compromise the quality of the user experience.",
+      "pronunciationTip": "ドウント メス ウィズ ジ ユーザー イクスピアリアンス",
+      "nuance": "目先の利益や余計な機能でプロダクトの心地よさを壊したくないときの強いこだわり表現。",
+      "casual": 3,
+      "alt": [
+        "Protect the product experience.",
+        "Don't ruin what makes it great."
+      ]
+    },
+    {
+      "id": "sn-28",
+      "chapter": "ch03",
+      "text": "We're expanding to new markets.",
+      "ja": "新しい市場へ展開していくぞ。",
+      "textbook": "We are entering additional regions and segments.",
+      "pronunciationTip": "ウィア イクスパンディング トゥ ニュー マーケッツ",
+      "nuance": "次のフェーズへ事業を広げる宣言。プレゼンやチームミーティングでそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "We're rolling this out nationwide.",
+        "It's time to take this to the next level."
+      ]
+    },
+    {
+      "id": "sn-29",
+      "chapter": "ch03",
+      "text": "The momentum is unreal.",
+      "ja": "この勢いは信じられないレベルだ。",
+      "textbook": "Our current growth rate is extraordinary.",
+      "pronunciationTip": "ザ モメンタム イズ アンリアル",
+      "nuance": "勢い・弾み（momentum）が止まらない興奮を表す、ビジネスでもスポーツでも頻出の表現。",
+      "casual": 3,
+      "alt": [
+        "We've got insane momentum.",
+        "There's no stopping us now."
+      ]
+    },
+    {
+      "id": "sn-30",
+      "chapter": "ch03",
+      "text": "We can't afford any downtime.",
+      "ja": "サービスを止めるわけにはいかない。",
+      "textbook": "We cannot allow the system to go offline.",
+      "pronunciationTip": "ウィー キャント アフォード エニ ダウンタイム",
+      "nuance": "can't afford ～（〜する余裕はない・許されない）はビジネスで超頻出。downtime＝システム停止時間。",
+      "casual": 2,
+      "alt": [
+        "The site has to stay up.",
+        "We can't risk going offline."
+      ]
+    },
+    {
+      "id": "sn-31",
+      "chapter": "ch04",
+      "text": "Think bigger.",
+      "ja": "もっと大きなスケールで考えろ。",
+      "textbook": "Set your sights on a much larger goal.",
+      "pronunciationTip": "シンク ビガー",
+      "nuance": "目先の小さな成功に満足せず、世界規模のビジョンを持つよう鼓舞する短い名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Aim higher.",
+        "Don't sell yourself short."
+      ]
+    },
+    {
+      "id": "sn-32",
+      "chapter": "ch04",
+      "text": "It's too early to monetize.",
+      "ja": "収益化するにはまだ早すぎる。",
+      "textbook": "It is premature to focus on generating revenue.",
+      "pronunciationTip": "イッツ トゥー アーリィ トゥ マネタイズ",
+      "nuance": "ユーザー数拡大を優先すべき段階で、広告や課金を急ぐ意見を抑えるときのスタートアップ定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's focus on growth before revenue.",
+        "We shouldn't put ads on it yet."
+      ]
+    },
+    {
+      "id": "sn-33",
+      "chapter": "ch04",
+      "text": "Investors care about growth.",
+      "ja": "投資家が重視するのは成長率だ。",
+      "textbook": "Investors prioritize rapid expansion above all.",
+      "pronunciationTip": "インヴェスターズ ケア アバウト グロウス",
+      "nuance": "資金調達や事業戦略を語るときにそのまま使える、簡潔で説得力のあるビジネス英語。",
+      "casual": 1,
+      "alt": [
+        "It's all about user growth right now.",
+        "Growth is the metric that matters."
+      ]
+    },
+    {
+      "id": "sn-34",
+      "chapter": "ch04",
+      "text": "Let's pitch this to the investors.",
+      "ja": "投資家たちにこれをプレゼンしよう。",
+      "textbook": "Let us present our business proposal to investors.",
+      "pronunciationTip": "レッツ ピッチ ディス トゥ ジ インヴェスターズ",
+      "nuance": "pitch は「短い時間でアイデアを売り込む」という意味のビジネス超頻出動詞。",
+      "casual": 2,
+      "alt": [
+        "Let's get in front of some VCs.",
+        "It's time to make our pitch."
+      ]
+    },
+    {
+      "id": "sn-35",
+      "chapter": "ch04",
+      "text": "What's our revenue model?",
+      "ja": "収益モデルはどうなっているんだ？",
+      "textbook": "How do we plan to generate income?",
+      "pronunciationTip": "ワッツ アワ レヴェニュー モデル",
+      "nuance": "会議や面接、新規事業の検討で必ずと言っていいほど飛び出す基本のビジネス質問。",
+      "casual": 1,
+      "alt": [
+        "How are we going to make money?",
+        "What's the business model here?"
+      ]
+    },
+    {
+      "id": "sn-36",
+      "chapter": "ch04",
+      "text": "Don't ruin the vibe with ads.",
+      "ja": "広告で空気を壊すなよ。",
+      "textbook": "Do not spoil the atmosphere by adding advertisements.",
+      "pronunciationTip": "ドウント ルーイン ザ ヴァイブ ウィズ アッズ",
+      "nuance": "サービスのクールさや世界観を守りたいというクリエイター寄りの視点をカジュアルに伝える表現。",
+      "casual": 3,
+      "alt": [
+        "Ads will kill the cool factor.",
+        "Keep it ad-free for now."
+      ]
+    },
+    {
+      "id": "sn-37",
+      "chapter": "ch04",
+      "text": "We're moving to California.",
+      "ja": "カリフォルニア（シリコンバレー）へ拠点を移すよ。",
+      "textbook": "We are relocating our operations to California.",
+      "pronunciationTip": "ウィア ムーヴィング トゥ カリフォルニア",
+      "nuance": "現在進行形で「近々〜する予定だ」と決まった動きを伝える、日常会話で最も自然な未来表現。",
+      "casual": 2,
+      "alt": [
+        "We're heading out west.",
+        "We're relocating the team."
+      ]
+    },
+    {
+      "id": "sn-38",
+      "chapter": "ch04",
+      "text": "You don't know what you have here.",
+      "ja": "自分がどれほどすごいものを持っているか分かっていないね。",
+      "textbook": "You underestimate the true value of your creation.",
+      "pronunciationTip": "ユー ドウント ノウ ワット ユー ハヴ ヒア",
+      "nuance": "目の前の才能やプロダクトの計り知れない価値を相手に見抜いて伝える印象的な一言。",
+      "casual": 2,
+      "alt": [
+        "This is worth way more than you think.",
+        "You're sitting on a goldmine."
+      ]
+    },
+    {
+      "id": "sn-39",
+      "chapter": "ch04",
+      "text": "Make it happen.",
+      "ja": "なんとか実現させてくれ。",
+      "textbook": "Please ensure that this gets accomplished.",
+      "pronunciationTip": "メイク イット ハプン（make it がメイキッに近づく）",
+      "nuance": "細かい手順は任せるから結果を出してほしい、と信頼やプレッシャーを込めて伝えるビジネス定番句。",
+      "casual": 2,
+      "alt": [
+        "Get it done.",
+        "Figure out a way."
+      ]
+    },
+    {
+      "id": "sn-40",
+      "chapter": "ch04",
+      "text": "Let's close the deal.",
+      "ja": "この契約をまとめよう。",
+      "textbook": "Let us finalize the agreement.",
+      "pronunciationTip": "レッツ クロウズ ザ ディール",
+      "nuance": "商談や資金調達の最終段階で「よし、決めよう」と合意を取りにいくときの必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's seal the deal.",
+        "Let's get this signed."
+      ]
+    },
+    {
+      "id": "sn-41",
+      "chapter": "ch05",
+      "text": "Why wasn't I told about this?",
+      "ja": "どうして僕にこれを教えてくれなかったんだ？",
+      "textbook": "Why was I not informed of this decision?",
+      "pronunciationTip": "ワイ ワズント アイ トウルド アバウト ディス",
+      "nuance": "大事な決定から外されていたことに気づいたときの、戸惑いと怒りが混じるリアルな質問。",
+      "casual": 2,
+      "alt": [
+        "Why did you keep me in the dark?",
+        "How come nobody told me?"
+      ]
+    },
+    {
+      "id": "sn-42",
+      "chapter": "ch05",
+      "text": "You're shutting me out.",
+      "ja": "僕を仲間外れにしているだろう。",
+      "textbook": "You are deliberately excluding me from the team.",
+      "pronunciationTip": "ユア シャッティング ミー アウト",
+      "nuance": "shut someone out＝人を締め出す・心や輪から遠ざける。人間関係の亀裂を的確に表す句動詞。",
+      "casual": 2,
+      "alt": [
+        "You're pushing me aside.",
+        "You're cutting me out of the loop."
+      ]
+    },
+    {
+      "id": "sn-43",
+      "chapter": "ch05",
+      "text": "I thought we were partners.",
+      "ja": "僕たちは対等なパートナーだと思っていたのに。",
+      "textbook": "I believed we were equal partners in this.",
+      "pronunciationTip": "アイ ソート ウィー ワー パートナーズ",
+      "nuance": "信頼関係が崩れ始めたときに、相手の裏切りや距離感を静かに問い詰める一言。",
+      "casual": 2,
+      "alt": [
+        "We were supposed to build this together.",
+        "I thought we were in this as equals."
+      ]
+    },
+    {
+      "id": "sn-44",
+      "chapter": "ch05",
+      "text": "Don't trust him.",
+      "ja": "あいつを信用するな。",
+      "textbook": "I advise you not to place your trust in him.",
+      "pronunciationTip": "ドウント トラスト ヒム（trust him の h は弱くなりがち）",
+      "nuance": "危うい人物に惹かれていく親友に対して、率直に警告するときの短いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Be careful around him.",
+        "I have a bad feeling about him."
+      ]
+    },
+    {
+      "id": "sn-45",
+      "chapter": "ch05",
+      "text": "We're not on the same page anymore.",
+      "ja": "もう僕たちの認識は噛み合っていない。",
+      "textbook": "We no longer share the same vision or goals.",
+      "pronunciationTip": "ウィア ノット オン ザ セイム ペイジ エニモア",
+      "nuance": "on the same page（同じ認識・足並みが揃っている）はビジネス英語の超頻出イディオム。",
+      "casual": 2,
+      "alt": [
+        "We want different things now.",
+        "Our visions don't align anymore."
+      ]
+    },
+    {
+      "id": "sn-46",
+      "chapter": "ch05",
+      "text": "You've changed.",
+      "ja": "君は変わってしまったな。",
+      "textbook": "You are no longer the person you used to be.",
+      "pronunciationTip": "ユーヴ チェインジド",
+      "nuance": "成功や環境の変化によって昔の良さを失ってしまった相手に向ける、短くも重いひとこと。",
+      "casual": 2,
+      "alt": [
+        "You're not the same person anymore.",
+        "Success got to your head."
+      ]
+    },
+    {
+      "id": "sn-47",
+      "chapter": "ch05",
+      "text": "I did my part.",
+      "ja": "僕は自分の役割を果たしたよ。",
+      "textbook": "I fulfilled my responsibilities.",
+      "pronunciationTip": "アイ ディド マイ パート",
+      "nuance": "チーム内で責任の所在を巡って言い合いになったときに、自分の貢献をはっきり主張する表現。",
+      "casual": 2,
+      "alt": [
+        "I held up my end of the deal.",
+        "I did everything I was supposed to do."
+      ]
+    },
+    {
+      "id": "sn-48",
+      "chapter": "ch05",
+      "text": "That's a huge mistake.",
+      "ja": "それは大きな間違いだ。",
+      "textbook": "That decision is a serious error.",
+      "pronunciationTip": "ザッツ ア ヒュージ ミステイク",
+      "nuance": "相手の判断に強く反対するときに、遠回しにせずはっきり警告するフレーズ。",
+      "casual": 2,
+      "alt": [
+        "You're making a big mistake.",
+        "You're going to regret this."
+      ]
+    },
+    {
+      "id": "sn-49",
+      "chapter": "ch05",
+      "text": "We need to talk, face to face.",
+      "ja": "直接会って話す必要がある。",
+      "textbook": "We should discuss this matter in person.",
+      "pronunciationTip": "ウィー ニード トゥ トーク フェイス トゥ フェイス",
+      "nuance": "メールや電話では済ませられない大事な話を切り出すときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Let's talk in person.",
+        "We need to sit down and talk."
+      ]
+    },
+    {
+      "id": "sn-50",
+      "chapter": "ch05",
+      "text": "You froze the account?",
+      "ja": "口座を凍結したのか？",
+      "textbook": "Did you actually freeze our business account?",
+      "pronunciationTip": "ユー フロウズ ジ アカウント",
+      "nuance": "語尾を上げて驚きを込める平叙文疑問。相手の強硬手段に言葉を失う瞬間のリアルな言い方。",
+      "casual": 2,
+      "alt": [
+        "You actually cut off our funding?",
+        "Why would you freeze the account?"
+      ]
+    },
+    {
+      "id": "sn-51",
+      "chapter": "ch06",
+      "text": "Read the fine print.",
+      "ja": "細かい契約条項をちゃんと読め。",
+      "textbook": "Review all the detailed terms carefully.",
+      "pronunciationTip": "リード ザ ファイン プリント",
+      "nuance": "fine print は契約書の隅に小さく書かれた重要条件のこと。ビジネスでも日常の買い物でも超頻出。",
+      "casual": 2,
+      "alt": [
+        "Check the small print.",
+        "Don't sign without reading every word."
+      ]
+    },
+    {
+      "id": "sn-52",
+      "chapter": "ch06",
+      "text": "My shares were diluted.",
+      "ja": "僕の持ち株が希薄化されたんだ。",
+      "textbook": "My ownership percentage was significantly reduced.",
+      "pronunciationTip": "マイ シェアズ ワー ダイリューティッド",
+      "nuance": "スタートアップや株式投資で重要なビジネス英語。dilute＝薄める・持分比率を下げる。",
+      "casual": 1,
+      "alt": [
+        "My stake got wiped out.",
+        "They cut my equity down to nothing."
+      ]
+    },
+    {
+      "id": "sn-53",
+      "chapter": "ch06",
+      "text": "You stole our idea.",
+      "ja": "君は僕たちのアイデアを盗んだ。",
+      "textbook": "You took our concept without permission.",
+      "pronunciationTip": "ユー ストウル アワ アイディア",
+      "nuance": "権利侵害をストレートに訴える表現。知的財産（intellectual property）の議論の出発点になる一言。",
+      "casual": 2,
+      "alt": [
+        "You ripped off our concept.",
+        "That was our intellectual property."
+      ]
+    },
+    {
+      "id": "sn-54",
+      "chapter": "ch06",
+      "text": "I deserved to know.",
+      "ja": "僕には知る権利があったはずだ。",
+      "textbook": "I had every right to be informed.",
+      "pronunciationTip": "アイ ディザーヴド トゥ ノウ",
+      "nuance": "deserve to V（〜するに値する・当然だ）は、自分の正当な権利や評価を訴えるときに非常に重宝する。",
+      "casual": 2,
+      "alt": [
+        "You owed me the truth.",
+        "I had a right to know."
+      ]
+    },
+    {
+      "id": "sn-55",
+      "chapter": "ch06",
+      "text": "I was set up.",
+      "ja": "ハメられたんだ。",
+      "textbook": "I was deliberately tricked into this position.",
+      "pronunciationTip": "アイ ワズ セット アップ（set up がセラップに近づく）",
+      "nuance": "罠にかけられた、意図的に不利な状況に追い込まれたと気づいたときの定番表現。",
+      "casual": 3,
+      "alt": [
+        "You tricked me into signing.",
+        "This whole thing was a setup."
+      ]
+    },
+    {
+      "id": "sn-56",
+      "chapter": "ch06",
+      "text": "You're going to hear from my lawyer.",
+      "ja": "僕の弁護士から連絡がいくからな。",
+      "textbook": "My legal counsel will be contacting you.",
+      "pronunciationTip": "ユア ゴナ ヒア フロム マイ ロイヤー",
+      "nuance": "法的措置を辞さない姿勢を伝えるアメリカドラマ・ビジネス映画の定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'll see you in court.",
+        "My lawyers will handle this."
+      ]
+    },
+    {
+      "id": "sn-57",
+      "chapter": "ch06",
+      "text": "Don't sign anything without a lawyer.",
+      "ja": "弁護士なしでは何にも署名するな。",
+      "textbook": "Never sign a contract without legal advice.",
+      "pronunciationTip": "ドウント サイン エニシング ウィズアウト ア ロイヤー",
+      "nuance": "契約トラブルを防ぐための鉄則。海外での契約や仕事の場面でも覚えておきたい実用的アドバイス。",
+      "casual": 2,
+      "alt": [
+        "Have your lawyer look it over first.",
+        "Never sign on the spot."
+      ]
+    },
+    {
+      "id": "sn-58",
+      "chapter": "ch06",
+      "text": "That's a breach of trust.",
+      "ja": "それは信頼への裏切りだ。",
+      "textbook": "That action violates the trust between us.",
+      "pronunciationTip": "ザッツ ア ブリーチ オヴ トラスト",
+      "nuance": "契約違反（breach of contract）と同じ形で、人間関係の信頼を破られたことを知的に表現できる。",
+      "casual": 1,
+      "alt": [
+        "You broke my trust.",
+        "That's completely unacceptable."
+      ]
+    },
+    {
+      "id": "sn-59",
+      "chapter": "ch06",
+      "text": "I want my name back on the masthead.",
+      "ja": "創業者リストに僕の名前を戻してほしい。",
+      "textbook": "I want my credit restored as a co-founder.",
+      "pronunciationTip": "アイ ウォント マイ ネイム バック オン ザ マストヘッド",
+      "nuance": "正当なクレジット（功績の明記）を取り戻そうとする表現。I want my name back on ～ は応用しやすい。",
+      "casual": 2,
+      "alt": [
+        "Give me the credit I earned.",
+        "Put my name back where it belongs."
+      ]
+    },
+    {
+      "id": "sn-60",
+      "chapter": "ch06",
+      "text": "We're facing two separate lawsuits.",
+      "ja": "僕たちは2つの別々の訴訟を抱えているんだ。",
+      "textbook": "We are currently dealing with two legal actions.",
+      "pronunciationTip": "ウィア フェイシング トゥー セパレイト ロースーツ",
+      "nuance": "be facing ～（〜に直面している）は、ビジネス上の課題や危機を報告するときの定番動詞。",
+      "casual": 1,
+      "alt": [
+        "We're getting sued on two fronts.",
+        "We have two legal battles on our hands."
+      ]
+    },
+    {
+      "id": "sn-61",
+      "chapter": "ch07",
+      "text": "Do I have your full attention?",
+      "ja": "ちゃんとこちらに集中していただけますか？",
+      "textbook": "May I have your complete attention, please?",
+      "pronunciationTip": "ドゥ アイ ハヴ ユア フル アテンション",
+      "nuance": "よそ見や上の空の相手に対し、丁寧でありながらピシッと釘を刺すビジネス・交渉の名フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Are you paying attention?",
+        "Could you focus on the question?"
+      ]
+    },
+    {
+      "id": "sn-62",
+      "chapter": "ch07",
+      "text": "You have part of my attention.",
+      "ja": "必要な分だけは聞いていますよ。",
+      "textbook": "I am giving this only the attention it requires.",
+      "pronunciationTip": "ユー ハヴ パート オヴ マイ アテンション",
+      "nuance": "挑発的な質問をクールにかわす切り返し。ビジネスディベートでもユーモアを込めて使える。",
+      "casual": 2,
+      "alt": [
+        "I'm listening, go ahead.",
+        "You have as much attention as you need."
+      ]
+    },
+    {
+      "id": "sn-63",
+      "chapter": "ch07",
+      "text": "Answer the question, please.",
+      "ja": "質問に答えてください。",
+      "textbook": "Please provide a direct answer to the question.",
+      "pronunciationTip": "アンサー ザ クエスチョン プリーズ",
+      "nuance": "話をそらす相手に対して、論点を逃さずストレートな返答を求める短い一言。",
+      "casual": 1,
+      "alt": [
+        "Just answer yes or no.",
+        "Don't dodge the question."
+      ]
+    },
+    {
+      "id": "sn-64",
+      "chapter": "ch07",
+      "text": "Let's stick to the facts.",
+      "ja": "事実に基づいて話しましょう。",
+      "textbook": "Let us focus strictly on the verified facts.",
+      "pronunciationTip": "レッツ スティック トゥ ザ ファクツ",
+      "nuance": "感情論や憶測に流れそうな会議を冷静に引き戻す、ビジネス英語の超重要フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Let's look at the evidence.",
+        "Stick to what we know for sure."
+      ]
+    },
+    {
+      "id": "sn-65",
+      "chapter": "ch07",
+      "text": "For the record, I disagree.",
+      "ja": "記録のために言っておきますが、私は反対です。",
+      "textbook": "Please note officially that I do not agree.",
+      "pronunciationTip": "フォー ザ レコード アイ ディスアグリー",
+      "nuance": "for the record は「はっきりさせておくと・念のため言っておくと」という意味で、会議でも日常でもよく使われる。",
+      "casual": 1,
+      "alt": [
+        "Just to be clear, I don't agree.",
+        "I want it noted that I object."
+      ]
+    },
+    {
+      "id": "sn-66",
+      "chapter": "ch07",
+      "text": "That's out of context.",
+      "ja": "それは文脈を切り取っています。",
+      "textbook": "That statement is being quoted without its proper context.",
+      "pronunciationTip": "ザッツ アウト オヴ カンテクスト",
+      "nuance": "過去の発言やメールの一部だけを取り上げられたときに冷静に反論する知的な表現。",
+      "casual": 2,
+      "alt": [
+        "You're twisting my words.",
+        "That's not the full context."
+      ]
+    },
+    {
+      "id": "sn-67",
+      "chapter": "ch07",
+      "text": "I don't recall saying that.",
+      "ja": "そう言った記憶はありません。",
+      "textbook": "I do not remember making that statement.",
+      "pronunciationTip": "アイ ドウント リコール セイイング ザット",
+      "nuance": "recall は remember よりフォーマル。証言やビジネスの場で慎重に答えるときの定番フレーズ。",
+      "casual": 1,
+      "alt": [
+        "I don't remember that.",
+        "Not to my recollection."
+      ]
+    },
+    {
+      "id": "sn-68",
+      "chapter": "ch07",
+      "text": "Ideas are easy; execution is everything.",
+      "ja": "アイデアは誰でも出せる。すべては実行力だ。",
+      "textbook": "Having an idea is simple, but executing it is what matters.",
+      "pronunciationTip": "アイディアズ アー イージィ イクセキューション イズ エヴリシング",
+      "nuance": "ビジネス・起業の世界で最もよく引用される本質的な考え方。プレゼンや議論でそのまま使える。",
+      "casual": 1,
+      "alt": [
+        "Talk is cheap; execution matters.",
+        "It's not who thinks of it, it's who builds it."
+      ]
+    },
+    {
+      "id": "sn-69",
+      "chapter": "ch07",
+      "text": "You don't have to answer that.",
+      "ja": "その質問には答えなくていいよ。",
+      "textbook": "You are not obligated to respond to that question.",
+      "pronunciationTip": "ユー ドウント ハフトゥ アンサー ザット",
+      "nuance": "相手が不利な質問や踏み込みすぎた質問を受けたときに、すかさずフォローする一言。",
+      "casual": 2,
+      "alt": [
+        "You can skip that question.",
+        "Don't feel pressured to answer."
+      ]
+    },
+    {
+      "id": "sn-70",
+      "chapter": "ch07",
+      "text": "Let's take a short break.",
+      "ja": "少し休憩を挟みましょう。",
+      "textbook": "Let us pause for a brief recess.",
+      "pronunciationTip": "レッツ テイク ア ショート ブレイク",
+      "nuance": "張り詰めた会議や交渉の空気を一度クールダウンさせるときに欠かせない実務フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's take five.",
+        "Let's pause and regroup."
+      ]
+    },
+    {
+      "id": "sn-71",
+      "chapter": "ch08",
+      "text": "Just settle and move on.",
+      "ja": "和解して、前に進みなよ。",
+      "textbook": "Reach a settlement and leave this behind you.",
+      "pronunciationTip": "ジャスト セトゥル アン ムーヴ オン（move on がつながる）",
+      "nuance": "勝ち負けにこだわり続けるより、現実的に決着をつけて未来へ進むよう助言する大人の表現。",
+      "casual": 2,
+      "alt": [
+        "Cut your losses and move forward.",
+        "Put this behind you."
+      ]
+    },
+    {
+      "id": "sn-72",
+      "chapter": "ch08",
+      "text": "You're not a bad person.",
+      "ja": "あなたは悪い人じゃないよ。",
+      "textbook": "You are fundamentally a good person.",
+      "pronunciationTip": "ユア ノット ア バッド パーソン",
+      "nuance": "不器用さや強がりの奥にある相手の本質を見抜いてそっと寄り添う、静かで心に残る一言。",
+      "casual": 2,
+      "alt": [
+        "Deep down, you're a good guy.",
+        "You're better than you act."
+      ]
+    },
+    {
+      "id": "sn-73",
+      "chapter": "ch08",
+      "text": "You're trying too hard.",
+      "ja": "無理して背伸びしすぎているよ。",
+      "textbook": "You are putting in excessive effort to prove yourself.",
+      "pronunciationTip": "ユア トライイング トゥー ハード",
+      "nuance": "自分を大きく見せようとしたり、悪ぶったりしている相手を優しく見抜く定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You don't have to prove anything.",
+        "Stop forcing it."
+      ]
+    },
+    {
+      "id": "sn-74",
+      "chapter": "ch08",
+      "text": "It's lonely at the top.",
+      "ja": "頂点に立つのは孤独なものだ。",
+      "textbook": "Reaching the highest level of success can be isolating.",
+      "pronunciationTip": "イッツ ロウンリィ アット ザ トップ",
+      "nuance": "リーダーや成功者が抱える独特の孤独感を表す、英語圏でよく使われる定番の言い回し。",
+      "casual": 2,
+      "alt": [
+        "Success comes with a price.",
+        "The higher you climb, the lonelier it gets."
+      ]
+    },
+    {
+      "id": "sn-75",
+      "chapter": "ch08",
+      "text": "Was it all worth it?",
+      "ja": "それだけの犠牲を払う価値はあったのか？",
+      "textbook": "Did the outcome justify everything you gave up?",
+      "pronunciationTip": "ワズ イット オール ワース イット",
+      "nuance": "大きな目標を達成したあとにふと立ち止まって自問するような、深みのある短い質問。",
+      "casual": 2,
+      "alt": [
+        "Was it worth the cost?",
+        "Do you have any regrets?"
+      ]
+    },
+    {
+      "id": "sn-76",
+      "chapter": "ch08",
+      "text": "You can't buy back a friendship.",
+      "ja": "友情はお金では買い戻せない。",
+      "textbook": "Money cannot restore a lost friendship.",
+      "pronunciationTip": "ユー キャント バイ バック ア フレンドシップ",
+      "nuance": "仕事や成功と引き換えに失った大切なものの重みを静かに語る表現。",
+      "casual": 2,
+      "alt": [
+        "Some things money can't fix.",
+        "Once trust is broken, it's hard to rebuild."
+      ]
+    },
+    {
+      "id": "sn-77",
+      "chapter": "ch08",
+      "text": "I just wanted to connect.",
+      "ja": "ただ、誰かとつながりたかっただけなんだ。",
+      "textbook": "My only real wish was to form a genuine connection.",
+      "pronunciationTip": "アイ ジャスト ウォンティッド トゥ コネクト",
+      "nuance": "どれほど大きな仕組みを作っても、根底にある人間らしい願いを素直に打ち明ける一言。",
+      "casual": 2,
+      "alt": [
+        "I just wanted to reach out.",
+        "All I wanted was to be understood."
+      ]
+    },
+    {
+      "id": "sn-78",
+      "chapter": "ch08",
+      "text": "Some doors don't open twice.",
+      "ja": "二度とは開かない扉もある。",
+      "textbook": "Certain opportunities or relationships never return.",
+      "pronunciationTip": "サム ドアズ ドウント オウプン トゥワイス",
+      "nuance": "一度逃したタイミングや失った関係は簡単には戻らないというほろ苦い教訓。",
+      "casual": 2,
+      "alt": [
+        "You don't always get a second chance.",
+        "Some bridges can't be rebuilt."
+      ]
+    },
+    {
+      "id": "sn-79",
+      "chapter": "ch08",
+      "text": "I'll keep waiting.",
+      "ja": "もう少し待ってみるよ。",
+      "textbook": "I will continue to wait patiently.",
+      "pronunciationTip": "アイル キープ ウェイティング",
+      "nuance": "返事を待ちながら画面を見つめ続けるような、静かな期待と切なさがにじむシンプルな表現。",
+      "casual": 2,
+      "alt": [
+        "I'll wait and see.",
+        "I'm still hoping to hear back."
+      ]
+    },
+    {
+      "id": "sn-80",
+      "chapter": "ch08",
+      "text": "Every success leaves a mark.",
+      "ja": "どんな成功にも、必ず傷跡（代償）が残る。",
+      "textbook": "Major achievements always come with lasting consequences.",
+      "pronunciationTip": "エヴリ サクセス リーヴズ ア マーク",
+      "nuance": "華やかな結果の裏側にある痛みや変化を静かに振り返る、余韻のある締めくくりの一言。",
+      "casual": 1,
+      "alt": [
+        "Nothing great comes without a cost.",
+        "Every win changes you."
+      ]
+    }
+  ]
+}

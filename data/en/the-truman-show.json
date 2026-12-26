@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "the-truman-show",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "トゥルーマン・ショー",
+    "titleOriginal": "The Truman Show",
+    "year": 1998,
+    "genre": [
+      "ヒューマンドラマ",
+      "SF・コメディ"
+    ],
+    "level": "初級〜中級",
+    "tagline": "完璧な日常に疑問を抱き、自分の人生へ踏み出す実用英語80選",
+    "description": "明るく穏やかなご近所あいさつ、ふとした違和感の芽生え、作り物の世界を見抜く瞬間、そして未知の扉を開けて外へ歩き出す勇気。『トゥルーマン・ショー』の物語に沿って、毎日の挨拶から本音の対話、新しい一歩を踏み出す決意まで使える実用英語80フレーズを収録しました。",
+    "themeColor": "#1d4ed8",
+    "accentColor": "#fbbf24",
+    "bgGradient": [
+      "#0f172a",
+      "#1d4ed8"
+    ],
+    "motifIcon": "🚪",
+    "homageThumbnail": {
+      "status": "ready",
+      "motif": "澄み切った青空と白い雲の壁、海へと続く白い階段、その先に開かれた一筋の出口のドア",
+      "coverPath": "assets/covers/en-the-truman-show.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/the-truman-show_full.mp3",
+      "youtubeId": "",
+      "duration": ""
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%88%E3%82%A5%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%A7%E3%83%BC+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "明るすぎる朝のあいさつ",
+      "icon": "☀️",
+      "desc": "ご近所や職場でそのまま使える気持ちのいい朝の挨拶と雑談表現"
+    },
+    {
+      "id": "ch02",
+      "title": "ふとした違和感の芽生え",
+      "icon": "📻",
+      "desc": "「あれ、変だな？」という小さな気づきや疑問を言葉にする表現"
+    },
+    {
+      "id": "ch03",
+      "title": "遠い世界への憧れと旅の夢",
+      "icon": "🏝️",
+      "desc": "行ってみたい場所・叶えたい夢・現状を変えたい気持ちを語る表現"
+    },
+    {
+      "id": "ch04",
+      "title": "噛み合わない会話と疑念",
+      "icon": "🤔",
+      "desc": "相手の不自然な態度にツッコミを入れ、真意を確かめる表現"
+    },
+    {
+      "id": "ch05",
+      "title": "真実を確かめる小さな実験",
+      "icon": "🚗",
+      "desc": "自分の目で確かめるための行動や、予想外の反応へのリアクション"
+    },
+    {
+      "id": "ch06",
+      "title": "恐れを乗り越えて海へ",
+      "icon": "⛵",
+      "desc": "トラウマや不安に向き合い、自分の意思で舵を取る表現"
+    },
+    {
+      "id": "ch07",
+      "title": "安全な世界か、自由な現実か",
+      "icon": "🎙️",
+      "desc": "安心と自由の間で揺れる対話と、自分の人生を選ぶ言葉"
+    },
+    {
+      "id": "ch08",
+      "title": "出口の扉と最後のお辞儀",
+      "icon": "🚪",
+      "desc": "新しい世界へ踏み出す爽やかな別れと希望のフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "ts-01",
+      "chapter": "ch01",
+      "text": "Good morning! How's it going?",
+      "ja": "おはよう！調子はどう？",
+      "textbook": "Good morning! How are you doing today?",
+      "pronunciationTip": "グッド モーニング ハウズ イット ゴウイング（How's it が「ハウジット」）",
+      "nuance": "アメリカ英語で最も自然で明るい朝の挨拶。ご近所さんや同僚に笑顔でさらっと使える。",
+      "casual": 3,
+      "alt": [
+        "Morning! How are you?",
+        "Hey there, how's your morning?"
+      ]
+    },
+    {
+      "id": "ts-02",
+      "chapter": "ch01",
+      "text": "In case I don't see you, good afternoon!",
+      "ja": "もし会えなかったときのために、こんにちは！",
+      "textbook": "Just in case we do not meet later, have a pleasant afternoon.",
+      "pronunciationTip": "イン ケイス アイ ドウント シー ユー グッド アフタヌーン（In case は「もし〜の場合に備えて」）",
+      "nuance": "作品を代表する陽気な口癖。in case（〜に備えて）という超実用文法が楽しく定着する。",
+      "casual": 2,
+      "alt": [
+        "Have a great rest of your day!",
+        "See you around later!"
+      ]
+    },
+    {
+      "id": "ts-03",
+      "chapter": "ch01",
+      "text": "Good evening and good night!",
+      "ja": "こんばんは、そしておやすみなさい！",
+      "textbook": "Have a lovely evening and a restful night.",
+      "pronunciationTip": "グッド イーヴニング アンド グッド ナイト（Good evening が「グディーヴニング」）",
+      "nuance": "朝のうちに夜までの挨拶をまとめて届けるチャーミングな締めくくり。テンポよく言うと明るい印象になる。",
+      "casual": 2,
+      "alt": [
+        "Have a wonderful evening!",
+        "Catch you tomorrow!"
+      ]
+    },
+    {
+      "id": "ts-04",
+      "chapter": "ch01",
+      "text": "Beautiful day, isn't it?",
+      "ja": "いい天気だね、本当に。",
+      "textbook": "The weather is very pleasant today.",
+      "pronunciationTip": "ビューティフル デイ イズント イット（米音は Beautiful の t が軽く「ビューディフル」）",
+      "nuance": "英語圏のスモールトークの王道。エレベーターや道端で誰とでも自然に会話が始められる。",
+      "casual": 2,
+      "alt": [
+        "Gorgeous weather today, huh?",
+        "Can't beat this weather!"
+      ]
+    },
+    {
+      "id": "ts-05",
+      "chapter": "ch01",
+      "text": "Have a great day at work!",
+      "ja": "お仕事頑張ってね！",
+      "textbook": "I hope you have a productive day at the office.",
+      "pronunciationTip": "ハヴ ア グレイト デイ アット ワーク（Have a が「ハヴァ」）",
+      "nuance": "家族やパートナーを見送るときの定番フレーズ。日本語の「いってらっしゃい」に一番近い英語。",
+      "casual": 2,
+      "alt": [
+        "Have a good one at work!",
+        "See you tonight, honey!"
+      ]
+    },
+    {
+      "id": "ts-06",
+      "chapter": "ch01",
+      "text": "Sorry, I'm running a little late.",
+      "ja": "ごめん、ちょっと遅れそうでさ。",
+      "textbook": "Excuse me, I am slightly behind schedule.",
+      "pronunciationTip": "ソリー アイム ラニング ア リトル レイト（running a が「ラニンガ」）",
+      "nuance": "待ち合わせや出勤で少し急いでいるときの超定番表現。be running late は毎日使える。",
+      "casual": 2,
+      "alt": [
+        "Gotta run, I'm late!",
+        "I'm a few minutes behind."
+      ]
+    },
+    {
+      "id": "ts-07",
+      "chapter": "ch01",
+      "text": "Same as usual, please.",
+      "ja": "いつものをお願いします。",
+      "textbook": "I would like my regular order, please.",
+      "pronunciationTip": "セイム アズ ユージュアル プリーズ（Same as が「セイマズ」）",
+      "nuance": "行きつけのカフェや売店で使えるこなれた注文フレーズ。",
+      "casual": 2,
+      "alt": [
+        "The usual, please.",
+        "I'll have my regular."
+      ]
+    },
+    {
+      "id": "ts-08",
+      "chapter": "ch01",
+      "text": "Couldn't be better!",
+      "ja": "これ以上ないくらい最高だよ！",
+      "textbook": "Things are going wonderfully well.",
+      "pronunciationTip": "クドゥント ビー ベダー（better は米音で「ベダー」）",
+      "nuance": "How are you? への最高にポジティブな返事。I'm fine 以外のレパートリーとして覚えておくと便利。",
+      "casual": 2,
+      "alt": [
+        "Living the dream!",
+        "Never been better!"
+      ]
+    },
+    {
+      "id": "ts-09",
+      "chapter": "ch01",
+      "text": "How's the family doing?",
+      "ja": "ご家族はみんな元気？",
+      "textbook": "How is everyone in your family?",
+      "pronunciationTip": "ハウズ ザ ファミリー ドゥイング（family は2音節寄りで「ファムリー」）",
+      "nuance": "知り合いや同僚との挨拶で相手を気遣うあたたかい定番表現。",
+      "casual": 2,
+      "alt": [
+        "How's everyone at home?",
+        "Give my best to the family."
+      ]
+    },
+    {
+      "id": "ts-10",
+      "chapter": "ch01",
+      "text": "You're always so cheerful.",
+      "ja": "君っていつも本当に明るいよね。",
+      "textbook": "You consistently maintain a very positive attitude.",
+      "pronunciationTip": "ヤー オールウェイズ ソウ チアフル（cheerful は「チアフル」）",
+      "nuance": "相手の明るさや感じの良さを素直に褒める気持ちのいいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "You're always in such a good mood.",
+        "It's nice to see you smiling."
+      ]
+    },
+    {
+      "id": "ts-11",
+      "chapter": "ch02",
+      "text": "Did you see that just now?",
+      "ja": "今の、見た？",
+      "textbook": "Did you witness what just happened?",
+      "pronunciationTip": "ディジュー シー ザット ジャスト ナウ（Did you が「ディジュー」）",
+      "nuance": "目の前で不思議なことが起きたとき、隣の人にとっさに確認する定番表現。",
+      "casual": 3,
+      "alt": [
+        "Did you just catch that?",
+        "Tell me you saw that too."
+      ]
+    },
+    {
+      "id": "ts-12",
+      "chapter": "ch02",
+      "text": "Where on earth did that come from?",
+      "ja": "一体どこからあんなものが落ちてきたんだ？",
+      "textbook": "From where could that possibly have originated?",
+      "pronunciationTip": "ウェア オン アース ディッド ザット カム フロム（earth は「アース」）",
+      "nuance": "予想外の出来事や突然のハプニングに対する自然な驚き。",
+      "casual": 2,
+      "alt": [
+        "Where did that come from?",
+        "How did that end up here?"
+      ]
+    },
+    {
+      "id": "ts-13",
+      "chapter": "ch02",
+      "text": "What a strange coincidence.",
+      "ja": "なんて奇妙な偶然だろう。",
+      "textbook": "That is a very unusual coincidence.",
+      "pronunciationTip": "ワダ ストレンジ コウインシデンス（What a が「ワダ」）",
+      "nuance": "偶然が重なったときの感嘆表現。coincidence（偶然の一致）は日常会話でも頻出の単語。",
+      "casual": 2,
+      "alt": [
+        "What are the odds of that?",
+        "That's a little too convenient."
+      ]
+    },
+    {
+      "id": "ts-14",
+      "chapter": "ch02",
+      "text": "Wait a second, listen to the radio.",
+      "ja": "ちょっと待って、ラジオを聞いてみて。",
+      "textbook": "Hold on a moment and pay attention to the radio.",
+      "pronunciationTip": "ウェイダ セカンド リスン トゥ ザ レイディオ（Wait a が「ウェイダ」、listen は t を読まない）",
+      "nuance": "何か気になる音やニュースが流れたときに相手の注意を引く一言。",
+      "casual": 2,
+      "alt": [
+        "Hold on, turn up the radio.",
+        "Did you hear what it just said?"
+      ]
+    },
+    {
+      "id": "ts-15",
+      "chapter": "ch02",
+      "text": "Am I imagining things?",
+      "ja": "私の気のせいかな？",
+      "textbook": "Could I simply be misperceiving this?",
+      "pronunciationTip": "アム アイ イマジニング シングズ（Am I が「アマイ」）",
+      "nuance": "見間違いや聞き間違いを疑うときのネイティブの超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Is it just me, or is that weird?",
+        "Are my eyes playing tricks on me?"
+      ]
+    },
+    {
+      "id": "ts-16",
+      "chapter": "ch02",
+      "text": "It's probably nothing.",
+      "ja": "たぶん気のせい（大したことない）だよ。",
+      "textbook": "It is most likely of no significance.",
+      "pronunciationTip": "イッツ プロバブリー ナッシング（probably は会話で短く「プロブリー」）",
+      "nuance": "ちょっとした違和感を自分で打ち消すときや、相手を安心させるときの自然なひとこと。",
+      "casual": 2,
+      "alt": [
+        "I'm sure it's nothing.",
+        "Forget it, never mind."
+      ]
+    },
+    {
+      "id": "ts-17",
+      "chapter": "ch02",
+      "text": "Haven't I seen you somewhere before?",
+      "ja": "以前どこかでお会いしませんでしたか？",
+      "textbook": "Have we met at some place in the past?",
+      "pronunciationTip": "ハヴント アイ シーン ユー サムウェア ビフォー（Haven't I が「ハヴンタイ」）",
+      "nuance": "見覚えのある顔に声をかけるときの自然な聞き方。",
+      "casual": 2,
+      "alt": [
+        "You look really familiar.",
+        "Do I know you from somewhere?"
+      ]
+    },
+    {
+      "id": "ts-18",
+      "chapter": "ch02",
+      "text": "That's weird. It stopped raining.",
+      "ja": "変だな。雨が止んだぞ。",
+      "textbook": "How unusual; the rain has suddenly ceased.",
+      "pronunciationTip": "ザッツ ウィアード イット ストップト レイニング（weird は「ウィアード」）",
+      "nuance": "日常のちょっとした不思議な現象を口にするときの素直な表現。",
+      "casual": 3,
+      "alt": [
+        "Huh, that's odd.",
+        "Well, that's a first."
+      ]
+    },
+    {
+      "id": "ts-19",
+      "chapter": "ch02",
+      "text": "Everybody seems to be in a hurry.",
+      "ja": "なんだかみんな急いでいるみたいだ。",
+      "textbook": "Everyone appears to be rushing right now.",
+      "pronunciationTip": "エヴリバディ シームズ トゥ ビー イン ア ハリー（in a が「イナ」）",
+      "nuance": "周囲の雰囲気を観察して伝える表現。in a hurry（急いでいる）は超基本イディオム。",
+      "casual": 2,
+      "alt": [
+        "Everyone's rushing around today.",
+        "What's the big rush?"
+      ]
+    },
+    {
+      "id": "ts-20",
+      "chapter": "ch02",
+      "text": "I can't quite put my finger on it.",
+      "ja": "はっきりとは言い表せないんだけどね。",
+      "textbook": "I cannot identify the exact cause of my feeling.",
+      "pronunciationTip": "アイ キャント クワイト プット マイ フィンガー オン イット（on it が「オニット」）",
+      "nuance": "「何かおかしいけど正体が掴めない」というもどかしさを表す最高のネイティブ慣用句。",
+      "casual": 2,
+      "alt": [
+        "I just can't figure out what's off.",
+        "Something feels weird, I just don't know what."
+      ]
+    },
+    {
+      "id": "ts-21",
+      "chapter": "ch03",
+      "text": "I've always wanted to go to Fiji.",
+      "ja": "ずっとフィジーに行ってみたいと思っていたんだ。",
+      "textbook": "Visiting Fiji has long been a dream of mine.",
+      "pronunciationTip": "アイヴ オールウェイズ ウォンティッド トゥ ゴウ トゥ フィージー（wanted to が「ウォニッドゥ」）",
+      "nuance": "I've always wanted to...（ずっと〜してみたかった）は夢や旅行先を語るときの万能表現。",
+      "casual": 2,
+      "alt": [
+        "Fiji has been on my bucket list forever.",
+        "I'd love to visit Fiji someday."
+      ]
+    },
+    {
+      "id": "ts-22",
+      "chapter": "ch03",
+      "text": "Don't you ever feel stuck?",
+      "ja": "身動きが取れないって感じること、ない？",
+      "textbook": "Do you ever feel trapped in your current routine?",
+      "pronunciationTip": "ドウンチュー エヴァー フィール スタック（Don't you が「ドウンチュー」）",
+      "nuance": "毎日同じ繰り返しに息苦しさを感じたとき、友達にそっと本音を尋ねる表現。",
+      "casual": 2,
+      "alt": [
+        "Don't you ever want a change of scenery?",
+        "Ever feel like you're in a rut?"
+      ]
+    },
+    {
+      "id": "ts-23",
+      "chapter": "ch03",
+      "text": "I want to see the world.",
+      "ja": "広い世界を見てみたいんだ。",
+      "textbook": "I wish to travel and experience different places.",
+      "pronunciationTip": "アイ ウォナ シー ザ ワールド（want to は会話で「ウォナ」）",
+      "nuance": "外の世界への純粋な好奇心を表すシンプルで普遍的なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "There's so much out there to see.",
+        "I want to explore beyond this town."
+      ]
+    },
+    {
+      "id": "ts-24",
+      "chapter": "ch03",
+      "text": "Why would you want to leave?",
+      "ja": "どうしてここを出たいなんて思うんだい？",
+      "textbook": "What makes you wish to depart from here?",
+      "pronunciationTip": "ワイ ウッジュー ウォナ リーヴ（would you が「ウッジュー」）",
+      "nuance": "今の快適な環境を離れようとする相手を引き止める、ごく自然な疑問文。",
+      "casual": 2,
+      "alt": [
+        "What's wrong with staying right here?",
+        "You have everything you need here."
+      ]
+    },
+    {
+      "id": "ts-25",
+      "chapter": "ch03",
+      "text": "I'd like to book a flight, please.",
+      "ja": "飛行機のチケットを予約したいのですが。",
+      "textbook": "I would like to make a reservation for a flight.",
+      "pronunciationTip": "アイド ライク トゥ ブック ア フライト プリーズ（book a が「ブッカ」）",
+      "nuance": "旅行代理店や航空会社でそのまま使える超実用フレーズ。book は動詞で「予約する」。",
+      "casual": 1,
+      "alt": [
+        "I need a ticket for the next flight out.",
+        "Could I get a seat on the earliest flight?"
+      ]
+    },
+    {
+      "id": "ts-26",
+      "chapter": "ch03",
+      "text": "Everything is booked solid.",
+      "ja": "あいにく全便満席なんですよ。",
+      "textbook": "All available seats have already been reserved.",
+      "pronunciationTip": "エヴリシング イズ ブックト ソリッド（booked solid は「ぎっしり満席」）",
+      "nuance": "ホテル・レストラン・飛行機が完全に埋まっているときの定番英語。",
+      "casual": 2,
+      "alt": [
+        "We're completely sold out.",
+        "There's nothing available until next month."
+      ]
+    },
+    {
+      "id": "ts-27",
+      "chapter": "ch03",
+      "text": "Nothing's ever going to change if I wait.",
+      "ja": "待っているだけじゃ、何ひとつ変わらない。",
+      "textbook": "If I simply wait, my circumstances will remain the same.",
+      "pronunciationTip": "ナッシングズ エヴァー ガナ チェンジ イフ アイ ウェイト（going to が「ガナ」）",
+      "nuance": "受け身をやめて自分で動き出そうと決意するときの前向きなフレーズ。",
+      "casual": 2,
+      "alt": [
+        "If I don't go now, I never will.",
+        "Waiting around won't get me anywhere."
+      ]
+    },
+    {
+      "id": "ts-28",
+      "chapter": "ch03",
+      "text": "Let's just pack up and go.",
+      "ja": "荷物だけまとめて出かけちゃおうよ。",
+      "textbook": "Let us gather our belongings and leave right away.",
+      "pronunciationTip": "レッツ ジャスト パック アップ アンド ゴウ（pack up が「パッカッ」）",
+      "nuance": "思い切って日常を飛び出そうと誘う、ワクワク感のあるカジュアル表現。",
+      "casual": 3,
+      "alt": [
+        "Let's hit the road right now.",
+        "Let's drop everything and take a trip."
+      ]
+    },
+    {
+      "id": "ts-29",
+      "chapter": "ch03",
+      "text": "You can't just drop everything.",
+      "ja": "全部放り出して行くわけにはいかないでしょ。",
+      "textbook": "You cannot simply abandon all your responsibilities.",
+      "pronunciationTip": "ユー キャント ジャスト ドロップ エヴリシング（drop everything は「すべてを中断する」）",
+      "nuance": "現実的な立場から相手を落ち着かせる定番の返し。家族や職場の会話でよく使う。",
+      "casual": 2,
+      "alt": [
+        "Be realistic for a second.",
+        "We have responsibilities here."
+      ]
+    },
+    {
+      "id": "ts-30",
+      "chapter": "ch03",
+      "text": "I'm tired of living in a bubble.",
+      "ja": "閉じられた小さな世界で生きるのはもううんざりだ。",
+      "textbook": "I am weary of living a sheltered and isolated life.",
+      "pronunciationTip": "アイム タイアード オヴ リヴィング イン ア バブル（in a が「イナ」）",
+      "nuance": "live in a bubble（世間知らずの狭い世界・安全圏の中で暮らす）は現代のSNSや社会を語る上でも大活躍の表現。",
+      "casual": 2,
+      "alt": [
+        "I need to break out of this routine.",
+        "I want a real life outside of here."
+      ]
+    },
+    {
+      "id": "ts-31",
+      "chapter": "ch04",
+      "text": "Who are you talking to?",
+      "ja": "誰に向かって話してるんだ？",
+      "textbook": "To whom are you speaking right now?",
+      "pronunciationTip": "フー アー ユー トーキング トゥ（talking to が滑らかに）",
+      "nuance": "相手が急に不自然な口調や独り言を始めたときに思わずツッコむシンプルな疑問文。",
+      "casual": 2,
+      "alt": [
+        "Why are you talking like that?",
+        "What's gotten into you?"
+      ]
+    },
+    {
+      "id": "ts-32",
+      "chapter": "ch04",
+      "text": "You're acting really strange.",
+      "ja": "なんだかすごく様子が変だよ。",
+      "textbook": "Your behavior seems quite unusual right now.",
+      "pronunciationTip": "ヤー アクティング リアリー ストレンジ（acting は「振る舞う」）",
+      "nuance": "相手の不自然な態度に気づいて指摘するときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "You're not acting like yourself.",
+        "Something's weird about the way you're acting."
+      ]
+    },
+    {
+      "id": "ts-33",
+      "chapter": "ch04",
+      "text": "Why do you keep changing the subject?",
+      "ja": "なんでいつも話をそらすんだよ？",
+      "textbook": "Why do you repeatedly avoid this topic?",
+      "pronunciationTip": "ワイ ドゥ ユー キープ チェインジング ザ サブジェクト（keep -ing は「〜し続ける」）",
+      "nuance": "はぐらかす相手を問い詰める定番フレーズ。change the subject（話題を変える）は日常会話の必須表現。",
+      "casual": 2,
+      "alt": [
+        "Stop dodging the question.",
+        "You're avoiding the topic again."
+      ]
+    },
+    {
+      "id": "ts-34",
+      "chapter": "ch04",
+      "text": "Are you hiding something from me?",
+      "ja": "私に何か隠してるんじゃないか？",
+      "textbook": "Is there something you are keeping secret from me?",
+      "pronunciationTip": "アー ユー ハイディング サムシング フロム ミー（hiding は「ハイディング」）",
+      "nuance": "違和感が確信に変わり始めたときのストレートな問いかけ。",
+      "casual": 2,
+      "alt": [
+        "What aren't you telling me?",
+        "Be honest with me."
+      ]
+    },
+    {
+      "id": "ts-35",
+      "chapter": "ch04",
+      "text": "You're being paranoid.",
+      "ja": "考えすぎだよ（被害妄想だって）。",
+      "textbook": "You are being overly suspicious without reason.",
+      "pronunciationTip": "ヤー ビーイング パラノイド（paranoid は「パラノイド」）",
+      "nuance": "心配しすぎ・疑いすぎな相手をなだめるときによく使われる口語表現。",
+      "casual": 3,
+      "alt": [
+        "You're overthinking this.",
+        "It's all in your head."
+      ]
+    },
+    {
+      "id": "ts-36",
+      "chapter": "ch04",
+      "text": "I feel like everybody's watching me.",
+      "ja": "なんだかみんなに監視されてる気がするんだ。",
+      "textbook": "I have the impression that everyone is observing me.",
+      "pronunciationTip": "アイ フィール ライク エヴリバディズ ウォッチング ミー（feel like が滑らかに）",
+      "nuance": "feel like + 文（〜のような気がする）は感覚や直感を伝える万能パターン。",
+      "casual": 2,
+      "alt": [
+        "I can't shake the feeling I'm being watched.",
+        "Why is everyone staring at me?"
+      ]
+    },
+    {
+      "id": "ts-37",
+      "chapter": "ch04",
+      "text": "You're my best friend, right?",
+      "ja": "君は僕の一番の親友だよね？",
+      "textbook": "You are my closest friend, aren't you?",
+      "pronunciationTip": "ヤー マイ ベスト フレンド ライト（best の t は軽く落ちる）",
+      "nuance": "揺らぐ信頼の中で、本当に信じていいのか確かめる切ない一言。",
+      "casual": 2,
+      "alt": [
+        "I can always trust you, right?",
+        "You'd never lie to me, would you?"
+      ]
+    },
+    {
+      "id": "ts-38",
+      "chapter": "ch04",
+      "text": "I would never lie to you.",
+      "ja": "君に嘘なんかつくわけないだろ。",
+      "textbook": "I would not ever tell you an untruth.",
+      "pronunciationTip": "アイ ウッド ネヴァー ライ トゥ ユー（would は軽く「ウッ」）",
+      "nuance": "信頼を求める・誓うときの定番フレーズ。強調したいときは never を強めに読む。",
+      "casual": 2,
+      "alt": [
+        "You know I'm always straight with you.",
+        "Why would I make that up?"
+      ]
+    },
+    {
+      "id": "ts-39",
+      "chapter": "ch04",
+      "text": "Wait, how did you know that?",
+      "ja": "待って、どうしてそれを知ってるんだ？",
+      "textbook": "Hold on, how did you acquire that information?",
+      "pronunciationTip": "ウェイト ハウ ディジュー ノウ ザット（did you が「ディジュー」）",
+      "nuance": "知っているはずのないことを相手が口にしたときの、ハッとする一言。",
+      "casual": 2,
+      "alt": [
+        "Who told you about that?",
+        "How could you possibly know that?"
+      ]
+    },
+    {
+      "id": "ts-40",
+      "chapter": "ch04",
+      "text": "Nothing here makes sense anymore.",
+      "ja": "もうここのことは何ひとつ理解できないよ。",
+      "textbook": "Nothing in this place seems logical anymore.",
+      "pronunciationTip": "ナッシング ヒア メイクス センス エニモア（makes sense は「つじつまが合う」）",
+      "nuance": "混乱がピークに達したときの自然な心の叫び。make sense は日常英語で最頻出レベル。",
+      "casual": 2,
+      "alt": [
+        "None of this adds up.",
+        "I don't know what to believe anymore."
+      ]
+    },
+    {
+      "id": "ts-41",
+      "chapter": "ch05",
+      "text": "Watch this. Same pattern every day.",
+      "ja": "見てろよ。毎日まったく同じパターンなんだ。",
+      "textbook": "Observe this; the exact same sequence repeats daily.",
+      "pronunciationTip": "ウォッチ ディス セイム パターン エヴリ デイ（pattern は米音で「パダーン」寄り）",
+      "nuance": "規則性や繰り返しに気づいて誰かに見せるときの臨場感ある表現。",
+      "casual": 3,
+      "alt": [
+        "Like clockwork, every single day.",
+        "Look, right on cue."
+      ]
+    },
+    {
+      "id": "ts-42",
+      "chapter": "ch05",
+      "text": "Let's try something different today.",
+      "ja": "今日はいつもと違うことをしてみよう。",
+      "textbook": "Let us do something out of the ordinary today.",
+      "pronunciationTip": "レッツ トライ サムシング ディファレント トゥデイ（different は2音節寄りで「ディフレント」）",
+      "nuance": "マンネリを破って新しい行動を起こすときの爽やかな一言。日常の気分転換にもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Let's mix things up a bit.",
+        "Let's break the routine today."
+      ]
+    },
+    {
+      "id": "ts-43",
+      "chapter": "ch05",
+      "text": "Get in the car! We're leaving.",
+      "ja": "車に乗って！今すぐ出発するよ。",
+      "textbook": "Please get into the car; we are departing now.",
+      "pronunciationTip": "ゲット イン ザ カー ウィア リーヴィング（Get in が「ゲディン」）",
+      "nuance": "思い立ったら即行動の場面で使えるテンポのいい表現。",
+      "casual": 3,
+      "alt": [
+        "Hop in, let's go!",
+        "Come on, we're taking a drive."
+      ]
+    },
+    {
+      "id": "ts-44",
+      "chapter": "ch05",
+      "text": "Where did all this traffic come from?",
+      "ja": "この大渋滞は一体どこから湧いて出たんだ？",
+      "textbook": "Why has there suddenly been such heavy traffic?",
+      "pronunciationTip": "ウェア ディッド オール ディス トラフィック カム フロム（traffic は「トラフィック」）",
+      "nuance": "ドライブ中に突然渋滞に巻き込まれたときのリアルなぼやき表現。",
+      "casual": 2,
+      "alt": [
+        "Why is traffic backed up all of a sudden?",
+        "It was completely clear a minute ago!"
+      ]
+    },
+    {
+      "id": "ts-45",
+      "chapter": "ch05",
+      "text": "The road is blocked ahead.",
+      "ja": "この先の道路が封鎖されている。",
+      "textbook": "The street ahead is currently closed to traffic.",
+      "pronunciationTip": "ザ ロウド イズ ブロックト アヘッド（blocked ahead が「ブロックタヘッド」）",
+      "nuance": "ドライブや旅行の案内でそのまま使える実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We'll have to take a detour.",
+        "We can't get through this way."
+      ]
+    },
+    {
+      "id": "ts-46",
+      "chapter": "ch05",
+      "text": "I'm not turning around.",
+      "ja": "引き返すつもりはないよ。",
+      "textbook": "I have no intention of going back.",
+      "pronunciationTip": "アイム ノット ターニング アラウンド（turning around が「ターニンガラウンド」）",
+      "nuance": "文字通りのUターン拒否から、決意を曲げない姿勢まで幅広く使える。",
+      "casual": 2,
+      "alt": [
+        "We're not going back.",
+        "I'm seeing this through."
+      ]
+    },
+    {
+      "id": "ts-47",
+      "chapter": "ch05",
+      "text": "They're trying to stop me.",
+      "ja": "連中は僕を止めようとしているんだ。",
+      "textbook": "They are attempting to prevent me from leaving.",
+      "pronunciationTip": "ゼア トライング トゥ ストップ ミー（trying to は「トライングトゥ」）",
+      "nuance": "周囲の妨害に気づいたときの切迫した表現。",
+      "casual": 2,
+      "alt": [
+        "Someone doesn't want me to leave.",
+        "Every way out is being blocked."
+      ]
+    },
+    {
+      "id": "ts-48",
+      "chapter": "ch05",
+      "text": "I need to see it with my own eyes.",
+      "ja": "自分の目で確かめる必要があるんだ。",
+      "textbook": "I must verify this personally.",
+      "pronunciationTip": "アイ ニード トゥ シー イット ウィズ マイ オウン アイズ（see it が「シーイット」）",
+      "nuance": "人づてではなく自分で真実を確かめたいときの力強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I have to find out for myself.",
+        "Seeing is believing."
+      ]
+    },
+    {
+      "id": "ts-49",
+      "chapter": "ch05",
+      "text": "Nobody can stop me now.",
+      "ja": "もう誰にも僕を止められない。",
+      "textbook": "No one is able to hold me back anymore.",
+      "pronunciationTip": "ノウバディ キャン ストップ ミー ナウ（Nobody は「ノウバディ」）",
+      "nuance": "迷いが吹っ切れて前進するエネルギーに満ちた一言。",
+      "casual": 2,
+      "alt": [
+        "Nothing's going to hold me back.",
+        "I'm unstoppable now."
+      ]
+    },
+    {
+      "id": "ts-50",
+      "chapter": "ch05",
+      "text": "I figured it out.",
+      "ja": "ようやく謎が解けたぞ。",
+      "textbook": "I have finally understood what is going on.",
+      "pronunciationTip": "アイ フィギュアード イット アウト（figured it out が「フィギュアリダウト」）",
+      "nuance": "figure out（理解する・解決する）はネイティブが最も愛用する句動詞のひとつ。",
+      "casual": 2,
+      "alt": [
+        "I finally see the whole picture.",
+        "Everything just clicked."
+      ]
+    },
+    {
+      "id": "ts-51",
+      "chapter": "ch06",
+      "text": "I'm not afraid anymore.",
+      "ja": "もう怖くなんかない。",
+      "textbook": "I no longer feel any fear.",
+      "pronunciationTip": "アイム ノット アフレイド エニモア（not afraid が「ノダフレイド」）",
+      "nuance": "長年の恐怖心やトラウマを乗り越えた瞬間の凛とした宣言。",
+      "casual": 2,
+      "alt": [
+        "I'm done being scared.",
+        "Fear isn't going to control me."
+      ]
+    },
+    {
+      "id": "ts-52",
+      "chapter": "ch06",
+      "text": "It's time to face my fears.",
+      "ja": "自分の恐れに向き合う時が来た。",
+      "textbook": "The moment has arrived to confront what I fear.",
+      "pronunciationTip": "イッツ タイム トゥ フェイス マイ フィアーズ（face は動詞で「立ち向かう」）",
+      "nuance": "新しい挑戦や苦手なことに踏み出すとき、自分を奮い立たせる最高のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I have to conquer this fear.",
+        "No more running away."
+      ]
+    },
+    {
+      "id": "ts-53",
+      "chapter": "ch06",
+      "text": "Wait, where did he go?",
+      "ja": "待って、彼はどこへ行ったんだ？",
+      "textbook": "Hold on, where has he disappeared to?",
+      "pronunciationTip": "ウェイト ウェア ディッド ヒー ゴウ（did he が「ディディ」）",
+      "nuance": "目を離した隙に相手がいなくなったときの自然なリアクション。",
+      "casual": 2,
+      "alt": [
+        "He just vanished!",
+        "Did anyone see where he went?"
+      ]
+    },
+    {
+      "id": "ts-54",
+      "chapter": "ch06",
+      "text": "He gave us the slip.",
+      "ja": "やつにまんまとまかれたぞ。",
+      "textbook": "He managed to escape from our sight.",
+      "pronunciationTip": "ヒー ゲイヴ アス ザ スリップ（gave us が「ゲイヴァス」）",
+      "nuance": "give someone the slip（〜の目を盗んで抜け出す・まく）という映画らしいこなれたイディオム。",
+      "casual": 3,
+      "alt": [
+        "We lost him!",
+        "He slipped right past us."
+      ]
+    },
+    {
+      "id": "ts-55",
+      "chapter": "ch06",
+      "text": "Is that all you've got?",
+      "ja": "そんなものか？（まだやれるぞ！）",
+      "textbook": "Is that the extent of what you can throw at me?",
+      "pronunciationTip": "イズ ザット オール ユーヴ ガット（that all が「ザドール」）",
+      "nuance": "嵐や逆境に向かって笑い飛ばす、不屈の精神を表すかっこいい一言。",
+      "casual": 3,
+      "alt": [
+        "You'll have to do better than that!",
+        "Bring it on!"
+      ]
+    },
+    {
+      "id": "ts-56",
+      "chapter": "ch06",
+      "text": "I'm not giving up.",
+      "ja": "僕は絶対に諦めない。",
+      "textbook": "I refuse to surrender.",
+      "pronunciationTip": "アイム ノット ギヴィング アップ（giving up が「ギヴィンガップ」）",
+      "nuance": "シンプルだからこそ強い、決意の基本フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I won't back down.",
+        "I'm going all the way."
+      ]
+    },
+    {
+      "id": "ts-57",
+      "chapter": "ch06",
+      "text": "Hold on tight!",
+      "ja": "しっかりつかまって！",
+      "textbook": "Grip firmly and do not let go.",
+      "pronunciationTip": "ホウルド オン タイト（Hold on が「ホウルドン」）",
+      "nuance": "揺れる船や車だけでなく、困難な時期を乗り切る比喩としても使える。",
+      "casual": 2,
+      "alt": [
+        "Hang on!",
+        "Brace yourself!"
+      ]
+    },
+    {
+      "id": "ts-58",
+      "chapter": "ch06",
+      "text": "The storm is finally clearing.",
+      "ja": "やっと嵐が晴れてきた。",
+      "textbook": "The severe weather is at last subsiding.",
+      "pronunciationTip": "ザ ストーム イズ ファイナリー クリアリング（clearing は「晴れてくる」）",
+      "nuance": "厳しい試練を乗り越えたあとの静かな安堵感を表す美しい表現。",
+      "casual": 2,
+      "alt": [
+        "The skies are opening up.",
+        "The worst is finally over."
+      ]
+    },
+    {
+      "id": "ts-59",
+      "chapter": "ch06",
+      "text": "I made it!",
+      "ja": "やった、たどり着いたぞ！",
+      "textbook": "I have succeeded in reaching my destination.",
+      "pronunciationTip": "アイ メイド イット（made it が「メイディット」）",
+      "nuance": "目標達成・時間通りの到着・試験合格など、人生のあらゆる「やった！」に使える超万能フレーズ。",
+      "casual": 3,
+      "alt": [
+        "I actually did it!",
+        "We made it through!"
+      ]
+    },
+    {
+      "id": "ts-60",
+      "chapter": "ch06",
+      "text": "What is this wall?",
+      "ja": "この壁は一体なんだ？",
+      "textbook": "What is this barrier in front of me?",
+      "pronunciationTip": "ワット イズ ディス ウォール（What is が「ワディズ」）",
+      "nuance": "世界の果てに触れた瞬間の驚き。比喩的に「自分の限界や壁」を見つめる言葉としても響く。",
+      "casual": 2,
+      "alt": [
+        "There's a wall right here.",
+        "So this is the edge of it all."
+      ]
+    },
+    {
+      "id": "ts-61",
+      "chapter": "ch07",
+      "text": "Who are you?",
+      "ja": "あなたは誰だ？",
+      "textbook": "May I ask who is speaking?",
+      "pronunciationTip": "フー アー ユー（are を軽く「フーアユー」）",
+      "nuance": "声の主と初めて向き合う、物語で最も静かで緊張感のある基本疑問文。",
+      "casual": 2,
+      "alt": [
+        "Who's talking to me?",
+        "Show yourself."
+      ]
+    },
+    {
+      "id": "ts-62",
+      "chapter": "ch07",
+      "text": "Was nothing real?",
+      "ja": "何ひとつ本物じゃなかったのか？",
+      "textbook": "Was there anything at all that was genuine?",
+      "pronunciationTip": "ワズ ナッシング リアル（real は「リアル」）",
+      "nuance": "たった3語で深い切なさと問いかけが伝わる名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Was any of it true?",
+        "Was it all just an act?"
+      ]
+    },
+    {
+      "id": "ts-63",
+      "chapter": "ch07",
+      "text": "You were real.",
+      "ja": "君自身は本物だった。",
+      "textbook": "You yourself have always been completely authentic.",
+      "pronunciationTip": "ユー ワー リアル（You を少し強調して語る）",
+      "nuance": "周囲が作り物でも、君の心と歩みだけは本物だったと伝える印象的な返答。",
+      "casual": 2,
+      "alt": [
+        "Your feelings were always real.",
+        "That's what made you genuine."
+      ]
+    },
+    {
+      "id": "ts-64",
+      "chapter": "ch07",
+      "text": "It's safer in here than out there.",
+      "ja": "外の世界より、ここの中の方が安全なんだ。",
+      "textbook": "This environment offers more security than the outside world.",
+      "pronunciationTip": "イッツ セイファー イン ヒア ザン アウト ゼア（safer in が「セイファリン」）",
+      "nuance": "コンフォートゾーン（安全圏）にとどまる誘惑を象徴する表現。",
+      "casual": 2,
+      "alt": [
+        "You're protected here.",
+        "The outside world isn't easy."
+      ]
+    },
+    {
+      "id": "ts-65",
+      "chapter": "ch07",
+      "text": "You belong here.",
+      "ja": "ここが君の居場所だよ。",
+      "textbook": "This is the place where you truly fit.",
+      "pronunciationTip": "ユー ビロング ヒア（belong は「ビロング」）",
+      "nuance": "引き止めにも、逆に仲間を迎え入れる温かい言葉にもなる基本表現。",
+      "casual": 2,
+      "alt": [
+        "This is your home.",
+        "Stay where you're safe."
+      ]
+    },
+    {
+      "id": "ts-66",
+      "chapter": "ch07",
+      "text": "You can't control what's in my head.",
+      "ja": "僕の頭の中までは支配できないよ。",
+      "textbook": "You have no power over my personal thoughts.",
+      "pronunciationTip": "ユー キャント コントロール ワッツ イン マイ ヘッド（what's in が「ワッツィン」）",
+      "nuance": "どんな環境でも思考の自由だけは誰にも奪えない、という揺るぎない宣言。",
+      "casual": 2,
+      "alt": [
+        "My mind is still my own.",
+        "You never had a camera in my head."
+      ]
+    },
+    {
+      "id": "ts-67",
+      "chapter": "ch07",
+      "text": "There's no more truth out there.",
+      "ja": "外に出たって、ここ以上の真実なんてないぞ。",
+      "textbook": "The outside world holds no greater truth than this place.",
+      "pronunciationTip": "ゼアズ ノウ モア トゥルース アウト ゼア（more truth をはっきり）",
+      "nuance": "現実世界の厳しさを突きつけて引き止める、考えさせられる一言。",
+      "casual": 2,
+      "alt": [
+        "It's the same lies out there.",
+        "The real world isn't any better."
+      ]
+    },
+    {
+      "id": "ts-68",
+      "chapter": "ch07",
+      "text": "I'd rather take my chances.",
+      "ja": "それでも僕は賭けてみたい（挑戦したい）。",
+      "textbook": "I would prefer to accept the risk and try.",
+      "pronunciationTip": "アイド ラザー テイク マイ チャンシズ（take one's chances は「リスクを取って挑む」）",
+      "nuance": "would rather（むしろ〜したい）＋ take my chances。未知の未来を選ぶときの最高にかっこいい英語。",
+      "casual": 2,
+      "alt": [
+        "I'm willing to take the risk.",
+        "I'd rather find out for myself."
+      ]
+    },
+    {
+      "id": "ts-69",
+      "chapter": "ch07",
+      "text": "It's my life, and it's my choice.",
+      "ja": "これは僕の人生で、僕自身の選択だ。",
+      "textbook": "This is my own life, so the decision belongs to me.",
+      "pronunciationTip": "イッツ マイ ライフ アンド イッツ マイ チョイス（my を強めに）",
+      "nuance": "自分の進路や生き方を自分で決めるときの、真っ直ぐで力強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I get to decide my own path.",
+        "My life belongs to me."
+      ]
+    },
+    {
+      "id": "ts-70",
+      "chapter": "ch07",
+      "text": "Say something! Don't just walk away.",
+      "ja": "何か言ってくれ！黙って立ち去らないでくれ。",
+      "textbook": "Please respond to me instead of simply leaving.",
+      "pronunciationTip": "セイ サムシング ドウント ジャスト ウォーク アウェイ（walk away が「ウォーカウェイ」）",
+      "nuance": "引き止める側の切迫感が伝わる表現。議論や別れの場面でよく使われる。",
+      "casual": 2,
+      "alt": [
+        "Talk to me!",
+        "Wait, don't leave without saying a word."
+      ]
+    },
+    {
+      "id": "ts-71",
+      "chapter": "ch08",
+      "text": "It's time to step outside.",
+      "ja": "外の世界へ踏み出す時が来た。",
+      "textbook": "Now is the moment to walk out into the open.",
+      "pronunciationTip": "イッツ タイム トゥ ステップ アウトサイド（step outside が「ステッパウトサイド」）",
+      "nuance": "殻を破って新しい環境へ踏み出すときの爽やかな表現。",
+      "casual": 2,
+      "alt": [
+        "Time to open the door.",
+        "I'm ready to step into the real world."
+      ]
+    },
+    {
+      "id": "ts-72",
+      "chapter": "ch08",
+      "text": "I don't know what's waiting for me.",
+      "ja": "この先に何が待っているかは分からない。",
+      "textbook": "I am uncertain about what lies ahead.",
+      "pronunciationTip": "アイ ドウント ノウ ワッツ ウェイティング フォー ミー（waiting は米音で「ウェイディング」）",
+      "nuance": "未知への不安を素直に認めつつも、前を向く等身大の言葉。",
+      "casual": 2,
+      "alt": [
+        "I have no idea what comes next.",
+        "The future is wide open."
+      ]
+    },
+    {
+      "id": "ts-73",
+      "chapter": "ch08",
+      "text": "And that's what makes it exciting.",
+      "ja": "だからこそ、ワクワクするんだ。",
+      "textbook": "That very uncertainty is what makes it thrilling.",
+      "pronunciationTip": "アンド ザッツ ワット メイクス イット イクサイティング（makes it が「メイクシット」）",
+      "nuance": "先が見えないことをポジティブに捉え直す、軽やかで素敵な返し。",
+      "casual": 2,
+      "alt": [
+        "That's the best part.",
+        "That's what makes life worth living."
+      ]
+    },
+    {
+      "id": "ts-74",
+      "chapter": "ch08",
+      "text": "No more scripts. No more lies.",
+      "ja": "もう台本も、嘘もいらない。",
+      "textbook": "There will be no more planned lines or deception.",
+      "pronunciationTip": "ノウ モア スクリプツ ノウ モア ライズ（No more をリズムよく繰り返す）",
+      "nuance": "No more + 名詞（もう〜は終わり）。自分の言葉で生き始める解放感が伝わる。",
+      "casual": 2,
+      "alt": [
+        "I'm writing my own story now.",
+        "From now on, everything is real."
+      ]
+    },
+    {
+      "id": "ts-75",
+      "chapter": "ch08",
+      "text": "Thank you for watching.",
+      "ja": "見てくれてありがとう。",
+      "textbook": "Thank you very much for your viewership.",
+      "pronunciationTip": "サンク ユー フォー ウォッチング（for は軽く「ファ」）",
+      "nuance": "動画配信やプレゼンの締めくくりとしても毎日使える超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Thanks for tuning in.",
+        "Thanks for being part of the journey."
+      ]
+    },
+    {
+      "id": "ts-76",
+      "chapter": "ch08",
+      "text": "In case I don't see ya...",
+      "ja": "もしもう会えなかったときのために…",
+      "textbook": "Just in case we do not meet again...",
+      "pronunciationTip": "イン ケイス アイ ドウント シー ヤ（you を砕けて ya と軽く発音）",
+      "nuance": "冒頭の口癖がラストでまったく違う深い意味を帯びて響く、名作ならではの余韻。",
+      "casual": 3,
+      "alt": [
+        "Just in case our paths don't cross again...",
+        "Before I go..."
+      ]
+    },
+    {
+      "id": "ts-77",
+      "chapter": "ch08",
+      "text": "Good afternoon, good evening, and good night!",
+      "ja": "こんにちは、こんばんは、そしておやすみなさい！",
+      "textbook": "I wish you a pleasant afternoon, evening, and night.",
+      "pronunciationTip": "グッド アフタヌーン グッド イーヴニング アンド グッド ナイト（軽やかに笑顔で）",
+      "nuance": "明るく堂々と別れを告げる映画史に残る挨拶フレーズ。旅立ちの晴れやかさがある。",
+      "casual": 2,
+      "alt": [
+        "Wishing you all the best from here on out!",
+        "Take care, everyone!"
+      ]
+    },
+    {
+      "id": "ts-78",
+      "chapter": "ch08",
+      "text": "He actually did it!",
+      "ja": "彼、本当にやり遂げたぞ！",
+      "textbook": "He genuinely succeeded in doing it!",
+      "pronunciationTip": "ヒー アクチュアリー ディッド イット（did it が「ディディット」）",
+      "nuance": "応援していた相手が壁を越えた瞬間の、思わず声が出る歓喜のリアクション。",
+      "casual": 3,
+      "alt": [
+        "Way to go!",
+        "I knew he could do it!"
+      ]
+    },
+    {
+      "id": "ts-79",
+      "chapter": "ch08",
+      "text": "What else is on?",
+      "ja": "他に何やってるかな？",
+      "textbook": "What other programs are currently airing?",
+      "pronunciationTip": "ワット エルス イズ オン（What else が「ワデルス」）",
+      "nuance": "テレビや配信で次の番組を探すときの日常定番表現。物語の皮肉なラストにも響く一言。",
+      "casual": 3,
+      "alt": [
+        "Let's see what else is playing.",
+        "Pass me the remote."
+      ]
+    },
+    {
+      "id": "ts-80",
+      "chapter": "ch08",
+      "text": "The real adventure starts now.",
+      "ja": "本当の冒険は、これから始まる。",
+      "textbook": "The genuine journey is only beginning now.",
+      "pronunciationTip": "ザ リアル アドヴェンチャー スターツ ナウ（adventure は「アドヴェンチャー」）",
+      "nuance": "卒業・転職・旅立ちなど、新しい人生の章を開くすべての人に贈れる晴れやかな結びの一言。",
+      "casual": 2,
+      "alt": [
+        "A brand new chapter begins today.",
+        "Here's to a brand new beginning."
+      ]
+    }
+  ]
+}

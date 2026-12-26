@@ -32,6 +32,8 @@ LANG_VOICES: dict[str, dict[str, str]] = {
     "en-gb": {"label": "🇬🇧 イギリス映画で覚える英語", "vf": "en-GB-SoniaNeural", "vm": "en-GB-RyanNeural"},
     "ko": {"label": "🇰🇷 韓国映画で覚えるリアル韓国語", "vf": "ko-KR-SunHiNeural", "vm": "ko-KR-HyunsuMultilingualNeural"},
     "fr": {"label": "🇫🇷 フランス映画で覚えるリアル仏語", "vf": "fr-FR-DeniseNeural", "vm": "fr-FR-HenriNeural"},
+    "zh-hk": {"label": "🇭🇰 香港映画で覚える広東語", "vf": "zh-HK-HiuMaanNeural", "vm": "zh-HK-WanLungNeural"},
+    "hi": {"label": "🇮🇳 インド映画で覚えるヒンディー語", "vf": "hi-IN-SwaraNeural", "vm": "hi-IN-MadhurNeural"},
 }
 
 FONT_JA_BOLD = "/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc"

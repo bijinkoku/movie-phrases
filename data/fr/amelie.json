@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "amelie",
+    "lang": "fr",
+    "region": "FR",
+    "tier": 1,
+    "titleJa": "アメリ",
+    "titleOriginal": "Le Fabuleux Destin d'Amélie Poulain",
+    "year": 2001,
+    "genre": [
+      "ロマンティック・コメディ",
+      "パリの日常・ヒューマン"
+    ],
+    "level": "初級〜中級",
+    "tagline": "パリの小さな幸せと不器用な恋を彩る実用フランス語80選",
+    "description": "日々のささやかな「好き」を愛でる感性、モンマルトルのカフェでの軽妙なやり取り、誰かをこっそり幸せにする優しいいたずら、そして恋に踏み出す勇気。『アメリ』の世界観に沿って、フランス旅行や日常会話でそのまま使える実用フランス語80フレーズを収録しました。",
+    "themeColor": "#065f46",
+    "accentColor": "#dc2626",
+    "bgGradient": [
+      "#071c16",
+      "#065f46"
+    ],
+    "motifIcon": "🍓",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "モンマルトルの深紅とエメラルドグリーンのカフェの窓辺、クレームブリュレを割る銀のスプーンと舞う一粒のラズベリー",
+      "coverPath": "assets/covers/fr-amelie.png"
+    },
+    "media": {
+      "mp3Url": "audio/fr/amelie_full.mp3",
+      "youtubeId": "",
+      "duration": ""
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%A1%E3%83%AA+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "ささやかな好きと嫌い",
+      "icon": "🍓",
+      "desc": "日常のちょっとした好みや、心がふっと弾む瞬間を語る表現"
+    },
+    {
+      "id": "ch02",
+      "title": "モンマルトルのカフェの日常",
+      "icon": "☕",
+      "desc": "パリのカフェでの注文や、店員・常連客との軽妙なおしゃべり"
+    },
+    {
+      "id": "ch03",
+      "title": "秘密の宝箱と小さな奇跡",
+      "icon": "🗝️",
+      "desc": "大切なものを見つけたり、誰かを驚かせたりするときの表現"
+    },
+    {
+      "id": "ch04",
+      "title": "街角のちょっとしたお節介",
+      "icon": "🚲",
+      "desc": "ご近所や友人へのさりげない気遣いと、ちょっとしたユーモア"
+    },
+    {
+      "id": "ch05",
+      "title": "隣人との静かな対話",
+      "icon": "🎨",
+      "desc": "少し年上の知人と語り合う、人生のヒントと穏やかな気づき"
+    },
+    {
+      "id": "ch06",
+      "title": "不思議な出会いとすれ違い",
+      "icon": "📸",
+      "desc": "気になる人との偶然の遭遇や、胸が高鳴る瞬間の表現"
+    },
+    {
+      "id": "ch07",
+      "title": "臆病な心と一歩踏み出す勇気",
+      "icon": "💌",
+      "desc": "迷いや照れを乗り越えて、自分の気持ちに正直になる表現"
+    },
+    {
+      "id": "ch08",
+      "title": "パリの風と、今を愛する幸せ",
+      "icon": "🌅",
+      "desc": "大切な人と過ごす静かな幸福感と、日常を愛するあたたかい言葉"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "am-01",
+      "chapter": "ch01",
+      "text": "J'adore les petits plaisirs simples.",
+      "ja": "ささやかな小さな楽しみが大好きなんだ。",
+      "textbook": "J'apprécie beaucoup les joies simples du quotidien.",
+      "pronunciationTip": "ジャドール レ プティ プレジール サンプル（J'adore の r は喉の奥で軽く）",
+      "nuance": "自分の好みや価値観を語るときのフランスらしい表現。会話のアイスブレイクにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Ce sont les petits riens qui me rendent heureuse.",
+        "J'aime bien les choses simples."
+      ]
+    },
+    {
+      "id": "am-02",
+      "chapter": "ch01",
+      "text": "Ça, je ne supporte pas.",
+      "ja": "それだけは我慢できないの。",
+      "textbook": "Je ne parviens pas à tolérer cela.",
+      "pronunciationTip": "サ、ジュ ヌ スュポルト パ（口語では ne を省いて「ジュ スュポルト パ」もよく聞く）",
+      "nuance": "自分の「嫌い」やちょっとしたこだわりをユーモラスに語るときにネイティブがよく使う定番表現。",
+      "casual": 2,
+      "alt": [
+        "Je déteste quand ça arrive.",
+        "Ça m'agace un peu."
+      ]
+    },
+    {
+      "id": "am-03",
+      "chapter": "ch01",
+      "text": "Regarde ce détail, c'est drôle, non ?",
+      "ja": "この細かいところを見て、ちょっと面白くない？",
+      "textbook": "Observez ce détail, n'est-ce pas amusant ?",
+      "pronunciationTip": "ルガルド ス デタイユ、セ ドロール、ノン？（語尾の non ? は「でしょ？」）",
+      "nuance": "人が見逃すような風景や小物の面白さを共有したいときの、親しみやすい呼びかけ。",
+      "casual": 3,
+      "alt": [
+        "Tu as vu ça ? C'est marrant.",
+        "J'adore observer les gens."
+      ]
+    },
+    {
+      "id": "am-04",
+      "chapter": "ch01",
+      "text": "Parfois, j'aime bien être seule.",
+      "ja": "ときどき、ひとりでいるのが好きなんだ。",
+      "textbook": "Il m'arrive d'apprécier la solitude.",
+      "pronunciationTip": "パルフォワ、ジェム ビヤン エートル ソル（男性なら seul でも発音は同じ）",
+      "nuance": "寂しいのではなく、自分の世界を楽しむ心地よいひとり時間を肯定するおしゃれな一言。",
+      "casual": 2,
+      "alt": [
+        "J'ai besoin d'un peu de calme.",
+        "J'aime avoir mon petit monde à moi."
+      ]
+    },
+    {
+      "id": "am-05",
+      "chapter": "ch01",
+      "text": "Ça me rappelle mon enfance.",
+      "ja": "なんだか子どもの頃を思い出すな。",
+      "textbook": "Cela me rappelle des souvenirs d'enfance.",
+      "pronunciationTip": "サ ム ラペル モン ナンファンス（mon enfance はリエゾンしてつながる）",
+      "nuance": "懐かしい匂いや音楽、お菓子に出会ったときに自然に出てくるノスタルジックな表現。",
+      "casual": 2,
+      "alt": [
+        "Que de souvenirs !",
+        "Ça me rend nostalgique."
+      ]
+    },
+    {
+      "id": "am-06",
+      "chapter": "ch01",
+      "text": "J'ai la tête dans les nuages aujourd'hui.",
+      "ja": "今日はちょっとぼーっと空想気味なの。",
+      "textbook": "Je suis un peu distrait aujourd'hui.",
+      "pronunciationTip": "ジェ ラ テット ダン レ ニュアージュ オジュルドゥイ（「雲の中に頭がある」＝うわの空）",
+      "nuance": "フランス語らしい詩的なイディオム。集中できていない自分を可愛く言い訳するときにも使える。",
+      "casual": 2,
+      "alt": [
+        "Je suis un peu ailleurs aujourd'hui.",
+        "Excuse-moi, je rêvassais."
+      ]
+    },
+    {
+      "id": "am-07",
+      "chapter": "ch01",
+      "text": "Il fait vraiment beau aujourd'hui.",
+      "ja": "今日は本当にいいお天気だね。",
+      "textbook": "Le temps est particulièrement agréable aujourd'hui.",
+      "pronunciationTip": "イル フェ ヴレモン ボー オジュルドゥイ（beau aujourd'hui は滑らかに）",
+      "nuance": "パリの街角やカフェのテラスで会話のきっかけになる、最も自然で心地よい一言。",
+      "casual": 2,
+      "alt": [
+        "Quelle belle journée !",
+        "Le soleil fait du bien."
+      ]
+    },
+    {
+      "id": "am-08",
+      "chapter": "ch01",
+      "text": "Tu as une imagination débordante !",
+      "ja": "君って本当に想像力が豊かだね！",
+      "textbook": "Vous faites preuve d'une grande imagination.",
+      "pronunciationTip": "テュ ア ユヌ イマジナシオン デボルダント（une imagination はつながる）",
+      "nuance": "ユニークな発想や空想を語る相手を、感心しつつ微笑ましく褒めるときのフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Où est-ce que tu vas chercher tout ça ?",
+        "Tu vois le monde autrement."
+      ]
+    },
+    {
+      "id": "am-09",
+      "chapter": "ch01",
+      "text": "C'est fou comme le temps passe vite.",
+      "ja": "時間が経つのって本当にあっという間だね。",
+      "textbook": "Il est incroyable de voir à quelle vitesse le temps passe.",
+      "pronunciationTip": "セ フー コム ル タン パス ヴィット（C'est fou は「信じられないくらい」）",
+      "nuance": "季節の変わり目や懐かしい話の途中にふと漏らす、日常会話の超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "On ne voit pas le temps passer.",
+        "Déjà cette heure-là ?"
+      ]
+    },
+    {
+      "id": "am-10",
+      "chapter": "ch01",
+      "text": "Chacun ses petites habitudes.",
+      "ja": "誰にでもちょっとした癖や習慣があるものさ。",
+      "textbook": "Chacun possède ses propres habitudes.",
+      "pronunciationTip": "シャカン セ プティット ザビテュード（petites habitudes はザでリエゾン）",
+      "nuance": "人のちょっと変わったこだわりを面白がりつつ、温かく受け入れるフランス流の表現。",
+      "casual": 2,
+      "alt": [
+        "Chacun son truc.",
+        "C'est ce qui fait ton charme."
+      ]
+    },
+    {
+      "id": "am-11",
+      "chapter": "ch02",
+      "text": "Bonjour, un café crème, s'il vous plaît.",
+      "ja": "こんにちは、カフェ・クレームを1つお願いします。",
+      "textbook": "Bonjour, je souhaiterais commander un café crème, s'il vous plaît.",
+      "pronunciationTip": "ボンジュール、アン カフェ クレーム、シル ヴ プレ（最初の Bonjour はフランスの必須マナー）",
+      "nuance": "パリのカフェでそのまま使える基本の注文フレーズ。飲み物を変えれば何でもスマートに頼める。",
+      "casual": 1,
+      "alt": [
+        "Je vais prendre un expresso, merci.",
+        "Une crème brûlée, s'il vous plaît."
+      ]
+    },
+    {
+      "id": "am-12",
+      "chapter": "ch02",
+      "text": "Comme d'habitude ?",
+      "ja": "いつものにしますか？",
+      "textbook": "Souhaitez-vous la même chose que d'habitude ?",
+      "pronunciationTip": "コム ダビテュード？（語尾を上げて軽く聞く）",
+      "nuance": "行きつけのカフェやパン屋で交わされる、常連ならではのあたたかいやり取り。",
+      "casual": 2,
+      "alt": [
+        "Je vous sers la même chose ?",
+        "Oui, comme d'habitude, merci !"
+      ]
+    },
+    {
+      "id": "am-13",
+      "chapter": "ch02",
+      "text": "Quoi de neuf aujourd'hui ?",
+      "ja": "今日は何かいいことあった？",
+      "textbook": "Y a-t-il quelque chose de nouveau aujourd'hui ?",
+      "pronunciationTip": "クワ ドゥ ヌフ オジュルドゥイ？（Quoi de neuf は英語の What's new?）",
+      "nuance": "同僚や友達と顔を合わせたときの、軽やかで親しみやすい定番の挨拶。",
+      "casual": 3,
+      "alt": [
+        "Tu racontes quoi de beau ?",
+        "Ça va bien aujourd'hui ?"
+      ]
+    },
+    {
+      "id": "am-14",
+      "chapter": "ch02",
+      "text": "L'addition, s'il vous plaît.",
+      "ja": "お会計をお願いします。",
+      "textbook": "Pourrais-je avoir l'addition, s'il vous plaît ?",
+      "pronunciationTip": "ラディシオン、シル ヴ プレ（シオンの語尾は鼻母音で柔らかく）",
+      "nuance": "フランスのカフェやレストランではテーブル会計が基本。店員さんと目を合わせてスマートに言おう。",
+      "casual": 1,
+      "alt": [
+        "On peut régler par carte ?",
+        "Je vous dois combien ?"
+      ]
+    },
+    {
+      "id": "am-15",
+      "chapter": "ch02",
+      "text": "Tu as l'air fatigué, tout va bien ?",
+      "ja": "なんだか疲れてるみたいだけど、大丈夫？",
+      "textbook": "Vous semblez fatigué, est-ce que tout va bien ?",
+      "pronunciationTip": "テュ ア レール ファティゲ、トゥ ヴァ ビヤン？（avoir l'air で「〜に見える」）",
+      "nuance": "相手の顔色の変化に気づいてさりげなく声をかける、優しい気遣いの表現。",
+      "casual": 2,
+      "alt": [
+        "Ça n'a pas l'air d'aller fort.",
+        "Tu veux en parler ?"
+      ]
+    },
+    {
+      "id": "am-16",
+      "chapter": "ch02",
+      "text": "Laisse tomber, ça n'en vaut pas la peine.",
+      "ja": "もう気にしないで、そんなの悩む価値もないよ。",
+      "textbook": "N'y pensez plus, cela n'en vaut vraiment pas la peine.",
+      "pronunciationTip": "レス トンベ、サ ナン ヴォ パ ラ ペーヌ（Laisse tomber は「放っておけ・忘れなよ」）",
+      "nuance": "理不尽な出来事や小さなトラブルで落ち込む友達を慰めるときの、リアルな口語表現。",
+      "casual": 3,
+      "alt": [
+        "Ne te prends pas la tête.",
+        "Oublie ça, passe à autre chose."
+      ]
+    },
+    {
+      "id": "am-17",
+      "chapter": "ch02",
+      "text": "C'est délicieux, merci beaucoup !",
+      "ja": "すごくおいしいです、ありがとう！",
+      "textbook": "C'est absolument délicieux, je vous remercie.",
+      "pronunciationTip": "セ デリシュ、メルシ ボークー！（délicieux の x は読まない）",
+      "nuance": "デザートや料理を食べたときに笑顔で伝えると、パリのカフェでも一気に距離が縮まる。",
+      "casual": 1,
+      "alt": [
+        "Je me suis régalé !",
+        "C'était vraiment très bon."
+      ]
+    },
+    {
+      "id": "am-18",
+      "chapter": "ch02",
+      "text": "On se retrouve au café vers six heures ?",
+      "ja": "6時ごろにカフェで待ち合わせしない？",
+      "textbook": "Pouvons-nous nous retrouver au café aux alentours de dix-huit heures ?",
+      "pronunciationTip": "オン ス ルトルーヴ オ カフェ ヴェール シ ズール？（six heures はズールとリエゾン）",
+      "nuance": "仕事終わりや休日に友達とお茶の約束をするときの、自然な誘いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tu es libre en fin d'après-midi ?",
+        "On va prendre un verre ?"
+      ]
+    },
+    {
+      "id": "am-19",
+      "chapter": "ch02",
+      "text": "J'arrive tout de suite !",
+      "ja": "今すぐ行きます！",
+      "textbook": "J'arrive dans un instant.",
+      "pronunciationTip": "ジャリーヴ トゥッ スイット！（口語では tout de suite が「トゥッスイット」に縮まる）",
+      "nuance": "呼ばれたときの返事や、カフェの接客・待ち合わせのメッセージまで幅広く使える超便利フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Une petite seconde, j'arrive !",
+        "Je suis à vous dans un moment."
+      ]
+    },
+    {
+      "id": "am-20",
+      "chapter": "ch02",
+      "text": "Bonne journée, à demain !",
+      "ja": "いい一日を、また明日ね！",
+      "textbook": "Je vous souhaite une excellente journée, à demain.",
+      "pronunciationTip": "ボンヌ ジュルネ、ア ドゥマン！（お店を出るときにも必ず添える魔法の言葉）",
+      "nuance": "フランスでは別れ際に「よい一日を」と添えるのが習慣。言えるだけでぐっと現地らしくなる。",
+      "casual": 1,
+      "alt": [
+        "Bonne soirée, rentre bien !",
+        "À très bientôt !"
+      ]
+    },
+    {
+      "id": "am-21",
+      "chapter": "ch03",
+      "text": "Tiens, qu'est-ce que c'est que ça ?",
+      "ja": "あれ、これ一体なんだろう？",
+      "textbook": "Tiens, de quoi s'agit-il ?",
+      "pronunciationTip": "ティヤン、ケス ク セ ク サ？（Tiens は「おや・あれ」の定番間投詞）",
+      "nuance": "思いがけないものを見つけた瞬間に思わず口から出る、生き生きとしたフランス語表現。",
+      "casual": 3,
+      "alt": [
+        "Oh, regarde ce que j'ai trouvé !",
+        "C'est curieux, ça."
+      ]
+    },
+    {
+      "id": "am-22",
+      "chapter": "ch03",
+      "text": "Je me demande à qui ça appartient.",
+      "ja": "これ、誰のものなんだろう。",
+      "textbook": "Je me demande qui est le propriétaire de cet objet.",
+      "pronunciationTip": "ジュ ム ドゥマンド ア キ サ アパルティヤン（se demander は「〜かなと思う」）",
+      "nuance": "落とし物や古い思い出の品を見つけたとき、好奇心を込めてつぶやく表現。",
+      "casual": 2,
+      "alt": [
+        "À qui est-ce que ça peut bien être ?",
+        "Quelqu'un doit le chercher."
+      ]
+    },
+    {
+      "id": "am-23",
+      "chapter": "ch03",
+      "text": "Si j'arrive à le retrouver, je serais trop contente.",
+      "ja": "もし持ち主を見つけられたら、すごく嬉しいな。",
+      "textbook": "Si je parviens à le retrouver, j'en serais ravie.",
+      "pronunciationTip": "シ ジャリーヴ ア ル ルトルーヴェ、ジュ スレ トロ コンタント（trop は口語で「すごく」）",
+      "nuance": "ちょっとした目標や小さな企みに胸を躍らせるときの、可愛らしく前向きなフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Je vais tout faire pour le retrouver.",
+        "Ça lui ferait tellement plaisir."
+      ]
+    },
+    {
+      "id": "am-24",
+      "chapter": "ch03",
+      "text": "Excusez-moi, vous connaissez quelqu'un qui habite ici ?",
+      "ja": "すみません、ここに住んでいた方をご存知ですか？",
+      "textbook": "Excusez-moi, connaîtriez-vous une personne résidant à cette adresse ?",
+      "pronunciationTip": "エクスキュゼ モワ、ヴ コネセ ケルカン キ アビット イシ？（habite の h は無音）",
+      "nuance": "街で人や場所を尋ねるときにそのまま使える丁寧な聞き方。旅行中にも大活躍。",
+      "casual": 1,
+      "alt": [
+        "Pardon, je peux vous poser une question ?",
+        "Vous savez où je peux trouver cette adresse ?"
+      ]
+    },
+    {
+      "id": "am-25",
+      "chapter": "ch03",
+      "text": "Ça ne me dit rien, désolé.",
+      "ja": "うーん、聞き覚えがないですね、すみません。",
+      "textbook": "Cela ne me rappelle rien, je suis désolé.",
+      "pronunciationTip": "サ ヌ ム ディ リヤン、デゾレ（dire rien で「ピンとこない・心当たりがない」）",
+      "nuance": "名前や場所を聞かれて「知らないな・ピンとこないな」と答えるときのネイティブ定番表現。",
+      "casual": 2,
+      "alt": [
+        "Je n'en ai aucune idée.",
+        "Ce nom ne me dit rien."
+      ]
+    },
+    {
+      "id": "am-26",
+      "chapter": "ch03",
+      "text": "Je crois que j'ai trouvé une piste !",
+      "ja": "手がかりを見つけた気がする！",
+      "textbook": "Je pense avoir trouvé un indice.",
+      "pronunciationTip": "ジュ クロワ ク ジェ トルーヴェ ユヌ ピスト！（piste は「手がかり・道筋」）",
+      "nuance": "探し物や謎解き、仕事のリサーチで突破口を見つけたときに弾む声で言いたい一言。",
+      "casual": 2,
+      "alt": [
+        "J'ai peut-être une idée.",
+        "On avance, c'est bon signe !"
+      ]
+    },
+    {
+      "id": "am-27",
+      "chapter": "ch03",
+      "text": "Chut, c'est une surprise !",
+      "ja": "シーッ、これはサプライズなの！",
+      "textbook": "Chut, il s'agit d'une surprise.",
+      "pronunciationTip": "シュット、セ テュヌ スュルプリーズ！（Chut は口に指を当てる「シーッ」）",
+      "nuance": "誰かをこっそり喜ばせる準備をしているとき、共犯者にささやく楽しい表現。",
+      "casual": 3,
+      "alt": [
+        "Ne dis rien à personne, d'accord ?",
+        "C'est notre petit secret."
+      ]
+    },
+    {
+      "id": "am-28",
+      "chapter": "ch03",
+      "text": "Je n'en crois pas mes yeux !",
+      "ja": "自分の目が信じられないよ！",
+      "textbook": "Je n'arrive pas à croire ce que je vois.",
+      "pronunciationTip": "ジュ ナン クロワ パ メ ズュー！（mes yeux はズューとリエゾン）",
+      "nuance": "思いがけない奇跡や感動的なサプライズに出会ったときの、心からの驚きの表現。",
+      "casual": 2,
+      "alt": [
+        "C'est incroyable !",
+        "Je ne m'y attendais pas du tout !"
+      ]
+    },
+    {
+      "id": "am-29",
+      "chapter": "ch03",
+      "text": "Ça m'a vraiment touché.",
+      "ja": "本当に胸に響いたよ。",
+      "textbook": "J'ai été profondément ému par ce geste.",
+      "pronunciationTip": "サ マ ヴレモン トゥシェ（toucher は「心を動かす・感動させる」）",
+      "nuance": "誰かのささやかな親切や思いがけない贈り物に、じんわりと感謝を伝える素敵な一言。",
+      "casual": 2,
+      "alt": [
+        "C'est tellement gentil de ta part.",
+        "Ça me va droit au cœur."
+      ]
+    },
+    {
+      "id": "am-30",
+      "chapter": "ch03",
+      "text": "Rendre quelqu'un heureux, ça fait du bien.",
+      "ja": "誰かを幸せにするって、すごく気持ちがいいね。",
+      "textbook": "Apporter du bonheur à autrui procure un grand bien-être.",
+      "pronunciationTip": "ランドル ケルカン ウル、サ フェ デュ ビヤン（faire du bien は「心地よい・癒される」）",
+      "nuance": "人の笑顔を見て自分まで満たされるような、あたたかい余韻を言葉にするときに。",
+      "casual": 2,
+      "alt": [
+        "Voir son sourire, ça vaut tout l'or du monde.",
+        "Ça donne envie de continuer."
+      ]
+    },
+    {
+      "id": "am-31",
+      "chapter": "ch04",
+      "text": "Tu devrais sortir prendre l'air.",
+      "ja": "ちょっと外に出て外の空気を吸ったほうがいいよ。",
+      "textbook": "Vous devriez sortir vous aérer un peu.",
+      "pronunciationTip": "テュ ドゥヴレ ソルティール プランドル レール（devrais は柔らかい提案「〜したら？」）",
+      "nuance": "部屋にこもりがちな家族や友人を、優しく外へ誘い出すときの押しつけがましくない表現。",
+      "casual": 2,
+      "alt": [
+        "Viens, on va faire un petit tour.",
+        "Ça va te changer les idées."
+      ]
+    },
+    {
+      "id": "am-32",
+      "chapter": "ch04",
+      "text": "Je peux vous donner un coup de main ?",
+      "ja": "何かお手伝いしましょうか？",
+      "textbook": "Puis-je vous apporter mon aide ?",
+      "pronunciationTip": "ジュ プ ヴ ドネ アン ク ドゥ マン？（coup de main は「ちょっと手を貸すこと」）",
+      "nuance": "重そうな荷物を持つ人や困っている人にサッと声をかける、フランス語の定番親切フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Laissez-moi vous aider.",
+        "Vous avez besoin d'aide ?"
+      ]
+    },
+    {
+      "id": "am-33",
+      "chapter": "ch04",
+      "text": "Attention, il y a une marche !",
+      "ja": "気をつけて、段差がありますよ！",
+      "textbook": "Faites attention, il y a une marche devant vous.",
+      "pronunciationTip": "アタンシオン、イリヤ ユヌ マルシュ！（il y a は口語で「ヤ」に近くなることも）",
+      "nuance": "街を一緒に歩いているとき、とっさに相手の足元を気遣う実用度100%のひとこと。",
+      "casual": 2,
+      "alt": [
+        "Prenez mon bras, je vous guide.",
+        "Fais attention où tu marches !"
+      ]
+    },
+    {
+      "id": "am-34",
+      "chapter": "ch04",
+      "text": "On dirait que vous allez bien vous entendre.",
+      "ja": "お二人、すごく気が合いそうですね。",
+      "textbook": "Il semble que vous allez très bien vous entendre.",
+      "pronunciationTip": "オン ディレ ク ヴ ザレ ビヤン ヴ ザンタンドル（On dirait que は「〜みたい」）",
+      "nuance": "友達同士を紹介したときや、相性の良さそうな二人を見てニコッと添えるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Vous formez une belle équipe.",
+        "Vous avez plein de points communs."
+      ]
+    },
+    {
+      "id": "am-35",
+      "chapter": "ch04",
+      "text": "Ce n'est pas très gentil de parler comme ça.",
+      "ja": "そんな言い方、あんまり優しくないよ。",
+      "textbook": "Il n'est pas très aimable de s'exprimer ainsi.",
+      "pronunciationTip": "ス ネ パ トレ ジャンティ ドゥ パルレ コム サ（丁寧だが芯のあるたしなめ）",
+      "nuance": "誰かがきつい言葉を言っているとき、角を立てすぎず毅然とたしなめるフランス流の表現。",
+      "casual": 2,
+      "alt": [
+        "Tu exagères un peu, là.",
+        "Un peu de respect, s'il te plaît."
+      ]
+    },
+    {
+      "id": "am-36",
+      "chapter": "ch04",
+      "text": "Allez, fais un petit effort !",
+      "ja": "ほら、もうちょっとだけ頑張ってみなよ！",
+      "textbook": "Allons, faites un léger effort.",
+      "pronunciationTip": "アレ、フェ アン プティ テフォール！（petit effort はテフォールとつながる）",
+      "nuance": "面倒くさがる友達や家族の背中を、明るくポンと押してあげるときの口語フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Tu vas voir, ça va te plaire.",
+        "Essaie au moins une fois !"
+      ]
+    },
+    {
+      "id": "am-37",
+      "chapter": "ch04",
+      "text": "C'est une drôle de coïncidence, non ?",
+      "ja": "なんだか不思議な偶然だね。",
+      "textbook": "Quelle étrange coïncidence, n'est-ce pas ?",
+      "pronunciationTip": "セ テュヌ ドロール ドゥ コアンシダンス、ノン？（drôle de は「奇妙な・不思議な」）",
+      "nuance": "偶然が重なったとき、ちょっと意味ありげに微笑みながら使えるお洒落な表現。",
+      "casual": 2,
+      "alt": [
+        "Le hasard fait bien les choses.",
+        "Le monde est petit !"
+      ]
+    },
+    {
+      "id": "am-38",
+      "chapter": "ch04",
+      "text": "Tu ne t'ennuies jamais avec moi !",
+      "ja": "私といると退屈しないでしょ！",
+      "textbook": "Vous ne risquez pas de vous ennuyer en ma compagnie.",
+      "pronunciationTip": "テュ ヌ タンニュイ ジャメ アヴェック モワ！（s'ennuyer は「退屈する」）",
+      "nuance": "ちょっとしたお茶目なハプニングのあと、笑いに変えるときのチャーミングな一言。",
+      "casual": 3,
+      "alt": [
+        "Il y a toujours de l'action ici !",
+        "Au moins, on ne s'ennuie pas."
+      ]
+    },
+    {
+      "id": "am-39",
+      "chapter": "ch04",
+      "text": "Voyager un peu, ça ouvre l'esprit.",
+      "ja": "少し旅をすると、世界が広がるよ。",
+      "textbook": "Voyager permet d'élargir ses horizons.",
+      "pronunciationTip": "ヴォワヤジェ アン プ、サ ウーヴル レスプリ（ouvrir l'esprit は「視野を広げる」）",
+      "nuance": "なかなか一歩を踏み出せない人に、旅や新しい体験の楽しさをさりげなく語るときに。",
+      "casual": 2,
+      "alt": [
+        "Il faut profiter tant qu'on peut.",
+        "Le monde est si grand, vas-y !"
+      ]
+    },
+    {
+      "id": "am-40",
+      "chapter": "ch04",
+      "text": "Parfois, il suffit d'un petit coup de pouce.",
+      "ja": "ときどき、ほんの少し背中を押すだけで変わるんだよね。",
+      "textbook": "Parfois, un simple encouragement suffit à tout changer.",
+      "pronunciationTip": "パルフォワ、イル スュフィ ダン プティ ク ドゥ プース（coup de pouce は「後押し」）",
+      "nuance": "「親指でそっと押す」が語源の素敵な表現。誰かの挑戦を応援したあとにしみじみ使える。",
+      "casual": 2,
+      "alt": [
+        "Un petit geste peut tout changer.",
+        "Il fallait juste un déclic."
+      ]
+    },
+    {
+      "id": "am-41",
+      "chapter": "ch05",
+      "text": "Vous avancez bien dans votre travail ?",
+      "ja": "お仕事（作品）の進み具合はいかがですか？",
+      "textbook": "Votre travail progresse-t-il comme vous le souhaitez ?",
+      "pronunciationTip": "ヴ ザヴァンセ ビヤン ダン ヴォトル トラヴァイユ？（vous avancez はザでリエゾン）",
+      "nuance": "クリエイターや同僚、ご近所さんに「最近どう？」と丁寧に気遣う大人の挨拶。",
+      "casual": 1,
+      "alt": [
+        "Ça prend forme ?",
+        "Comment avance votre projet ?"
+      ]
+    },
+    {
+      "id": "am-42",
+      "chapter": "ch05",
+      "text": "Ce n'est pas si facile de comprendre les autres.",
+      "ja": "人の心を理解するのって、そう簡単じゃないよね。",
+      "textbook": "Il n'est pas toujours aisé de cerner autrui.",
+      "pronunciationTip": "ス ネ パ シ ファシル ドゥ コンプランドル レ ゾートル（les autres はゾートル）",
+      "nuance": "人間関係の難しさや奥深さについて、静かに語り合う場面にぴったりの表現。",
+      "casual": 2,
+      "alt": [
+        "On ne sait jamais vraiment ce que pensent les gens.",
+        "Chacun a son propre mystère."
+      ]
+    },
+    {
+      "id": "am-43",
+      "chapter": "ch05",
+      "text": "C'est une question d'angle de vue.",
+      "ja": "それはものの見方の問題だよ。",
+      "textbook": "Tout dépend de la perspective que l'on adopte.",
+      "pronunciationTip": "セ テュヌ ケスティオン ダングル ドゥ ヴュ（angle de vue は「視点・アングル」）",
+      "nuance": "行き詰まった相談相手に対して、ハッと視点を変えてあげる知的なアドバイス。",
+      "casual": 2,
+      "alt": [
+        "Tout dépend de comment on regarde les choses.",
+        "Essaie de voir ça autrement."
+      ]
+    },
+    {
+      "id": "am-44",
+      "chapter": "ch05",
+      "text": "On ne peut pas tout contrôler dans la vie.",
+      "ja": "人生のすべてを思い通りにコントロールはできないよ。",
+      "textbook": "Il est impossible de maîtriser chaque aspect de l'existence.",
+      "pronunciationTip": "オン ヌ プ パ トゥ コントロレ ダン ラ ヴィ（on は「人は・私たちは」）",
+      "nuance": "完璧を求めすぎて苦しくなったとき、肩の力を抜かせてくれる優しい真理の言葉。",
+      "casual": 2,
+      "alt": [
+        "Il faut aussi laisser place à l'imprévu.",
+        "La vie est pleine de surprises."
+      ]
+    },
+    {
+      "id": "am-45",
+      "chapter": "ch05",
+      "text": "Vous vous occupez des autres, mais et vous ?",
+      "ja": "人のことばかり気にかけて、あなた自身はどうなんです？",
+      "textbook": "Vous prenez soin des autres, mais pensez-vous à vous-même ?",
+      "pronunciationTip": "ヴ ヴ ゾキュペ デ ゾートル、メ エ ヴ？（s'occuper de は「〜の面倒を見る」）",
+      "nuance": "いつも誰かのために動き回っている優しい人の心を、ふっと見抜く温かい問いかけ。",
+      "casual": 1,
+      "alt": [
+        "Il faut aussi penser à toi.",
+        "Tu mérites d'être heureuse, toi aussi."
+      ]
+    },
+    {
+      "id": "am-46",
+      "chapter": "ch05",
+      "text": "Tu as peur d'être déçue, c'est ça ?",
+      "ja": "がっかりするのが怖いんだろう？",
+      "textbook": "Vous craignez d'être déçue, n'est-ce pas ?",
+      "pronunciationTip": "テュ ア プール デートル デスュ、セ サ？（avoir peur de は「〜が怖い」）",
+      "nuance": "一歩踏み出せない相手の核心に、そっと優しく触れるときの会話表現。",
+      "casual": 2,
+      "alt": [
+        "Qu'est-ce qui te retient vraiment ?",
+        "Ne laisse pas la peur décider pour toi."
+      ]
+    },
+    {
+      "id": "am-47",
+      "chapter": "ch05",
+      "text": "Votre regard sur le monde est précieux.",
+      "ja": "あなたの世界の見方は、とてもかけがえのないものですね。",
+      "textbook": "Votre manière de percevoir le monde est d'une grande valeur.",
+      "pronunciationTip": "ヴォトル ルガール スュール ル モンド エ プレシュ（précieux は「貴重・大切」）",
+      "nuance": "相手の繊細な感性や個性を静かに肯定する、フランス映画のように美しい褒め言葉。",
+      "casual": 1,
+      "alt": [
+        "Tu vois des choses que personne ne remarque.",
+        "Garde toujours cette sensibilité."
+      ]
+    },
+    {
+      "id": "am-48",
+      "chapter": "ch05",
+      "text": "Il n'est jamais trop tard pour essayer.",
+      "ja": "挑戦するのに遅すぎるなんてことはないよ。",
+      "textbook": "Il n'est jamais trop tard pour tenter sa chance.",
+      "pronunciationTip": "イル ネ ジャメ トロ タール プール エセイエ（jamais trop tard は名フレーズ）",
+      "nuance": "年齢やタイミングを言い訳にしそうなとき、背中を温かく押してくれる普遍的な言葉。",
+      "casual": 2,
+      "alt": [
+        "Mieux vaut tard que jamais.",
+        "Tu peux toujours recommencer."
+      ]
+    },
+    {
+      "id": "am-49",
+      "chapter": "ch05",
+      "text": "Merci, ça m'aide beaucoup de vous parler.",
+      "ja": "ありがとうございます、お話しするとすごく気が楽になります。",
+      "textbook": "Je vous remercie, cet échange m'est d'un grand secours.",
+      "pronunciationTip": "メルシ、サ メド ボークー ドゥ ヴ パルレ（m'aide は「私を助けてくれる」）",
+      "nuance": "悩みを聞いてもらったあと、感謝と安心感を素直に伝える上品な一言。",
+      "casual": 1,
+      "alt": [
+        "Ça me fait du bien de discuter avec vous.",
+        "Vous avez toujours les mots justes."
+      ]
+    },
+    {
+      "id": "am-50",
+      "chapter": "ch05",
+      "text": "La chance, ça se provoque un peu.",
+      "ja": "幸運っていうのはね、少し自分から呼び込むものなんだよ。",
+      "textbook": "La chance sourit souvent à ceux qui savent la saisir.",
+      "pronunciationTip": "ラ シャンス、サ ス プロヴォック アン プ（provoquer la chance は「運を引き寄せる」）",
+      "nuance": "待っているだけでなく自分で小さな一歩を踏み出す大切さを、おしゃれに語るフランス流の名言。",
+      "casual": 2,
+      "alt": [
+        "Il faut saisir sa chance quand elle passe.",
+        "N'attends pas que ça tombe du ciel."
+      ]
+    },
+    {
+      "id": "am-51",
+      "chapter": "ch06",
+      "text": "Pardon, vous avez fait tomber ça !",
+      "ja": "すみません、これ落としましたよ！",
+      "textbook": "Excusez-moi, vous venez de laisser tomber cet objet.",
+      "pronunciationTip": "パルドン、ヴ ザヴェ フェ トンベ サ！（faire tomber は「落とす」）",
+      "nuance": "駅や街角で誰かが物を落としたとき、とっさに声をかけるための超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Attendez, vous oubliez votre sac !",
+        "C'est à vous, ça ?"
+      ]
+    },
+    {
+      "id": "am-52",
+      "chapter": "ch06",
+      "text": "On ne s'est pas déjà croisés quelque part ?",
+      "ja": "どこかで一度すれ違ったことありませんか？",
+      "textbook": "Ne nous sommes-nous pas déjà rencontrés quelque part ?",
+      "pronunciationTip": "オン ヌ セ パ デジャ クロワゼ ヶルク パール？（se croiser は「すれ違う」）",
+      "nuance": "見覚えのある相手と再会したとき、自然なきっかけを作る定番の会話表現。",
+      "casual": 2,
+      "alt": [
+        "Votre visage me dit quelque chose.",
+        "Il me semble qu'on s'est déjà vus."
+      ]
+    },
+    {
+      "id": "am-53",
+      "chapter": "ch06",
+      "text": "Quelle coïncidence de te voir ici !",
+      "ja": "こんなところで会うなんて奇遇だね！",
+      "textbook": "Quelle heureuse coïncidence de vous rencontrer ici !",
+      "pronunciationTip": "ケル コアンシダンス ドゥ トゥ ヴォワール イシ！（ici は「ここで」）",
+      "nuance": "街中やカフェで偶然知り合いを見つけたときの、嬉しさが伝わる自然な挨拶。",
+      "casual": 2,
+      "alt": [
+        "Tiens, qu'est-ce que tu fais par ici ?",
+        "Quelle bonne surprise !"
+      ]
+    },
+    {
+      "id": "am-54",
+      "chapter": "ch06",
+      "text": "J'ai le cœur qui bat à toute vitesse.",
+      "ja": "心臓がものすごい速さでドキドキしてる。",
+      "textbook": "Mon cœur bat très rapidement.",
+      "pronunciationTip": "ジェ ル クール キ バ ア トゥット ヴィテス（à toute vitesse は「猛スピードで」）",
+      "nuance": "好きな人に会う直前や大きな本番前の高鳴りを、生き生きと表現できるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Je suis toute stressée !",
+        "J'ai un peu le trac."
+      ]
+    },
+    {
+      "id": "am-55",
+      "chapter": "ch06",
+      "text": "Tu as laissé un message pour moi ?",
+      "ja": "私にメッセージを残してくれた？",
+      "textbook": "Avez-vous laissé un message à mon intention ?",
+      "pronunciationTip": "テュ ア レセ アン メサージュ プール モワ？（laisser un message は「伝言を残す」）",
+      "nuance": "メモや留守電、メッセージアプリの確認など、現代の日常でもそのまま使える便利表現。",
+      "casual": 2,
+      "alt": [
+        "J'ai bien reçu ton petit mot.",
+        "Tu as essayé de me joindre ?"
+      ]
+    },
+    {
+      "id": "am-56",
+      "chapter": "ch06",
+      "text": "C'est un peu mystérieux, tout ça.",
+      "ja": "なんだかちょっとミステリアスだね、これ全部。",
+      "textbook": "Toute cette situation paraît quelque peu mystérieuse.",
+      "pronunciationTip": "セ タン プ ミステリウ、トゥ サ（c'est un はタンとリエゾン）",
+      "nuance": "ちょっと不思議な出来事や謎めいた誘いに対して、ワクワクしながら楽しむ一言。",
+      "casual": 2,
+      "alt": [
+        "Tu aimes bien garder le mystère, toi.",
+        "J'ai hâte de découvrir la suite."
+      ]
+    },
+    {
+      "id": "am-57",
+      "chapter": "ch06",
+      "text": "Je suis désolé, j'ai dû partir en vitesse.",
+      "ja": "ごめん、急いで出なきゃいけなかったんだ。",
+      "textbook": "Je vous prie de m'excuser, j'ai été contraint de partir précipitamment.",
+      "pronunciationTip": "ジュ スイ デゾレ、ジェ デュ パルティール アン ヴィテス（en vitesse は「急いで」）",
+      "nuance": "待ち合わせですれ違ってしまったり、慌てて席を立ったあとのフォローに使える表現。",
+      "casual": 2,
+      "alt": [
+        "Désolé pour le contretemps !",
+        "On s'est ratés de peu."
+      ]
+    },
+    {
+      "id": "am-58",
+      "chapter": "ch06",
+      "text": "Tu as une façon de sourire très particulière.",
+      "ja": "君の笑い方って、すごく印象的だね。",
+      "textbook": "Vous avez un sourire tout à fait singulier.",
+      "pronunciationTip": "テュ ア ユヌ ファソン ドゥ スリール トレ パルティキュリエール",
+      "nuance": "ただ「可愛い」と言うよりも一歩踏み込んだ、相手の個性に惹かれるフランスらしい褒め方。",
+      "casual": 2,
+      "alt": [
+        "J'aime beaucoup ta façon d'être.",
+        "Tu ne ressembles à personne d'autre."
+      ]
+    },
+    {
+      "id": "am-59",
+      "chapter": "ch06",
+      "text": "On dirait un jeu de piste !",
+      "ja": "まるで宝探しゲームみたいだね！",
+      "textbook": "Cela ressemble véritablement à une chasse au trésor.",
+      "pronunciationTip": "オン ディレ アン ジュ ドゥ ピスト！（jeu de piste は「オリエンテーリング・宝探し」）",
+      "nuance": "街歩きやちょっとしたサプライズ企画を楽しむときにぴったりの遊び心あるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Tu adores les énigmes, toi !",
+        "J'adore cette idée, c'est génial."
+      ]
+    },
+    {
+      "id": "am-60",
+      "chapter": "ch06",
+      "text": "J'espère qu'on va se revoir très vite.",
+      "ja": "またすぐに会えるといいな。",
+      "textbook": "J'espère avoir le plaisir de vous revoir prochainement.",
+      "pronunciationTip": "ジェスペール コン ヴァ ス ルヴォワール トレ ヴィット（très vite は「すぐまた」）",
+      "nuance": "素敵な出会いの別れ際に、次の約束への期待をさりげなく滲ませる一言。",
+      "casual": 2,
+      "alt": [
+        "À très vite, j'espère.",
+        "On se tient au courant ?"
+      ]
+    },
+    {
+      "id": "am-61",
+      "chapter": "ch07",
+      "text": "Allez, courage, lance-toi !",
+      "ja": "さあ、勇気を出して飛び込んでみなよ！",
+      "textbook": "Allons, prenez votre courage à deux mains et lancez-vous.",
+      "pronunciationTip": "アレ、クラージュ、ランス トワ！（se lancer は「思い切って始める」）",
+      "nuance": "告白や新しい挑戦の前、ためらう自分や友達の背中を押す最高の応援フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Vas-y, tu n'as rien à perdre !",
+        "C'est maintenant ou jamais !"
+      ]
+    },
+    {
+      "id": "am-62",
+      "chapter": "ch07",
+      "text": "Je ne sais pas quoi lui dire.",
+      "ja": "なんて言ったらいいか分からないの。",
+      "textbook": "J'ignore ce que je devrais lui dire.",
+      "pronunciationTip": "ジュ ヌ セ パ クワ リュイ ディール（口語では「ジュ セ パ」と短く発音）",
+      "nuance": "緊張して頭が真っ白になってしまったとき、素直に迷いを打ち明ける日常表現。",
+      "casual": 2,
+      "alt": [
+        "Je perds tous mes moyens devant lui.",
+        "Les mots ne sortent pas."
+      ]
+    },
+    {
+      "id": "am-63",
+      "chapter": "ch07",
+      "text": "Sois simplement toi-même.",
+      "ja": "ただ、ありのままの自分でいればいいんだよ。",
+      "textbook": "Restez simplement vous-même.",
+      "pronunciationTip": "ソワ サンプルマン トワ メーム（Sois は être の命令形）",
+      "nuance": "背伸びしようとして空回りしそうな相手に贈る、一番心強いシンプルなエール。",
+      "casual": 2,
+      "alt": [
+        "Ne joue pas un rôle.",
+        "Tu es très bien comme tu es."
+      ]
+    },
+    {
+      "id": "am-64",
+      "chapter": "ch07",
+      "text": "Si tu n'ouvres pas la porte, il ne se passera rien.",
+      "ja": "ドアを開けなければ、何も始まらないよ。",
+      "textbook": "Si vous n'ouvrez pas la porte, rien ne pourra se produire.",
+      "pronunciationTip": "シ テュ ヌーヴル パ ラ ポルト、イル ヌ ス パスラ リヤン",
+      "nuance": "自分の殻に閉じこもっている心をそっとノックする、詩的で実用的な決意の言葉。",
+      "casual": 2,
+      "alt": [
+        "Il faut bien faire le premier pas.",
+        "Ouvre-lui la porte, va !"
+      ]
+    },
+    {
+      "id": "am-65",
+      "chapter": "ch07",
+      "text": "J'avais peur de te déranger.",
+      "ja": "邪魔しちゃったらどうしようって思ってたの。",
+      "textbook": "Je craignais de vous importuner.",
+      "pronunciationTip": "ジャヴェ プール ドゥ トゥ デランジェ（déranger は「邪魔をする・迷惑をかける」）",
+      "nuance": "控えめな性格が出たときや、久しぶりに連絡するときの優しいクッション言葉。",
+      "casual": 2,
+      "alt": [
+        "Je ne voulais pas m'imposer.",
+        "Tu ne me déranges jamais !"
+      ]
+    },
+    {
+      "id": "am-66",
+      "chapter": "ch07",
+      "text": "Arrête de te faire des films !",
+      "ja": "変な妄想ばかりするのはもうやめなよ！",
+      "textbook": "Cessez d'imaginer des scénarios improbables.",
+      "pronunciationTip": "アレット ドゥ トゥ フェール デ フィルム！（se faire des films は「頭の中で映画を作る＝妄想する」）",
+      "nuance": "考えすぎて勝手に落ち込む友達を笑わせて目を覚まさせる、フランス人大好きの超定番表現。",
+      "casual": 3,
+      "alt": [
+        "Tu te poses trop de questions.",
+        "Ne t'imagine pas le pire."
+      ]
+    },
+    {
+      "id": "am-67",
+      "chapter": "ch07",
+      "text": "Au fond, je savais que tu viendrais.",
+      "ja": "心のどこかで、君は来てくれるって分かってたよ。",
+      "textbook": "Au fond de moi, j'étais certain que vous viendriez.",
+      "pronunciationTip": "オ フォン、ジュ サヴェ ク テュ ヴィヤンドレ（Au fond は「心の奥では」）",
+      "nuance": "すれ違いの末にやっと向き合えたとき、静かな信頼を伝えるロマンティックな一言。",
+      "casual": 2,
+      "alt": [
+        "J'espérais vraiment que tu sois là.",
+        "Je suis si contente que tu sois venu."
+      ]
+    },
+    {
+      "id": "am-68",
+      "chapter": "ch07",
+      "text": "Tu n'as pas besoin de parler, reste juste là.",
+      "ja": "何も言わなくていいよ、ただここにいて。",
+      "textbook": "Inutile de dire quoi que ce soit, restez simplement ici.",
+      "pronunciationTip": "テュ ナ パ ブゾワン ドゥ パルレ、レスト ジュスト ラ",
+      "nuance": "言葉よりもそばにいることが何よりの答えになる瞬間、静かに寄り添う優しいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "On est bien comme ça, en silence.",
+        "Reste encore un peu avec moi."
+      ]
+    },
+    {
+      "id": "am-69",
+      "chapter": "ch07",
+      "text": "C'est drôle, je n'ai plus peur du tout.",
+      "ja": "不思議だね、もう全然怖くないや。",
+      "textbook": "C'est curieux, toute mon appréhension a disparu.",
+      "pronunciationTip": "セ ドロール、ジュ ネ プリュ プール デュ トゥ（plus ... du tout で「もう全く〜ない」）",
+      "nuance": "勇気を出して一歩踏み出したあと、憑き物が落ちたように軽くなった気持ちを語るときに。",
+      "casual": 2,
+      "alt": [
+        "Je me sens tellement plus légère.",
+        "J'ai bien fait d'oser."
+      ]
+    },
+    {
+      "id": "am-70",
+      "chapter": "ch07",
+      "text": "Merci d'avoir été patient avec moi.",
+      "ja": "私のこと、気長に待っていてくれてありがとう。",
+      "textbook": "Je vous remercie pour votre patience à mon égard.",
+      "pronunciationTip": "メルシ ダヴォワール エテ パシヤン アヴェック モワ（女性なら patiente パシヤント）",
+      "nuance": "不器用な自分を受け止めてくれた相手へ、素直な感謝を伝える心温まる表現。",
+      "casual": 2,
+      "alt": [
+        "Merci de me comprendre.",
+        "Tu as beaucoup de patience."
+      ]
+    },
+    {
+      "id": "am-71",
+      "chapter": "ch08",
+      "text": "On est vraiment bien ici, non ?",
+      "ja": "ここ、すごく居心地がいいね。",
+      "textbook": "On se sent véritablement bien en cet endroit, n'est-ce pas ?",
+      "pronunciationTip": "オン ネ ヴレモン ビヤン イシ、ノン？（On est はオンネとリエゾン）",
+      "nuance": "カフェのテラスや夕暮れの公園で、隣にいる人と幸せな空気を分かち合う定番表現。",
+      "casual": 2,
+      "alt": [
+        "Je me sens tellement bien avec toi.",
+        "On pourrait rester là des heures."
+      ]
+    },
+    {
+      "id": "am-72",
+      "chapter": "ch08",
+      "text": "Profite bien de l'instant présent.",
+      "ja": "今この瞬間を思いきり味わってね。",
+      "textbook": "Profitez pleinement du moment présent.",
+      "pronunciationTip": "プロフィット ビヤン ドゥ ランスタン プレザン（profiter de は「〜を楽しむ・満喫する」）",
+      "nuance": "過去や未来にとらわれず「今」を大切にする、フランス人の生き方を象徴するフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Il faut savourer chaque instant.",
+        "C'est le moment présent qui compte."
+      ]
+    },
+    {
+      "id": "am-73",
+      "chapter": "ch08",
+      "text": "Tu as rendu ma journée beaucoup plus belle.",
+      "ja": "君のおかげで、今日がずっと素敵な一日になったよ。",
+      "textbook": "Grâce à vous, ma journée est devenue bien plus lumineuse.",
+      "pronunciationTip": "テュ ア ランデュ マ ジュルネ ボークー プリュ ベル（rendre + 形容詞 で「〜にする」）",
+      "nuance": "恋人だけでなく、友達や同僚にもサラッと言える、相手を笑顔にする魔法の感謝表現。",
+      "casual": 2,
+      "alt": [
+        "Merci pour cette belle journée.",
+        "Tu m'as redonné le sourire."
+      ]
+    },
+    {
+      "id": "am-74",
+      "chapter": "ch08",
+      "text": "La vie est pleine de petites merveilles.",
+      "ja": "人生って、小さな素敵でいっぱいなんだね。",
+      "textbook": "L'existence recèle d'innombrables petites merveilles.",
+      "pronunciationTip": "ラ ヴィ エ プレーヌ ドゥ プティット メルヴェイユ（merveille は「素晴らしいもの」）",
+      "nuance": "見慣れた街並みも気持ち次第で輝いて見える、そんな発見を言葉にするときの表現。",
+      "casual": 2,
+      "alt": [
+        "Il suffit de savoir regarder autour de soi.",
+        "La beauté se cache dans les détails."
+      ]
+    },
+    {
+      "id": "am-75",
+      "chapter": "ch08",
+      "text": "On va faire un tour dans Paris ?",
+      "ja": "パリの街をちょっと散歩しに行かない？",
+      "textbook": "Aimeriez-vous faire une promenade dans Paris ?",
+      "pronunciationTip": "オン ヴァ フェール アン トゥール ダン パリ？（faire un tour は「ぶらっと散歩・ドライブ」）",
+      "nuance": "目的地を決めずに街を歩く楽しさを誘う、軽やかでロマンティックなひとこと。",
+      "casual": 2,
+      "alt": [
+        "Viens, je t'emmène quelque part.",
+        "On se balade sans but précis ?"
+      ]
+    },
+    {
+      "id": "am-76",
+      "chapter": "ch08",
+      "text": "J'aime bien quand tu ris comme ça.",
+      "ja": "君がそうやって笑うの、すごく好きだな。",
+      "textbook": "J'apprécie particulièrement lorsque vous riez ainsi.",
+      "pronunciationTip": "ジェム ビヤン カン テュ リ コム サ（ris の s は読まない）",
+      "nuance": "大げさな愛の言葉よりずっと心に刺さる、自然体で温かいフランス流の愛情表現。",
+      "casual": 3,
+      "alt": [
+        "Ton rire est contagieux.",
+        "Tu es rayonnante quand tu souris."
+      ]
+    },
+    {
+      "id": "am-77",
+      "chapter": "ch08",
+      "text": "C'est fou tout ce qui peut arriver en une journée.",
+      "ja": "たった一日でこんなにいろんなことが起きるなんて不思議だね。",
+      "textbook": "Il est étonnant de constater tout ce qui peut survenir en une seule journée.",
+      "pronunciationTip": "セ フー トゥ ス キ プ タリヴェ アン ユヌ ジュルネ（peut arriver はタでリエゾン）",
+      "nuance": "思いがけない素敵な一日の終わりに、しみじみと振り返る余韻たっぷりの一言。",
+      "casual": 2,
+      "alt": [
+        "Quelle journée inoubliable !",
+        "Je ne m'attendais pas à tout ça ce matin."
+      ]
+    },
+    {
+      "id": "am-78",
+      "chapter": "ch08",
+      "text": "Je crois que je suis vraiment heureuse.",
+      "ja": "私、今すごく幸せなんだと思う。",
+      "textbook": "Je pense éprouver un bonheur véritable.",
+      "pronunciationTip": "ジュ クロワ ク ジュ スイ ヴレモン ウルーズ（男性なら heureux ウル）",
+      "nuance": "静かに満ち足りた幸福感を噛みしめるときの、飾り気のないまっすぐな表現。",
+      "casual": 2,
+      "alt": [
+        "Je n'ai jamais été aussi bien.",
+        "Tout est parfait comme ça."
+      ]
+    },
+    {
+      "id": "am-79",
+      "chapter": "ch08",
+      "text": "Ne change rien, tu es parfaite.",
+      "ja": "何も変えなくていいよ、そのままで最高だから。",
+      "textbook": "Ne changez rien, vous êtes parfaite telle que vous êtes.",
+      "pronunciationTip": "ヌ シャンジュ リヤン、テュ エ パルフェット（男性なら parfait パルフェ）",
+      "nuance": "相手の個性やちょっとした不器用さごと愛おしく肯定する、とびきり優しい言葉。",
+      "casual": 2,
+      "alt": [
+        "Reste exactement comme tu es.",
+        "C'est pour ça que je t'aime bien."
+      ]
+    },
+    {
+      "id": "am-80",
+      "chapter": "ch08",
+      "text": "La vie est belle, quand on y pense.",
+      "ja": "よく考えてみると、人生ってやっぱり素敵だね。",
+      "textbook": "À bien y réfléchir, la vie est véritablement belle.",
+      "pronunciationTip": "ラ ヴィ エ ベル、カン オン ニ パンス（on y はオンニとリエゾン）",
+      "nuance": "パリの風を感じながら軽やかに締めくくる、毎日を少しだけ好きになれるフランス語の定番名言。",
+      "casual": 2,
+      "alt": [
+        "Finalement, tout finit par s'arranger.",
+        "À nous la belle vie !"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "the-intern",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "マイ・インターン",
+    "titleOriginal": "The Intern",
+    "year": 2015,
+    "genre": [
+      "お仕事ドラマ",
+      "ヒューマン・コメディ"
+    ],
+    "level": "初級〜中級",
+    "tagline": "丁寧な気配りと大人の余裕で信頼を育む実用英語80選",
+    "description": "70歳の新人インターンと急成長ファッションサイトの若手社長。世代を超えた気配り、スタートアップの日常、温かい助言、そして仕事と家族を大切にする生き方まで。『マイ・インターン』の心地よい会話から、職場と日常で毎日使える実用英語80フレーズを収録しました。",
+    "themeColor": "#92400e",
+    "accentColor": "#f59e0b",
+    "bgGradient": [
+      "#1c1208",
+      "#92400e"
+    ],
+    "motifIcon": "💼",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "ブルックリンの赤レンガオフィスに差し込む朝の光と、クラシックな革のブリーフケースと自転車",
+      "coverPath": "assets/covers/en-the-intern.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/the-intern_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "新たな挑戦とシニアインターン",
+      "icon": "💼",
+      "desc": "年齢にとらわれず新しい一歩を踏み出す前向きな表現"
+    },
+    {
+      "id": "ch02",
+      "title": "世代ギャップとスタートアップの空気",
+      "icon": "💻",
+      "desc": "若い職場に馴染み、文化の違いを楽しむ会話表現"
+    },
+    {
+      "id": "ch03",
+      "title": "丁寧な気配りと信頼の積み重ね",
+      "icon": "🤝",
+      "desc": "さりげないサポートで周囲の信頼を勝ち取る表現"
+    },
+    {
+      "id": "ch04",
+      "title": "忙しいリーダーのプレッシャー",
+      "icon": "📈",
+      "desc": "急成長する会社を背負う責任と焦りを語る表現"
+    },
+    {
+      "id": "ch05",
+      "title": "穏やかな助言と大人のマナー",
+      "icon": "🎩",
+      "desc": "経験に裏打ちされた優しいアドバイスや紳士的な表現"
+    },
+    {
+      "id": "ch06",
+      "title": "心を開く相談と友情",
+      "icon": "☕",
+      "desc": "世代を超えて本音を打ち明け、支え合う温かい表現"
+    },
+    {
+      "id": "ch07",
+      "title": "家庭・仕事・自分の価値観",
+      "icon": "🏠",
+      "desc": "キャリアと家族の両立、譲れない想いを語る表現"
+    },
+    {
+      "id": "ch08",
+      "title": "揺るがない自信と穏やかな未来",
+      "icon": "🌅",
+      "desc": "自分を信じて決断し、心から笑い合える表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "in-01",
+      "chapter": "ch01",
+      "text": "I'm ready for a new challenge.",
+      "ja": "新しい挑戦をする準備ができています。",
+      "textbook": "I am eager to take on a new challenge.",
+      "pronunciationTip": "アイム レディ フォー ア ニュー チャレンジ",
+      "nuance": "年齢や経歴に関係なく、新しいことに踏み出す前向きな気持ちを伝える面接・自己紹介の王道表現。",
+      "casual": 2,
+      "alt": [
+        "I'm excited to try something new.",
+        "I'm looking for a fresh challenge."
+      ]
+    },
+    {
+      "id": "in-02",
+      "chapter": "ch01",
+      "text": "Experience never gets old.",
+      "ja": "経験というものは決して古くならない。",
+      "textbook": "Valuable experience remains relevant at any age.",
+      "pronunciationTip": "イクスピアリアンス ネヴァー ゲッツ オウルド",
+      "nuance": "get old（古びる・飽きられる）に年齢のニュアンスをかけた、ユーモアと品格のある素敵なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Experience is always valuable.",
+        "Good skills never go out of style."
+      ]
+    },
+    {
+      "id": "in-03",
+      "chapter": "ch01",
+      "text": "I just want to be useful.",
+      "ja": "ただ、誰かの役に立ちたいんだ。",
+      "textbook": "I simply want to contribute in a meaningful way.",
+      "pronunciationTip": "アイ ジャスト ウォナ ビー ユースフル",
+      "nuance": "肩書きやプライドではなく「社会や誰かの力になりたい」という純粋な動機を温かく伝える一言。",
+      "casual": 2,
+      "alt": [
+        "I want to feel needed.",
+        "I'd love to contribute however I can."
+      ]
+    },
+    {
+      "id": "in-04",
+      "chapter": "ch01",
+      "text": "I love having a place to go every morning.",
+      "ja": "毎朝行く場所があるのが大好きなんだ。",
+      "textbook": "I truly enjoy having a daily routine and destination.",
+      "pronunciationTip": "アイ ラヴ ハヴィング ア プレイス トゥ ゴウ エヴリ モーニング",
+      "nuance": "日々のリズムや居場所のありがたみを穏やかに語る、心のこもった日常表現。",
+      "casual": 2,
+      "alt": [
+        "It feels good to have a daily routine.",
+        "I like waking up with a purpose."
+      ]
+    },
+    {
+      "id": "in-05",
+      "chapter": "ch01",
+      "text": "It's never too late to start.",
+      "ja": "始めるのに遅すぎるということはない。",
+      "textbook": "You can always begin something new at any stage of life.",
+      "pronunciationTip": "イッツ ネヴァー トゥー レイト トゥ スタート",
+      "nuance": "新しい勉強・趣味・仕事に挑戦しようか迷っている人の背中を優しく押す定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Better late than never.",
+        "Age is just a number."
+      ]
+    },
+    {
+      "id": "in-06",
+      "chapter": "ch01",
+      "text": "I'm a people person.",
+      "ja": "人と接するのが得意なんです。",
+      "textbook": "I enjoy interacting with and supporting people.",
+      "pronunciationTip": "アイム ア ピープル パーソン",
+      "nuance": "英語圏の自己紹介や面接で「社交的でチームワークが得意」と伝える超頻出表現。",
+      "casual": 2,
+      "alt": [
+        "I love working with people.",
+        "I get along well with everyone."
+      ]
+    },
+    {
+      "id": "in-07",
+      "chapter": "ch01",
+      "text": "I'm loyal and reliable.",
+      "ja": "誠実で、頼りになるのが私の強みです。",
+      "textbook": "You can count on my loyalty and dependability.",
+      "pronunciationTip": "アイム ロイヤル アン リライアブル",
+      "nuance": "派手なスキル以上に職場で一番信頼される資質を簡潔にアピールする表現。",
+      "casual": 1,
+      "alt": [
+        "You can always depend on me.",
+        "I'm someone you can count on."
+      ]
+    },
+    {
+      "id": "in-08",
+      "chapter": "ch01",
+      "text": "Good to be here.",
+      "ja": "ここに来られて嬉しいです。",
+      "textbook": "It is wonderful to be part of this workplace.",
+      "pronunciationTip": "グッド トゥ ビー ヒア",
+      "nuance": "It's を省いた自然でスマートな挨拶。初出社や会議の冒頭でさらっと言えると好印象。",
+      "casual": 2,
+      "alt": [
+        "Happy to be here.",
+        "Glad to join you all."
+      ]
+    },
+    {
+      "id": "in-09",
+      "chapter": "ch01",
+      "text": "I'm excited to learn.",
+      "ja": "これから学ぶのが楽しみです。",
+      "textbook": "I am looking forward to learning from everyone.",
+      "pronunciationTip": "アイム イクサイティッド トゥ ラーン",
+      "nuance": "経験が豊富であっても謙虚に学ぶ姿勢を示す、好感度抜群のひとこと。",
+      "casual": 2,
+      "alt": [
+        "I'm eager to learn the ropes.",
+        "I have a lot to learn, and I'm excited."
+      ]
+    },
+    {
+      "id": "in-10",
+      "chapter": "ch01",
+      "text": "Let's see how this goes.",
+      "ja": "まずはどうなるかやってみよう。",
+      "textbook": "Let us try it and see how things turn out.",
+      "pronunciationTip": "レッツ シー ハウ ディス ゴウズ",
+      "nuance": "肩の力を抜いて新しい環境に飛び込むときの、おおらかで実用的なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's give it a try.",
+        "Let's take it one day at a time."
+      ]
+    },
+    {
+      "id": "in-11",
+      "chapter": "ch02",
+      "text": "Feel free to dress casually.",
+      "ja": "ラフな服装で全然構いませんよ。",
+      "textbook": "You are welcome to wear casual attire to the office.",
+      "pronunciationTip": "フィール フリー トゥ ドレス カジュアルリィ",
+      "nuance": "feel free to ～（遠慮なく〜してください）は職場で相手をリラックスさせる超定番表現。",
+      "casual": 2,
+      "alt": [
+        "No need to wear a suit.",
+        "Keep it casual if you like."
+      ]
+    },
+    {
+      "id": "in-12",
+      "chapter": "ch02",
+      "text": "I feel more comfortable in a suit.",
+      "ja": "スーツの方が落ち着くんです。",
+      "textbook": "I actually feel more at ease wearing a suit.",
+      "pronunciationTip": "アイ フィール モア カンファタブル イン ア スート",
+      "nuance": "周囲に無理に合わせすぎず、自分のスタイルを柔らかく丁寧に伝える大人のおしゃれな返し。",
+      "casual": 2,
+      "alt": [
+        "I prefer wearing a suit.",
+        "A suit just feels right to me."
+      ]
+    },
+    {
+      "id": "in-13",
+      "chapter": "ch02",
+      "text": "Could you show me how to use this?",
+      "ja": "これの使い方を教えていただけますか？",
+      "textbook": "Would you mind demonstrating how this tool works?",
+      "pronunciationTip": "クッジュウ ショウ ミー ハウ トゥ ユース ディス",
+      "nuance": "新しいアプリや機器の使い方を、変に知ったかぶりせず気持ちよく尋ねる丁寧な表現。",
+      "casual": 2,
+      "alt": [
+        "Can you walk me through this?",
+        "How do I set this up?"
+      ]
+    },
+    {
+      "id": "in-14",
+      "chapter": "ch02",
+      "text": "Times have definitely changed.",
+      "ja": "時代は本当に変わったなあ。",
+      "textbook": "Things are certainly very different from how they used to be.",
+      "pronunciationTip": "タイムズ ハヴ デフィニトリィ チェインジド",
+      "nuance": "昔のやり方と今のスピード感の違いを、批判ではなく面白がりながら味わう微笑ましい一言。",
+      "casual": 2,
+      "alt": [
+        "Things sure have changed.",
+        "It's a whole new world now."
+      ]
+    },
+    {
+      "id": "in-15",
+      "chapter": "ch02",
+      "text": "Everything happens so fast here.",
+      "ja": "ここは本当に何でもスピードが速いね。",
+      "textbook": "The pace of work here is remarkably fast.",
+      "pronunciationTip": "エヴリシング ハプンズ ソウ ファスト ヒア",
+      "nuance": "スタートアップや活気ある職場に入ったときの率直な感想をポジティブに伝える表現。",
+      "casual": 2,
+      "alt": [
+        "Things move quickly around here.",
+        "This place has great energy."
+      ]
+    },
+    {
+      "id": "in-16",
+      "chapter": "ch02",
+      "text": "What does that stand for?",
+      "ja": "その略語ってどういう意味なの？",
+      "textbook": "What do those initials represent?",
+      "pronunciationTip": "ワット ダズ ザット スタンド フォー",
+      "nuance": "職場の専門用語やアルファベット略語が分からないときにすぐ聞ける、英語学習者にも超便利な一言。",
+      "casual": 2,
+      "alt": [
+        "What does that mean?",
+        "I'm not familiar with that term."
+      ]
+    },
+    {
+      "id": "in-17",
+      "chapter": "ch02",
+      "text": "Don't worry, you'll catch on quick.",
+      "ja": "大丈夫、すぐ慣れますよ。",
+      "textbook": "Do not worry; you will learn it very quickly.",
+      "pronunciationTip": "ドウント ウォリィ ユール キャッチ オン クイック",
+      "nuance": "catch on＝理解する・要領をつかむ。新人や後輩を安心させるときの温かい声かけ。",
+      "casual": 3,
+      "alt": [
+        "You'll pick it up in no time.",
+        "You'll get the hang of it fast."
+      ]
+    },
+    {
+      "id": "in-18",
+      "chapter": "ch02",
+      "text": "Is there anything I can help with?",
+      "ja": "何かお手伝いできることはありますか？",
+      "textbook": "May I assist you with any of your tasks?",
+      "pronunciationTip": "イズ ゼア エニシング アイ キャン ヘルプ ウィズ",
+      "nuance": "手が空いたときに自分から声をかける、職場で最も喜ばれる気配りの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let me know if I can lend a hand.",
+        "What can I take off your plate?"
+      ]
+    },
+    {
+      "id": "in-19",
+      "chapter": "ch02",
+      "text": "I'm a big fan of what you're doing.",
+      "ja": "皆さんがやっていることの大ファンなんです。",
+      "textbook": "I truly admire the work you are doing here.",
+      "pronunciationTip": "アイム ア ビッグ ファン オヴ ワット ユア ドゥイング",
+      "nuance": "相手の仕事や取り組みを心からリスペクトしていることを自然に伝える、距離がグッと縮まる一言。",
+      "casual": 2,
+      "alt": [
+        "I really admire what you've built.",
+        "You guys are doing amazing work."
+      ]
+    },
+    {
+      "id": "in-20",
+      "chapter": "ch02",
+      "text": "You're fitting right in.",
+      "ja": "もうすっかり馴染んでますね。",
+      "textbook": "You are blending into the team seamlessly.",
+      "pronunciationTip": "ユア フィッティング ライト イン（right in がライリンに近づく）",
+      "nuance": "fit right in＝ぴったり馴染む。新しく入った人がチームに溶け込んだことを喜ぶ温かい表現。",
+      "casual": 2,
+      "alt": [
+        "It feels like you've been here forever.",
+        "Everyone already loves you."
+      ]
+    },
+    {
+      "id": "in-21",
+      "chapter": "ch03",
+      "text": "I took the liberty of organizing it.",
+      "ja": "差し出がましいかと思いましたが、整理しておきました。",
+      "textbook": "I went ahead and organized it for your convenience.",
+      "pronunciationTip": "アイ トゥック ザ リバティ オヴ オーガナイジング イット",
+      "nuance": "take the liberty of -ing は「勝手ながら〜させていただきました」という非常に上品で紳士的な表現。",
+      "casual": 1,
+      "alt": [
+        "I went ahead and tidied it up.",
+        "I hoped you wouldn't mind if I cleaned that up."
+      ]
+    },
+    {
+      "id": "in-22",
+      "chapter": "ch03",
+      "text": "Just trying to be observant.",
+      "ja": "ちょっとしたことに気づくよう心がけているだけですよ。",
+      "textbook": "I simply try to pay close attention to my surroundings.",
+      "pronunciationTip": "ジャスト トライイング トゥ ビー オブザーヴァント",
+      "nuance": "observant＝観察力がある・よく気がつく。さりげない気配りを褒められたときの謙虚な返し。",
+      "casual": 2,
+      "alt": [
+        "I like to pay attention to details.",
+        "I just try to stay alert."
+      ]
+    },
+    {
+      "id": "in-23",
+      "chapter": "ch03",
+      "text": "You didn't have to do that.",
+      "ja": "そこまでしていただかなくてもよかったのに。",
+      "textbook": "That was very thoughtful, though unnecessary.",
+      "pronunciationTip": "ユー ディドゥントゥ ハフトゥ ドゥ ザット",
+      "nuance": "親切や気遣いを受けたときの定番の感謝表現。「ありがとう、気が利くね！」の気持ちがこもる。",
+      "casual": 2,
+      "alt": [
+        "That's so thoughtful of you.",
+        "I really appreciate that."
+      ]
+    },
+    {
+      "id": "in-24",
+      "chapter": "ch03",
+      "text": "My pleasure.",
+      "ja": "どういたしまして（お安い御用です）。",
+      "textbook": "I am very happy to help.",
+      "pronunciationTip": "マイ プレジャー",
+      "nuance": "You're welcome. より一段品があって温かい返答。ビジネスでも日常でも使える大人の定番。",
+      "casual": 1,
+      "alt": [
+        "Happy to help.",
+        "Anytime."
+      ]
+    },
+    {
+      "id": "in-25",
+      "chapter": "ch03",
+      "text": "I've got you covered.",
+      "ja": "そこは私がカバーしておきますよ。",
+      "textbook": "Do not worry; I have taken care of it for you.",
+      "pronunciationTip": "アイヴ ガット ユー カヴァード（ガッチュ カヴァード）",
+      "nuance": "相手が困る前にサッと手配したりサポートしたりするときに安心感を与える頼もしいフレーズ。",
+      "casual": 3,
+      "alt": [
+        "Don't worry, I've got it.",
+        "Leave it to me."
+      ]
+    },
+    {
+      "id": "in-26",
+      "chapter": "ch03",
+      "text": "Let me take care of that for you.",
+      "ja": "それは私がやっておきますね。",
+      "textbook": "Allow me to handle that task on your behalf.",
+      "pronunciationTip": "レット ミー テイク ケア オヴ ザット フォー ユー",
+      "nuance": "忙しい相手の負担をさりげなく引き受けるときの、押しつけがましくない優しい申し出。",
+      "casual": 2,
+      "alt": [
+        "I'll handle that right away.",
+        "Let me take that off your hands."
+      ]
+    },
+    {
+      "id": "in-27",
+      "chapter": "ch03",
+      "text": "You're a lifesaver.",
+      "ja": "本当に命の恩人だわ（助かった！）。",
+      "textbook": "You have helped me out tremendously.",
+      "pronunciationTip": "ユア ア ライフセイヴァー",
+      "nuance": "ピンチを救ってくれた同僚や友人に最大の感謝を伝える、日常会話で超頻出の表現。",
+      "casual": 3,
+      "alt": [
+        "What would I do without you?",
+        "You just saved my day."
+      ]
+    },
+    {
+      "id": "in-28",
+      "chapter": "ch03",
+      "text": "I'll be right outside if you need me.",
+      "ja": "何かあればすぐ外にいますからね。",
+      "textbook": "I will wait just outside in case you need assistance.",
+      "pronunciationTip": "アイル ビー ライト アウトサイド イフ ユー ニード ミー",
+      "nuance": "相手のスペースを尊重しつつ、いつでも支えられる距離にいることを伝える絶妙な気配り表現。",
+      "casual": 2,
+      "alt": [
+        "Just call me if you need anything.",
+        "I'm right here whenever you need me."
+      ]
+    },
+    {
+      "id": "in-29",
+      "chapter": "ch03",
+      "text": "Thanks for looking out for me.",
+      "ja": "いつも気にかけてくれてありがとう。",
+      "textbook": "Thank you for watching over and supporting me.",
+      "pronunciationTip": "サンクス フォー ルッキング アウト フォー ミー",
+      "nuance": "look out for ～（〜の世話を焼く・気を配る）は、温かい思いやりへの感謝にぴったりの句動詞。",
+      "casual": 2,
+      "alt": [
+        "Thanks for having my back.",
+        "I appreciate you looking out for me."
+      ]
+    },
+    {
+      "id": "in-30",
+      "chapter": "ch03",
+      "text": "I'm glad you're on my team.",
+      "ja": "あなたが私のチームにいてくれて本当によかった。",
+      "textbook": "I am very grateful to have you working with me.",
+      "pronunciationTip": "アイム グラッド ユア オン マイ チーム",
+      "nuance": "仕事仲間やパートナーに対する最大級の信頼と感謝を伝える、心が温まるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm so lucky to have you here.",
+        "You make everything run smoother."
+      ]
+    },
+    {
+      "id": "in-31",
+      "chapter": "ch04",
+      "text": "I'm running behind schedule.",
+      "ja": "予定より少し押しているんです。",
+      "textbook": "I am currently falling behind my planned schedule.",
+      "pronunciationTip": "アイム ラニング ビハインド スケジュール",
+      "nuance": "run behind schedule（予定より遅れる）は、会議や移動の連絡でそのまま使えるビジネス必須句。",
+      "casual": 2,
+      "alt": [
+        "I'm running a little late.",
+        "My schedule is packed today."
+      ]
+    },
+    {
+      "id": "in-32",
+      "chapter": "ch04",
+      "text": "There aren't enough hours in the day.",
+      "ja": "1日24時間じゃ全然足りないよ。",
+      "textbook": "There is simply not enough time to get everything done.",
+      "pronunciationTip": "ゼア アーント イナフ アワーズ イン ザ デイ",
+      "nuance": "多忙なリーダーや働く人が思わず口にする、英語圏の超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm completely swamped.",
+        "I wish I could clone myself."
+      ]
+    },
+    {
+      "id": "in-33",
+      "chapter": "ch04",
+      "text": "I built this company from scratch.",
+      "ja": "この会社はゼロから自分で作り上げたの。",
+      "textbook": "I founded and grew this business from the very beginning.",
+      "pronunciationTip": "アイ ビルト ディス カンパニィ フロム スクラッチ",
+      "nuance": "from scratch＝ゼロから・一から。自分の努力や作品への誇りを語るときに欠かせない表現。",
+      "casual": 2,
+      "alt": [
+        "I started this from nothing.",
+        "This company is my baby."
+      ]
+    },
+    {
+      "id": "in-34",
+      "chapter": "ch04",
+      "text": "Nobody cares about it as much as I do.",
+      "ja": "私ほどこの会社のことを想っている人はいない。",
+      "textbook": "No one is as deeply invested in this as I am.",
+      "pronunciationTip": "ノウバディ ケアズ アバウト イット アズ マッチ アズ アイ ドゥ",
+      "nuance": "創業者ならではの強い愛情と、人に任せきれない葛藤がにじみ出るリアルな一言。",
+      "casual": 2,
+      "alt": [
+        "No one knows this business like I do.",
+        "I pour my heart into this."
+      ]
+    },
+    {
+      "id": "in-35",
+      "chapter": "ch04",
+      "text": "They want to bring in someone else.",
+      "ja": "投資家たちは別のトップ（CEO）を招きたいらしいの。",
+      "textbook": "They are suggesting hiring an external executive.",
+      "pronunciationTip": "ゼイ ウォナ ブリング イン サムワン エルス",
+      "nuance": "bring in ～（外部から人材を招く・導入する）はビジネスニュースや職場の会話で頻出。",
+      "casual": 2,
+      "alt": [
+        "They're pushing for an outside CEO.",
+        "They think we need more experienced leadership."
+      ]
+    },
+    {
+      "id": "in-36",
+      "chapter": "ch04",
+      "text": "I don't know if I can let go.",
+      "ja": "手放せるかどうか分からないの。",
+      "textbook": "I am unsure whether I can give up control.",
+      "pronunciationTip": "アイ ドウント ノウ イフ アイ キャン レット ゴウ",
+      "nuance": "大切に育ててきた仕事や役割を他人に委ねることへの不安を正直に吐露する表現。",
+      "casual": 2,
+      "alt": [
+        "It's hard to hand over the reins.",
+        "I'm not ready to step back."
+      ]
+    },
+    {
+      "id": "in-37",
+      "chapter": "ch04",
+      "text": "I'm feeling a bit overwhelmed.",
+      "ja": "ちょっとキャパオーバー気味なの。",
+      "textbook": "I am feeling stressed by too many demands at once.",
+      "pronunciationTip": "アイム フィーリング ア ビット オーヴァーウェルムド",
+      "nuance": "overwhelmed＝圧倒される・いっぱいいっぱいになる。無理をせず自分の状態を伝えるのに最適。",
+      "casual": 2,
+      "alt": [
+        "Everything is piling up.",
+        "I've got way too much on my mind."
+      ]
+    },
+    {
+      "id": "in-38",
+      "chapter": "ch04",
+      "text": "I can't afford to drop the ball.",
+      "ja": "ここでミスするわけにはいかないの。",
+      "textbook": "I cannot allow myself to make a mistake right now.",
+      "pronunciationTip": "アイ キャント アフォード トゥ ドロップ ザ ボール",
+      "nuance": "drop the ball＝大事な場面でミスをする・抜かりがある。ビジネスで非常によく使われるイディオム。",
+      "casual": 2,
+      "alt": [
+        "I can't mess this up.",
+        "Too much is riding on this."
+      ]
+    },
+    {
+      "id": "in-39",
+      "chapter": "ch04",
+      "text": "Let's focus on one thing at a time.",
+      "ja": "ひとつずつ順番に片づけていこう。",
+      "textbook": "Let us address each issue one by one.",
+      "pronunciationTip": "レッツ フォーカス オン ワン シング アット ア タイム",
+      "nuance": "焦っているチームや自分を落ち着かせ、目の前の課題に集中するための魔法のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "One step at a time.",
+        "Let's take a deep breath and prioritize."
+      ]
+    },
+    {
+      "id": "in-40",
+      "chapter": "ch04",
+      "text": "Remember to eat something.",
+      "ja": "ちゃんと何か食べるのを忘れないでね。",
+      "textbook": "Please make sure you take a moment to have a meal.",
+      "pronunciationTip": "リメンバー トゥ イート サムシング",
+      "nuance": "忙しすぎて食事も忘れがちな人にかける、押しつけがましくない温かい気遣いの一言。",
+      "casual": 2,
+      "alt": [
+        "Don't skip lunch.",
+        "Make sure you take care of yourself."
+      ]
+    },
+    {
+      "id": "in-41",
+      "chapter": "ch05",
+      "text": "Always carry a handkerchief.",
+      "ja": "ハンカチはいつも持ち歩くものだよ。",
+      "textbook": "It is good manners to always keep a handkerchief with you.",
+      "pronunciationTip": "オールウェイズ キャリィ ア ハンカチーフ",
+      "nuance": "自分のためだけでなく、誰かが泣いたときにそっと差し出すための紳士的な心遣い。",
+      "casual": 2,
+      "alt": [
+        "You never know when someone might need one.",
+        "It's one of the best habits to keep."
+      ]
+    },
+    {
+      "id": "in-42",
+      "chapter": "ch05",
+      "text": "You're never wrong to do the right thing.",
+      "ja": "正しい行いをして間違いだったことはないよ。",
+      "textbook": "Doing what is right is always the best choice.",
+      "pronunciationTip": "ユア ネヴァー ロング トゥ ドゥ ザ ライト シング",
+      "nuance": "損得や周囲の目に迷ったとき、誠実な選択をする勇気をくれる名言級の優しいアドバイス。",
+      "casual": 1,
+      "alt": [
+        "Always do the right thing.",
+        "You can never go wrong with kindness."
+      ]
+    },
+    {
+      "id": "in-43",
+      "chapter": "ch05",
+      "text": "A good apology goes a long way.",
+      "ja": "心のこもった謝罪は大きな力を持つよ。",
+      "textbook": "A sincere apology can repair a great deal of trust.",
+      "pronunciationTip": "ア グッド アポロジィ ゴウズ ア ロング ウェイ",
+      "nuance": "go a long way＝大いに役立つ・大きな効果がある。人間関係のコツを伝えるときに超便利なイディオム。",
+      "casual": 2,
+      "alt": [
+        "Owning up to a mistake means a lot.",
+        "Honesty goes a long way."
+      ]
+    },
+    {
+      "id": "in-44",
+      "chapter": "ch05",
+      "text": "Say it in person, not over text.",
+      "ja": "メッセージじゃなくて、直接会って伝えなよ。",
+      "textbook": "It is better to communicate that face to face rather than by text.",
+      "pronunciationTip": "セイ イット イン パーソン ノット オーヴァー テキスト",
+      "nuance": "大切な謝罪や感謝ほど画面越しではなく言葉と表情で伝えるべき、という現代に響く大人の知恵。",
+      "casual": 2,
+      "alt": [
+        "Tell her face to face.",
+        "Some things shouldn't be sent by text."
+      ]
+    },
+    {
+      "id": "in-45",
+      "chapter": "ch05",
+      "text": "Take a breath before you react.",
+      "ja": "反応する前に、ひと呼吸置きなさい。",
+      "textbook": "Pause and breathe calmly before responding.",
+      "pronunciationTip": "テイク ア ブレス ビフォー ユー リアクト",
+      "nuance": "カッとなったり焦ったりしたときに後悔しないための、仕事でも家庭でも役立つ実用アドバイス。",
+      "casual": 2,
+      "alt": [
+        "Sleep on it before you decide.",
+        "Don't rush your reaction."
+      ]
+    },
+    {
+      "id": "in-46",
+      "chapter": "ch05",
+      "text": "Tuck your shirt in and stand tall.",
+      "ja": "シャツを整えて、背筋を伸ばしてごらん。",
+      "textbook": "Neaten your appearance and carry yourself with confidence.",
+      "pronunciationTip": "タック ユア シャート イン アン スタンド トール",
+      "nuance": "身だしなみと姿勢を整えるだけで自信が湧いてくることを教える、チャーミングな応援フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hold your head high.",
+        "Present yourself with confidence."
+      ]
+    },
+    {
+      "id": "in-47",
+      "chapter": "ch05",
+      "text": "Kindness never goes out of style.",
+      "ja": "優しさは時代遅れにならないものだよ。",
+      "textbook": "Being kind is timeless and always appreciated.",
+      "pronunciationTip": "カインドネス ネヴァー ゴウズ アウト オヴ スタイル",
+      "nuance": "ファッションの話題にもかけながら、人としての本質的な魅力をさらっと語る素敵な表現。",
+      "casual": 2,
+      "alt": [
+        "Good manners are timeless.",
+        "Respect never goes out of fashion."
+      ]
+    },
+    {
+      "id": "in-48",
+      "chapter": "ch05",
+      "text": "Listen more than you speak.",
+      "ja": "話すことよりも、聴くことを大切にしなさい。",
+      "textbook": "Focus on listening carefully rather than talking too much.",
+      "pronunciationTip": "リスン モア ザン ユー スピーク",
+      "nuance": "信頼される大人のコミュニケーション術を端的に表した、覚えやすく実践的なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Really listen to people.",
+        "Good listeners earn trust."
+      ]
+    },
+    {
+      "id": "in-49",
+      "chapter": "ch05",
+      "text": "Don't be so hard on yourself.",
+      "ja": "そんなに自分を責めないで。",
+      "textbook": "Please be kinder and more forgiving toward yourself.",
+      "pronunciationTip": "ドウント ビー ソウ ハード オン ユアセルフ",
+      "nuance": "頑張りすぎて落ち込んでいる相手を優しく包み込む、英語圏で最も温かい慰めの定番。",
+      "casual": 2,
+      "alt": [
+        "Give yourself a break.",
+        "You're doing better than you think."
+      ]
+    },
+    {
+      "id": "in-50",
+      "chapter": "ch05",
+      "text": "You're doing a great job.",
+      "ja": "本当によくやっているよ。",
+      "textbook": "You are performing wonderfully.",
+      "pronunciationTip": "ユア ドゥイング ア グレイト ジョブ",
+      "nuance": "シンプルだからこそ心に染みる、相手のがんばりを丸ごと肯定する最高の労いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "You're handling this amazingly well.",
+        "Keep up the great work."
+      ]
+    },
+    {
+      "id": "in-51",
+      "chapter": "ch06",
+      "text": "Got a minute to talk?",
+      "ja": "ちょっと話す時間ある？",
+      "textbook": "Do you have a moment to speak with me?",
+      "pronunciationTip": "ガッタ ミニット トゥ トーク（Got a がガッタに近づく）",
+      "nuance": "仕事の相談やちょっとした本音トークを切り出すときの、自然で威圧感のない声かけ。",
+      "casual": 3,
+      "alt": [
+        "Do you have a quick second?",
+        "Can I talk to you for a minute?"
+      ]
+    },
+    {
+      "id": "in-52",
+      "chapter": "ch06",
+      "text": "Can I ask your honest opinion?",
+      "ja": "率直な意見を聞かせてもらえる？",
+      "textbook": "May I ask for your candid perspective?",
+      "pronunciationTip": "キャン アイ アスク ユア オネスト オピニオン",
+      "nuance": "お世辞ではなく本音のアドバイスが欲しいときに使う、相手への信頼が伝わる質問。",
+      "casual": 2,
+      "alt": [
+        "Be honest with me—what do you think?",
+        "I'd love your honest take on this."
+      ]
+    },
+    {
+      "id": "in-53",
+      "chapter": "ch06",
+      "text": "I'm really glad I can talk to you.",
+      "ja": "あなたに話せて本当によかった。",
+      "textbook": "I am very grateful that I can confide in you.",
+      "pronunciationTip": "アイム リアリィ グラッド アイ キャン トーク トゥ ユー",
+      "nuance": "安心して弱音や本音を吐き出せたあとに伝える、友情が深まる温かいひとこと。",
+      "casual": 2,
+      "alt": [
+        "It's so easy to talk to you.",
+        "Thanks for always listening."
+      ]
+    },
+    {
+      "id": "in-54",
+      "chapter": "ch06",
+      "text": "You're easy to talk to.",
+      "ja": "あなたって本当に話しやすいね。",
+      "textbook": "It is very comfortable having a conversation with you.",
+      "pronunciationTip": "ユア イージィ トゥ トーク トゥ",
+      "nuance": "初対面や世代が違う相手に対しても、心を開けた気持ちをさらっと伝えられる素敵な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "You're such a good listener.",
+        "I feel comfortable opening up to you."
+      ]
+    },
+    {
+      "id": "in-55",
+      "chapter": "ch06",
+      "text": "I needed that.",
+      "ja": "今の言葉（時間）、すごく救われたよ。",
+      "textbook": "That was exactly what I needed right now.",
+      "pronunciationTip": "アイ ニーディッド ザット",
+      "nuance": "温かいアドバイスや一息つく時間、笑い合った瞬間などに「ちょうどこれが欲しかった」と伝える短い名表現。",
+      "casual": 3,
+      "alt": [
+        "That really helped.",
+        "Thank you—I really needed to hear that."
+      ]
+    },
+    {
+      "id": "in-56",
+      "chapter": "ch06",
+      "text": "You're not alone in this.",
+      "ja": "ひとりぼっちじゃないよ。",
+      "textbook": "You do not have to face this by yourself.",
+      "pronunciationTip": "ユア ノット アロウン イン ディス",
+      "nuance": "すべてをひとりで抱え込みがちな相手に対して、そっと隣に寄り添う安心感あふれる一言。",
+      "casual": 2,
+      "alt": [
+        "I'm right here for you.",
+        "You don't have to carry this alone."
+      ]
+    },
+    {
+      "id": "in-57",
+      "chapter": "ch06",
+      "text": "How are you really holding up?",
+      "ja": "正直なところ、大丈夫？無理してない？",
+      "textbook": "How are you genuinely coping with everything?",
+      "pronunciationTip": "ハウ アー ユー リアリィ ホウルディング アップ",
+      "nuance": "hold up＝持ちこたえる。普通の How are you? より深く相手を案じる心のこもった問いかけ。",
+      "casual": 2,
+      "alt": [
+        "How are you really doing?",
+        "Are you hanging in there?"
+      ]
+    },
+    {
+      "id": "in-58",
+      "chapter": "ch06",
+      "text": "That's between us.",
+      "ja": "ここだけの話にしておくよ。",
+      "textbook": "You can trust me to keep this completely confidential.",
+      "pronunciationTip": "ザッツ ビトゥイーン アス",
+      "nuance": "打ち明けてくれた秘密や悩みを必ず守るという信頼の約束。日常でも仕事でも重宝する。",
+      "casual": 2,
+      "alt": [
+        "Your secret is safe with me.",
+        "It stays right here."
+      ]
+    },
+    {
+      "id": "in-59",
+      "chapter": "ch06",
+      "text": "Let's grab a coffee and talk.",
+      "ja": "コーヒーでも飲みながら話そうか。",
+      "textbook": "Let us have a coffee together and chat.",
+      "pronunciationTip": "レッツ グラブ ア コーフィ アン トーク",
+      "nuance": "grab a coffee は「気軽にコーヒーを飲む」の超定番。堅苦しくなく相手を誘える万能フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Want to get a cup of coffee?",
+        "Let's sit down and catch up."
+      ]
+    },
+    {
+      "id": "in-60",
+      "chapter": "ch06",
+      "text": "You're more than just an intern to me.",
+      "ja": "あなたは私にとって、ただのインターン以上の存在よ。",
+      "textbook": "You mean much more to me than simply being an intern.",
+      "pronunciationTip": "ユア モア ザン ジャスト アン インターン トゥ ミー",
+      "nuance": "立場や肩書きを超えた深い友情と感謝を伝える、心温まるひとこと。",
+      "casual": 2,
+      "alt": [
+        "You've become a true friend.",
+        "I couldn't imagine this place without you."
+      ]
+    },
+    {
+      "id": "in-61",
+      "chapter": "ch07",
+      "text": "I want to make this work.",
+      "ja": "うまくやっていきたいんだ（諦めたくない）。",
+      "textbook": "I am committed to finding a way to make this succeed.",
+      "pronunciationTip": "アイ ウォナ メイク ディス ワーク",
+      "nuance": "make it work＝なんとか軌道に乗せる・関係を修復する。家族関係にも仕事にも使える強い意思表示。",
+      "casual": 2,
+      "alt": [
+        "I'm not giving up on us.",
+        "Let's find a way through this."
+      ]
+    },
+    {
+      "id": "in-62",
+      "chapter": "ch07",
+      "text": "Don't give up your dream for anyone.",
+      "ja": "誰かのために自分の夢を諦めちゃだめだよ。",
+      "textbook": "Never sacrifice your dream for someone else.",
+      "pronunciationTip": "ドウント ギヴ アップ ユア ドリーム フォー エニワン",
+      "nuance": "家族や周囲への気遣いから自分の情熱を手放そうとする相手を引き止める、まっすぐな応援の言葉。",
+      "casual": 2,
+      "alt": [
+        "Don't walk away from what you love.",
+        "Protect your dream."
+      ]
+    },
+    {
+      "id": "in-63",
+      "chapter": "ch07",
+      "text": "You shouldn't have to apologize for your success.",
+      "ja": "成功したことを謝る必要なんてないんだよ。",
+      "textbook": "You should never feel guilty about achieving success.",
+      "pronunciationTip": "ユー シュドゥントゥ ハフトゥ アポロジャイズ フォー ユア サクセス",
+      "nuance": "仕事で輝くことに引け目を感じなくていいと肯定してくれる、現代の働く人の心に刺さる名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Be proud of what you've achieved.",
+        "Never dim your own light."
+      ]
+    },
+    {
+      "id": "in-64",
+      "chapter": "ch07",
+      "text": "We'll figure it out together.",
+      "ja": "ふたりで一緒に解決策を見つけよう。",
+      "textbook": "We will find a solution by working together.",
+      "pronunciationTip": "ウィール フィギュア イット アウト トゥゲザー",
+      "nuance": "今は答えが見えなくても協力して乗り越えようと寄り添う、家族やパートナー間の安心フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We'll work through this together.",
+        "We can find a balance."
+      ]
+    },
+    {
+      "id": "in-65",
+      "chapter": "ch07",
+      "text": "Family comes first.",
+      "ja": "家族が一番大切だ。",
+      "textbook": "Family is always my top priority.",
+      "pronunciationTip": "ファミリィ カムズ ファースト",
+      "nuance": "come first（最優先である）は、自分の価値観や優先順位をシンプルに伝える定番表現。",
+      "casual": 2,
+      "alt": [
+        "My family means everything to me.",
+        "Nothing matters more than family."
+      ]
+    },
+    {
+      "id": "in-66",
+      "chapter": "ch07",
+      "text": "I'm proud of everything you've built.",
+      "ja": "君が築き上げたすべてを誇りに思っているよ。",
+      "textbook": "I am deeply proud of all that you have accomplished.",
+      "pronunciationTip": "アイム プラウド オヴ エヴリシング ユーヴ ビルト",
+      "nuance": "相手の努力と成果を心から認めて伝える、パートナーや仲間への最高のエール。",
+      "casual": 2,
+      "alt": [
+        "You should be so proud of yourself.",
+        "What you've created is remarkable."
+      ]
+    },
+    {
+      "id": "in-67",
+      "chapter": "ch07",
+      "text": "Trust your instincts.",
+      "ja": "自分の直感を信じなさい。",
+      "textbook": "Have faith in your own judgment and intuition.",
+      "pronunciationTip": "トラスト ユア インスティンクツ",
+      "nuance": "周囲の雑音に迷ったとき、一番現場を知る自分自身の感覚を信じるよう促す定番表現。",
+      "casual": 2,
+      "alt": [
+        "Go with your gut.",
+        "Listen to your own voice."
+      ]
+    },
+    {
+      "id": "in-68",
+      "chapter": "ch07",
+      "text": "Nobody can replace you.",
+      "ja": "あなたの代わりは誰にも務まらないよ。",
+      "textbook": "No one else can take your place.",
+      "pronunciationTip": "ノウバディ キャン リプレイス ユー",
+      "nuance": "自信をなくしかけた相手に、その人ならではの唯一無二の価値を伝える力強い一言。",
+      "casual": 2,
+      "alt": [
+        "You're irreplaceable.",
+        "No one does it quite like you."
+      ]
+    },
+    {
+      "id": "in-69",
+      "chapter": "ch07",
+      "text": "It's okay to ask for help.",
+      "ja": "助けを求めてもいいんだよ。",
+      "textbook": "There is nothing wrong with asking others for support.",
+      "pronunciationTip": "イッツ オウケイ トゥ アスク フォー ヘルプ",
+      "nuance": "完璧主義でひとりで背負い込みがちな人の肩の荷を下ろしてあげる優しいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "You don't have to do it all alone.",
+        "Let people support you."
+      ]
+    },
+    {
+      "id": "in-70",
+      "chapter": "ch07",
+      "text": "I support you no matter what.",
+      "ja": "何があっても私はあなたの味方だよ。",
+      "textbook": "I will stand behind you regardless of what happens.",
+      "pronunciationTip": "アイ サポート ユー ノウ マター ワット",
+      "nuance": "no matter what（どんなことがあっても）を添えることで、揺るぎない支えと安心感を伝えられる。",
+      "casual": 2,
+      "alt": [
+        "I'm behind you all the way.",
+        "Whatever you decide, I've got your back."
+      ]
+    },
+    {
+      "id": "in-71",
+      "chapter": "ch08",
+      "text": "I've made up my mind.",
+      "ja": "気持ちが決まりました。",
+      "textbook": "I have reached my final decision.",
+      "pronunciationTip": "アイヴ メイド アップ マイ マインド",
+      "nuance": "迷いを吹っ切り、清々しい覚悟で自分の結論を伝えるときの定番イディオム。",
+      "casual": 2,
+      "alt": [
+        "I know what I'm going to do.",
+        "My decision is final."
+      ]
+    },
+    {
+      "id": "in-72",
+      "chapter": "ch08",
+      "text": "I'm staying in charge.",
+      "ja": "これからも私が先頭に立って引っ張っていきます。",
+      "textbook": "I have decided to remain in leadership.",
+      "pronunciationTip": "アイム ステイイング イン チャージ",
+      "nuance": "in charge（責任者として仕切っている）を使った、自分の役割を誇り高く選び取る宣言。",
+      "casual": 2,
+      "alt": [
+        "I'm not stepping down.",
+        "I'm going to keep leading this."
+      ]
+    },
+    {
+      "id": "in-73",
+      "chapter": "ch08",
+      "text": "That's music to my ears.",
+      "ja": "それを聞いて本当に嬉しいよ。",
+      "textbook": "That is wonderful news to hear.",
+      "pronunciationTip": "ザッツ ミュージック トゥ マイ イアーズ",
+      "nuance": "待ち望んでいた嬉しい知らせや前向きな決断を聞いたときに使う、英語らしい洒落た表現。",
+      "casual": 2,
+      "alt": [
+        "I'm so glad to hear that.",
+        "That's the best news all day."
+      ]
+    },
+    {
+      "id": "in-74",
+      "chapter": "ch08",
+      "text": "Take a moment to enjoy this.",
+      "ja": "ちょっと立ち止まって、この瞬間を味わいなよ。",
+      "textbook": "Pause for a second and appreciate this moment.",
+      "pronunciationTip": "テイク ア モウメント トゥ エンジョイ ディス",
+      "nuance": "次から次へと走り続ける人へ「今ここにある幸せを感じて」とそっと促す穏やかな一言。",
+      "casual": 2,
+      "alt": [
+        "Soak it in.",
+        "Take a second to celebrate."
+      ]
+    },
+    {
+      "id": "in-75",
+      "chapter": "ch08",
+      "text": "Let's slow down for a minute.",
+      "ja": "少しだけペースを落としてみよう。",
+      "textbook": "Let us take a brief pause and relax.",
+      "pronunciationTip": "レッツ スロウ ダウン フォー ア ミニット",
+      "nuance": "忙しい毎日の中で深呼吸し、心の余白を取り戻すときの心地よい提案。",
+      "casual": 2,
+      "alt": [
+        "Let's take a breather.",
+        "No need to rush right now."
+      ]
+    },
+    {
+      "id": "in-76",
+      "chapter": "ch08",
+      "text": "Just breathe.",
+      "ja": "ただ、深く息をして。",
+      "textbook": "Relax and take a slow, deep breath.",
+      "pronunciationTip": "ジャスト ブリーズ",
+      "nuance": "緊張や不安がほどけていく瞬間にぴったりの、シンプルで温かい2語フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Take a deep breath.",
+        "Relax and let it go."
+      ]
+    },
+    {
+      "id": "in-77",
+      "chapter": "ch08",
+      "text": "Everything is going to be fine.",
+      "ja": "きっとすべてうまくいくよ。",
+      "textbook": "Everything will turn out well in the end.",
+      "pronunciationTip": "エヴリシング イズ ゴナ ビー ファイン",
+      "nuance": "迷いや不安を乗り越えた先に広がる安心感を伝える、王道の励ましフレーズ。",
+      "casual": 2,
+      "alt": [
+        "It's all going to work out.",
+        "We're going to be just fine."
+      ]
+    },
+    {
+      "id": "in-78",
+      "chapter": "ch08",
+      "text": "You've got this.",
+      "ja": "あなたなら大丈夫、できるよ。",
+      "textbook": "You have everything it takes to succeed.",
+      "pronunciationTip": "ユーヴ ガット ディス（ガッディスに近くなる）",
+      "nuance": "現代のアメリカ英語で最もよく使われる、短くて心強い応援フレーズ。",
+      "casual": 3,
+      "alt": [
+        "I believe in you.",
+        "You're going to do great."
+      ]
+    },
+    {
+      "id": "in-79",
+      "chapter": "ch08",
+      "text": "Thank you for being in my life.",
+      "ja": "私の人生にいてくれてありがとう。",
+      "textbook": "I am deeply grateful to have you in my life.",
+      "pronunciationTip": "サンキュー フォー ビーイング イン マイ ライフ",
+      "nuance": "大切な友人・メンター・家族へ心からの感謝を伝える、いつ聞いても温かい言葉。",
+      "casual": 2,
+      "alt": [
+        "I'm so glad our paths crossed.",
+        "Meeting you changed everything."
+      ]
+    },
+    {
+      "id": "in-80",
+      "chapter": "ch08",
+      "text": "There's always more to learn.",
+      "ja": "学ぶことはいつだって尽きないね。",
+      "textbook": "There is always something new to discover and learn.",
+      "pronunciationTip": "ゼアズ オールウェイズ モア トゥ ラーン",
+      "nuance": "いくつになっても好奇心と謙虚さを忘れない、爽やかで余韻の残る締めくくりの一言。",
+      "casual": 2,
+      "alt": [
+        "We never stop learning.",
+        "Every day teaches us something new."
+      ]
+    }
+  ]
+}

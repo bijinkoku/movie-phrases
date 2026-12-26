@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "the-dark-knight",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "ダークナイト",
+    "titleOriginal": "The Dark Knight",
+    "year": 2008,
+    "genre": [
+      "サスペンス",
+      "アクション・心理ドラマ"
+    ],
+    "level": "中級",
+    "tagline": "駆け引き・信念・究極の選択を鋭い英語で語る実用80選",
+    "description": "混沌と秩序がせめぎ合う大都市の夜、鋭い交渉術、仲間への信頼、そして正義とは何かを問い続ける葛藤。『ダークナイト』の緊張感あふれる展開に沿って、ビジネス交渉や議論、決意表明でもそのまま使える切れ味鋭い実用英語80フレーズを収録しました。",
+    "themeColor": "#111827",
+    "accentColor": "#38bdf8",
+    "bgGradient": [
+      "#030712",
+      "#1e293b"
+    ],
+    "motifIcon": "🦇",
+    "homageThumbnail": {
+      "status": "ready",
+      "motif": "霧に包まれた摩天楼の夜景、ビル群を照らす鋭い青いサーチライト、燃えるトランプのシルエット",
+      "coverPath": "assets/covers/en-the-dark-knight.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/the-dark-knight_full.mp3",
+      "youtubeId": "",
+      "duration": ""
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%80%E3%83%BC%E3%82%AF%E3%83%8A%E3%82%A4%E3%83%88+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "不穏な幕開けと現場の判断",
+      "icon": "🌃",
+      "desc": "緊迫した状況で手早く状況確認・指示出しを行う表現"
+    },
+    {
+      "id": "ch02",
+      "title": "ルールと限界を見極める",
+      "icon": "⚖️",
+      "desc": "仕事や倫理の境界線を引き、責任を語る表現"
+    },
+    {
+      "id": "ch03",
+      "title": "鋭い交渉と駆け引き",
+      "icon": "🃏",
+      "desc": "条件提示・反論・相手の出方を探る実践的なビジネス表現"
+    },
+    {
+      "id": "ch04",
+      "title": "信頼できる味方との連携",
+      "icon": "🤝",
+      "desc": "チームで作戦を共有し、背中を預け合うプロフェッショナルな表現"
+    },
+    {
+      "id": "ch05",
+      "title": "混沌とプレッシャーの中で",
+      "icon": "🔥",
+      "desc": "予想外のトラブルに直面したときの冷静な対応フレーズ"
+    },
+    {
+      "id": "ch06",
+      "title": "本音を引き出す尋問と対話",
+      "icon": "💡",
+      "desc": "相手の意図を問い詰め、本質をえぐり出す表現"
+    },
+    {
+      "id": "ch07",
+      "title": "人間の善意と究極の選択",
+      "icon": "⛴️",
+      "desc": "極限状態で信念や人間性を試されるときの深い表現"
+    },
+    {
+      "id": "ch08",
+      "title": "静かな犠牲と夜明けの決意",
+      "icon": "🌑",
+      "desc": "重荷を引き受け、未来を守るための揺るぎない言葉"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "dk-01",
+      "chapter": "ch01",
+      "text": "What's the situation?",
+      "ja": "今の状況はどうなっている？",
+      "textbook": "Could you give me an update on the current situation?",
+      "pronunciationTip": "ワッツ ザ シチュエイション（situation は「シチュエイション」）",
+      "nuance": "トラブル発生時や会議の冒頭で現状を端的に尋ねるプロフェッショナルな一言。",
+      "casual": 2,
+      "alt": [
+        "Where do we stand right now?",
+        "Give me a quick status update."
+      ]
+    },
+    {
+      "id": "dk-02",
+      "chapter": "ch01",
+      "text": "Stick to the plan.",
+      "ja": "計画どおりに進めろ。",
+      "textbook": "Please continue following our original plan.",
+      "pronunciationTip": "スティック トゥ ザ プラン（stick to は軽くつながる）",
+      "nuance": "現場で焦りや迷いが出たとき、元の作戦に集中させる引き締めフレーズ。プロジェクト進行でも大活躍。",
+      "casual": 2,
+      "alt": [
+        "Stay on track.",
+        "Don't deviate from the plan."
+      ]
+    },
+    {
+      "id": "dk-03",
+      "chapter": "ch01",
+      "text": "Something doesn't feel right.",
+      "ja": "何かがおかしい（嫌な予感がする）。",
+      "textbook": "I sense that something is wrong here.",
+      "pronunciationTip": "サムシング ダズント フィール ライト（doesn't の t は軽く止める）",
+      "nuance": "理屈では説明できない違和感や危険を察知したときの自然な英語。",
+      "casual": 2,
+      "alt": [
+        "I've got a bad feeling about this.",
+        "Something's off."
+      ]
+    },
+    {
+      "id": "dk-04",
+      "chapter": "ch01",
+      "text": "We're running out of time.",
+      "ja": "もう時間がないぞ。",
+      "textbook": "We have very little time remaining.",
+      "pronunciationTip": "ウィア ラニング アウト オヴ タイム（out of は「アウダヴ」）",
+      "nuance": "締め切りやタイムリミットが迫っているときの定番表現。日常でも仕事でも頻出。",
+      "casual": 2,
+      "alt": [
+        "Time is slipping away.",
+        "The clock is ticking."
+      ]
+    },
+    {
+      "id": "dk-05",
+      "chapter": "ch01",
+      "text": "Keep your eyes open.",
+      "ja": "周囲に目を光らせておけ。",
+      "textbook": "Please remain alert and observant.",
+      "pronunciationTip": "キープ ヤー アイズ オウプン（eyes open がつながって「アイゾウプン」）",
+      "nuance": "油断せず警戒する、あるいはチャンスや手がかりを見逃さないようにするときの実用表現。",
+      "casual": 2,
+      "alt": [
+        "Stay sharp.",
+        "Keep a close watch."
+      ]
+    },
+    {
+      "id": "dk-06",
+      "chapter": "ch01",
+      "text": "That wasn't part of the deal.",
+      "ja": "それは約束と違うぞ。",
+      "textbook": "That was not included in our original agreement.",
+      "pronunciationTip": "ザット ワズント パート オヴ ザ ディール（part of が「パーダヴ」）",
+      "nuance": "交渉や契約で相手が条件を勝手に変えたときにきっぱり異議を唱えるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's not what we agreed to.",
+        "You're changing the terms."
+      ]
+    },
+    {
+      "id": "dk-07",
+      "chapter": "ch01",
+      "text": "He's always two steps ahead.",
+      "ja": "やつはいつも二歩先を読んでいる。",
+      "textbook": "He consistently anticipates our next moves.",
+      "pronunciationTip": "ヒーズ オールウェイズ トゥー ステップス アヘッド（steps ahead が「ステップサヘッド」）",
+      "nuance": "手強い相手や優秀な戦略家を評するときにそのまま使えるかっこいい表現。",
+      "casual": 2,
+      "alt": [
+        "He's way ahead of us.",
+        "He saw this coming a mile away."
+      ]
+    },
+    {
+      "id": "dk-08",
+      "chapter": "ch01",
+      "text": "Don't underestimate him.",
+      "ja": "彼を甘く見るな。",
+      "textbook": "Do not assume he is less capable than he actually is.",
+      "pronunciationTip": "ドウント アンダエスティメイト ヒム（underestimate の第3音節を強く）",
+      "nuance": "油断している味方に釘を刺す一言。ビジネスで競合を分析するときにもよく使う。",
+      "casual": 2,
+      "alt": [
+        "Don't sell him short.",
+        "Take him seriously."
+      ]
+    },
+    {
+      "id": "dk-09",
+      "chapter": "ch01",
+      "text": "Let's wrap this up.",
+      "ja": "手早く片付けよう。",
+      "textbook": "Let us conclude this task promptly.",
+      "pronunciationTip": "レッツ ラップ ディス アップ（wrap は w を読まず「ラップ」）",
+      "nuance": "会議や作業を締めくくるときの超定番フレーズ。ビジネス英語で毎日使える。",
+      "casual": 2,
+      "alt": [
+        "Let's finish this up.",
+        "Time to bring this to a close."
+      ]
+    },
+    {
+      "id": "dk-10",
+      "chapter": "ch01",
+      "text": "This is only the beginning.",
+      "ja": "これはまだ始まりにすぎない。",
+      "textbook": "This marks just the first stage of what is to come.",
+      "pronunciationTip": "ディス イズ オウンリー ザ ビギニング（This is が「ディシズ」）",
+      "nuance": "大きな展開の序章を予感させるときだけでなく、新プロジェクトの決意表明にも使える。",
+      "casual": 2,
+      "alt": [
+        "We're just getting started.",
+        "There's much more to come."
+      ]
+    },
+    {
+      "id": "dk-11",
+      "chapter": "ch02",
+      "text": "Know your limits.",
+      "ja": "自分の限界を知れ。",
+      "textbook": "Be aware of your own boundaries and capabilities.",
+      "pronunciationTip": "ノウ ヤー リミッツ（limits は短く「リミッツ」）",
+      "nuance": "無理をしがちな相手を諭すときや、リスク管理を語るときの鋭い一言。",
+      "casual": 2,
+      "alt": [
+        "Don't push yourself too far.",
+        "Recognize where to draw the line."
+      ]
+    },
+    {
+      "id": "dk-12",
+      "chapter": "ch02",
+      "text": "I have one rule.",
+      "ja": "私には絶対に破らないルールが一つある。",
+      "textbook": "There is a single principle I never violate.",
+      "pronunciationTip": "アイ ハヴ ワン ルール（rule は舌を奥に引いて「ルール」）",
+      "nuance": "自分の譲れない信念やポリシーを静かに示す力強い表現。",
+      "casual": 2,
+      "alt": [
+        "There's one line I won't cross.",
+        "That's my non-negotiable rule."
+      ]
+    },
+    {
+      "id": "dk-13",
+      "chapter": "ch02",
+      "text": "This city deserves better.",
+      "ja": "この街にはもっとふさわしいものがあるはずだ。",
+      "textbook": "The people of this city merit a better future.",
+      "pronunciationTip": "ディス シティ ディザーヴズ ベダー（米音は better の t が軽く d 寄りの「ベダー」）",
+      "nuance": "現状に満足せず理想を掲げる熱い一言。city を team や company に変えても使える。",
+      "casual": 2,
+      "alt": [
+        "We can do better than this.",
+        "People deserve better leadership."
+      ]
+    },
+    {
+      "id": "dk-14",
+      "chapter": "ch02",
+      "text": "We have to play by the rules.",
+      "ja": "私たちはルールに従って戦わなければならない。",
+      "textbook": "We must follow the established regulations.",
+      "pronunciationTip": "ウィ ハフトゥ プレイ バイ ザ ルールズ（have to は「ハフトゥ」）",
+      "nuance": "公正さやコンプライアンスの重要性を語るときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We need to do this by the book.",
+        "No cutting corners."
+      ]
+    },
+    {
+      "id": "dk-15",
+      "chapter": "ch02",
+      "text": "You're crossing a line here.",
+      "ja": "それは一線を越えているぞ。",
+      "textbook": "Your actions are going beyond acceptable limits.",
+      "pronunciationTip": "ヤー クロッシング ア ライン ヒア（crossing a が「クロッシンガ」）",
+      "nuance": "倫理的・仕事上のレッドラインを越えそうな相手を止める強い警告フレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's going too far.",
+        "You're overstepping the mark."
+      ]
+    },
+    {
+      "id": "dk-16",
+      "chapter": "ch02",
+      "text": "I make my own luck.",
+      "ja": "運は自分で切り開くものだ。",
+      "textbook": "I create my own good fortune through action.",
+      "pronunciationTip": "アイ メイク マイ オウン ラック（own は「オウン」）",
+      "nuance": "運任せにせず実力と準備で結果を掴む姿勢を示す、自信に満ちた名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I don't leave things to chance.",
+        "You have to create your own opportunities."
+      ]
+    },
+    {
+      "id": "dk-17",
+      "chapter": "ch02",
+      "text": "Every choice comes with a price.",
+      "ja": "どんな選択にも代償がつきものだ。",
+      "textbook": "Every decision carries a consequence.",
+      "pronunciationTip": "エヴリ チョイス カムズ ウィズ ア プライス（with a が「ウィザ」）",
+      "nuance": "トレードオフや責任の重さを語るときの説得力のある表現。",
+      "casual": 2,
+      "alt": [
+        "Nothing comes for free.",
+        "There's a cost to every decision."
+      ]
+    },
+    {
+      "id": "dk-18",
+      "chapter": "ch02",
+      "text": "Someone has to take responsibility.",
+      "ja": "誰かが責任を取らなければならない。",
+      "textbook": "A person must step forward and accept accountability.",
+      "pronunciationTip": "サムワン ハストゥ テイク リスポンシビリティ（has to は「ハストゥ」）",
+      "nuance": "責任の所在があいまいな場面で、リーダーシップや覚悟を問う一言。",
+      "casual": 1,
+      "alt": [
+        "The buck stops somewhere.",
+        "We need to own up to this."
+      ]
+    },
+    {
+      "id": "dk-19",
+      "chapter": "ch02",
+      "text": "You can't do this forever.",
+      "ja": "いつまでもこれを続けるわけにはいかない。",
+      "textbook": "It is not sustainable to keep doing this indefinitely.",
+      "pronunciationTip": "ユー キャント ドゥ ディス フォーエヴァー（米音の can't は「キャント」）",
+      "nuance": "限界まで頑張り続ける相手を案じ、持続可能な道を探すよう促す言葉。",
+      "casual": 2,
+      "alt": [
+        "This isn't sustainable.",
+        "You have to stop eventually."
+      ]
+    },
+    {
+      "id": "dk-20",
+      "chapter": "ch02",
+      "text": "It's not about what I want.",
+      "ja": "私が何を望むかの問題じゃない。",
+      "textbook": "My personal desires are not the main issue here.",
+      "pronunciationTip": "イッツ ノット アバウト ワット アイ ウォント（not about が「ノダバウト」）",
+      "nuance": "私情を挟まず大義や原則を優先するときの、ぐっと重みのある表現。",
+      "casual": 2,
+      "alt": [
+        "This is bigger than me.",
+        "It's about what's fair."
+      ]
+    },
+    {
+      "id": "dk-21",
+      "chapter": "ch03",
+      "text": "Let's get straight to the point.",
+      "ja": "単刀直入に本題に入ろう。",
+      "textbook": "Let us discuss the main issue directly.",
+      "pronunciationTip": "レッツ ゲット ストレイト トゥ ザ ポイント（straight to の t は重なって1回）",
+      "nuance": "無駄な前置きを省いて交渉や会議を始めるビジネス英語の定番。",
+      "casual": 2,
+      "alt": [
+        "Let's cut to the chase.",
+        "Let's get down to business."
+      ]
+    },
+    {
+      "id": "dk-22",
+      "chapter": "ch03",
+      "text": "Here's my proposal.",
+      "ja": "こちらが私の提案だ。",
+      "textbook": "Allow me to present my offer.",
+      "pronunciationTip": "ヒアーズ マイ プロポウザル（proposal は第2音節を強く）",
+      "nuance": "商談や企画会議でアイデアを提示するときのシンプルで堂々とした切り出し。",
+      "casual": 1,
+      "alt": [
+        "Here's what I suggest.",
+        "Let me put an offer on the table."
+      ]
+    },
+    {
+      "id": "dk-23",
+      "chapter": "ch03",
+      "text": "If you're good at something, never do it for free.",
+      "ja": "得意なことがあるなら、タダでやってはいけない。",
+      "textbook": "You should always charge for your professional skills.",
+      "pronunciationTip": "イフ ヤー グッド アット サムシング ネヴァー ドゥ イット フォー フリー（good at が「グダット」）",
+      "nuance": "フリーランスや専門職の価値を語る名フレーズ。ユーモアを交えたビジネストークでも大人気。",
+      "casual": 2,
+      "alt": [
+        "Know your worth.",
+        "Never undersell your skills."
+      ]
+    },
+    {
+      "id": "dk-24",
+      "chapter": "ch03",
+      "text": "How much do you want?",
+      "ja": "いくら要求するつもりだ？",
+      "textbook": "What amount of compensation are you asking for?",
+      "pronunciationTip": "ハウ マッチ ドゥ ユー ウォント（do you は軽く「ドゥヤ」）",
+      "nuance": "価格交渉や条件確認の最もダイレクトな質問。日常の買い物からビジネスまで使える。",
+      "casual": 2,
+      "alt": [
+        "Name your price.",
+        "What's your asking price?"
+      ]
+    },
+    {
+      "id": "dk-25",
+      "chapter": "ch03",
+      "text": "That's out of the question.",
+      "ja": "それは論外だ（話にならない）。",
+      "textbook": "That option cannot be considered at all.",
+      "pronunciationTip": "ザッツ アウト オヴ ザ クエスチョン（out of が「アウダヴ」）",
+      "nuance": "無理な要求をきっぱり断る大人の表現。感情的にならず強い拒絶を示せる。",
+      "casual": 1,
+      "alt": [
+        "No way, that's off the table.",
+        "We can't even consider that."
+      ]
+    },
+    {
+      "id": "dk-26",
+      "chapter": "ch03",
+      "text": "You're bluffing.",
+      "ja": "はったりだろう。",
+      "textbook": "You are pretending to have an advantage you do not possess.",
+      "pronunciationTip": "ヤー ブラフィング（bluff は「ブラフ」）",
+      "nuance": "ポーカー用語から来た「ハッタリをかます」。交渉や心理戦で相手の強気を見抜く一言。",
+      "casual": 3,
+      "alt": [
+        "I don't buy it.",
+        "I'm calling your bluff."
+      ]
+    },
+    {
+      "id": "dk-27",
+      "chapter": "ch03",
+      "text": "Give me a call when you change your mind.",
+      "ja": "気が変わったら電話してくれ。",
+      "textbook": "Please contact me if you decide to reconsider.",
+      "pronunciationTip": "ギヴ ミー ア コール ウェン ユー チェンジ ヤー マインド（Give me が「ギミ」）",
+      "nuance": "交渉が決裂しても余裕を見せて去るスマートな締めくくり。ビジネスでも角が立たない。",
+      "casual": 2,
+      "alt": [
+        "Let me know if you reconsider.",
+        "My offer still stands."
+      ]
+    },
+    {
+      "id": "dk-28",
+      "chapter": "ch03",
+      "text": "It's not about money. It's about sending a message.",
+      "ja": "金の問題じゃない。メッセージを送ることが大事なんだ。",
+      "textbook": "Money is not the goal; making a clear statement is.",
+      "pronunciationTip": "イッツ ノット アバウト マニー イッツ アバウト センディング ア メッセージ（sending a が「センディンガ」）",
+      "nuance": "利益以上に「姿勢や意思を示すこと」が重要だと語るときに響く、応用力の高い対比構文。",
+      "casual": 2,
+      "alt": [
+        "It's a matter of principle.",
+        "We need to make a clear statement."
+      ]
+    },
+    {
+      "id": "dk-29",
+      "chapter": "ch03",
+      "text": "Think carefully before you answer.",
+      "ja": "答える前によく考えろ。",
+      "textbook": "Please consider your response very carefully.",
+      "pronunciationTip": "シンク ケアフリー ビフォー ユー アンサー（carefully は「ケアフリー」）",
+      "nuance": "重要な決断を迫るときに相手へ重みを伝えるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Choose your next words carefully.",
+        "Take a moment before you decide."
+      ]
+    },
+    {
+      "id": "dk-30",
+      "chapter": "ch03",
+      "text": "We don't negotiate with threats.",
+      "ja": "脅しには一切応じない。",
+      "textbook": "We refuse to bargain under intimidation.",
+      "pronunciationTip": "ウィ ドウント ニゴウシエイト ウィズ スレッツ（negotiate は「ニゴウシエイト」）",
+      "nuance": "不当な圧力に屈しない毅然とした態度を示す表現。",
+      "casual": 1,
+      "alt": [
+        "We won't give in to pressure.",
+        "We don't bow to intimidation."
+      ]
+    },
+    {
+      "id": "dk-31",
+      "chapter": "ch04",
+      "text": "I need your help on this.",
+      "ja": "この件で君の力を貸してほしい。",
+      "textbook": "I require your assistance with this matter.",
+      "pronunciationTip": "アイ ニード ヤー ヘルプ オン ディス（help on が「ヘルポン」）",
+      "nuance": "信頼する相手に率直に協力を求めるシンプルで誠実な表現。",
+      "casual": 2,
+      "alt": [
+        "Could you give me a hand with this?",
+        "I could really use your expertise."
+      ]
+    },
+    {
+      "id": "dk-32",
+      "chapter": "ch04",
+      "text": "Can we trust him?",
+      "ja": "彼は信用できるのか？",
+      "textbook": "Is he someone we can rely on?",
+      "pronunciationTip": "キャン ウィ トラスト ヒム（trust him は会話で h が弱くなり「トラスティム」）",
+      "nuance": "新しいパートナーや情報源の信頼性を確認するときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Is he reliable?",
+        "Can we count on him?"
+      ]
+    },
+    {
+      "id": "dk-33",
+      "chapter": "ch04",
+      "text": "I'll look into it right away.",
+      "ja": "すぐに調べてみるよ。",
+      "textbook": "I will investigate this immediately.",
+      "pronunciationTip": "アイル ルック イントゥ イット ライト アウェイ（look into が「ルッキントゥ」）",
+      "nuance": "look into...（〜を調査する）＋ right away（すぐに）。仕事で頼もしい返事として毎日使える。",
+      "casual": 2,
+      "alt": [
+        "I'm on it.",
+        "I'll check it out immediately."
+      ]
+    },
+    {
+      "id": "dk-34",
+      "chapter": "ch04",
+      "text": "Keep me posted.",
+      "ja": "進捗があったら知らせてくれ。",
+      "textbook": "Please keep me informed of any updates.",
+      "pronunciationTip": "キープ ミー ポウスティッド（posted は「ポウスティッド」）",
+      "nuance": "ビジネスメールでも会話でも超頻出の「また連絡して・状況を教えて」。",
+      "casual": 2,
+      "alt": [
+        "Keep me in the loop.",
+        "Let me know how it goes."
+      ]
+    },
+    {
+      "id": "dk-35",
+      "chapter": "ch04",
+      "text": "That's a solid lead.",
+      "ja": "それは有力な手がかりだ。",
+      "textbook": "That is a very promising piece of information.",
+      "pronunciationTip": "ザッツ ア ソリッド リード（solid は「ソリッド」）",
+      "nuance": "lead は捜査の「手がかり」だけでなく営業の「見込み客」にも使う重要単語。",
+      "casual": 2,
+      "alt": [
+        "Now we're getting somewhere.",
+        "That's a real breakthrough."
+      ]
+    },
+    {
+      "id": "dk-36",
+      "chapter": "ch04",
+      "text": "You're the only one I trust.",
+      "ja": "信頼できるのは君だけだ。",
+      "textbook": "You are the sole person in whom I place my trust.",
+      "pronunciationTip": "ヤー ジ オウンリー ワン アイ トラスト（the only は「ジ オウンリー」）",
+      "nuance": "深い信頼関係を伝える重みのある一言。ここぞという場面で心に響く。",
+      "casual": 2,
+      "alt": [
+        "I wouldn't trust anyone else with this.",
+        "You're the only person I can count on."
+      ]
+    },
+    {
+      "id": "dk-37",
+      "chapter": "ch04",
+      "text": "Does it come in black?",
+      "ja": "黒色はあるかい？",
+      "textbook": "Is this item available in black?",
+      "pronunciationTip": "ダズ イット カム イン ブラック（come in が「カミン」）",
+      "nuance": "服やガジェットを買うときにそのまま使える超実用フレーズ！come in + 色/サイズ で「〜の展開がある」。",
+      "casual": 2,
+      "alt": [
+        "Do you have this in black?",
+        "Is there a black version?"
+      ]
+    },
+    {
+      "id": "dk-38",
+      "chapter": "ch04",
+      "text": "Consider it done.",
+      "ja": "引き受けた（終わったも同然だ）。",
+      "textbook": "You may assume the task is already taken care of.",
+      "pronunciationTip": "コンシダー イット ダン（Consider it が「コンシダリット」）",
+      "nuance": "プロの仕事人が依頼をスマートに引き受けるときの最高にかっこいい返事。",
+      "casual": 2,
+      "alt": [
+        "Leave it to me.",
+        "I'll take care of it."
+      ]
+    },
+    {
+      "id": "dk-39",
+      "chapter": "ch04",
+      "text": "We have a backup plan.",
+      "ja": "予備の計画を用意してある。",
+      "textbook": "We have prepared an alternative course of action.",
+      "pronunciationTip": "ウィ ハヴ ア バックアップ プラン（backup は「バックアップ」）",
+      "nuance": "リスクに備えている安心感を伝える表現。ビジネスでも旅行の段取りでも使える。",
+      "casual": 2,
+      "alt": [
+        "We've got a Plan B.",
+        "We're covered just in case."
+      ]
+    },
+    {
+      "id": "dk-40",
+      "chapter": "ch04",
+      "text": "Thank you for always having my back.",
+      "ja": "いつも支えてくれてありがとう。",
+      "textbook": "I appreciate your constant support and loyalty.",
+      "pronunciationTip": "サンク ユー フォー オールウェイズ ハヴィング マイ バック（having my は滑らかに）",
+      "nuance": "言葉少なな信頼関係の中で、相棒や支えてくれる人へ贈るあたたかい感謝。",
+      "casual": 2,
+      "alt": [
+        "I couldn't do this without you.",
+        "Thanks for sticking with me."
+      ]
+    },
+    {
+      "id": "dk-41",
+      "chapter": "ch05",
+      "text": "Everything is spiraling out of control.",
+      "ja": "すべてが制御不能になりつつある。",
+      "textbook": "The situation is rapidly becoming uncontrollable.",
+      "pronunciationTip": "エヴリシング イズ スパイラリング アウト オヴ コントロール（spiral は「スパイラル」）",
+      "nuance": "spiral out of control（悪循環で制御不能になる）はニュースやビジネスでもよく使われる表現。",
+      "casual": 2,
+      "alt": [
+        "Things are getting out of hand.",
+        "We're losing control of the situation."
+      ]
+    },
+    {
+      "id": "dk-42",
+      "chapter": "ch05",
+      "text": "Stay calm. Don't panic.",
+      "ja": "落ち着け。パニックになるな。",
+      "textbook": "Please remain composed and avoid panicking.",
+      "pronunciationTip": "ステイ カーム ドウント パニック（calm は l を読まず「カーム」）",
+      "nuance": "混乱した現場や緊急時に周囲を冷静に戻す短い指示フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Keep a cool head.",
+        "Breathe and stay focused."
+      ]
+    },
+    {
+      "id": "dk-43",
+      "chapter": "ch05",
+      "text": "He wants to watch the world burn.",
+      "ja": "彼はただ世界が燃えるのを見たいだけなんだ。",
+      "textbook": "He is motivated purely by a desire to cause chaos.",
+      "pronunciationTip": "ヒー ウォンツ トゥ ウォッチ ザ ワールド バーン（world は「ワールド」、burn は「バーン」）",
+      "nuance": "損得勘定では動かない相手の本質を突く印象的な表現。比喩的に「場をかき乱したいだけの人」にも使われる。",
+      "casual": 2,
+      "alt": [
+        "He just thrives on chaos.",
+        "There's no logic behind what he does."
+      ]
+    },
+    {
+      "id": "dk-44",
+      "chapter": "ch05",
+      "text": "You can't reason with him.",
+      "ja": "彼に理屈は通じない。",
+      "textbook": "It is impossible to persuade him using logic.",
+      "pronunciationTip": "ユー キャント リーズン ウィズ ヒム（reason は動詞で「説得する」）",
+      "nuance": "reason with someone（理屈で話し合う・説得する）。頑固な相手や感情的な相手を語るときに便利。",
+      "casual": 2,
+      "alt": [
+        "There's no talking sense into him.",
+        "Logic doesn't work on him."
+      ]
+    },
+    {
+      "id": "dk-45",
+      "chapter": "ch05",
+      "text": "It's a trap!",
+      "ja": "罠だ！",
+      "textbook": "This situation has been set up to deceive us.",
+      "pronunciationTip": "イッツ ア トラップ（It's a がつながって「イッツァ」）",
+      "nuance": "文字通りの罠だけでなく、うますぎる話や契約の落とし穴に気づいたときにも使える。",
+      "casual": 3,
+      "alt": [
+        "We walked right into a setup.",
+        "Something's fishy here."
+      ]
+    },
+    {
+      "id": "dk-46",
+      "chapter": "ch05",
+      "text": "Change of plans.",
+      "ja": "予定変更だ。",
+      "textbook": "We need to alter our original plan.",
+      "pronunciationTip": "チェンジ オヴ プランズ（of は軽く「アヴ」）",
+      "nuance": "急な予定変更を端的に伝える超便利な日常フレーズ。仕事でもプライベートでも頻出。",
+      "casual": 2,
+      "alt": [
+        "We need to pivot.",
+        "New plan, everyone."
+      ]
+    },
+    {
+      "id": "dk-47",
+      "chapter": "ch05",
+      "text": "We're walking right into his hands.",
+      "ja": "相手の思うつぼにはまっているぞ。",
+      "textbook": "Our actions are unintentionally helping our opponent.",
+      "pronunciationTip": "ウィア ウォーキング ライト イントゥ ヒズ ハンズ（right into が「ライディントゥ」）",
+      "nuance": "play / walk right into someone's hands（相手の術中にはまる）。駆け引きの場面で鋭く使える。",
+      "casual": 2,
+      "alt": [
+        "We're playing right into his game.",
+        "That's exactly what he wants."
+      ]
+    },
+    {
+      "id": "dk-48",
+      "chapter": "ch05",
+      "text": "The pressure is getting to everyone.",
+      "ja": "プレッシャーでみんな参ってきている。",
+      "textbook": "The stress of this situation is affecting everyone.",
+      "pronunciationTip": "ザ プレッシャー イズ ゲッティング トゥ エヴリワン（get to は「〜にこたえる」）",
+      "nuance": "get to someone（精神的にこたえる・イライラさせる）。チームの疲労に気づいたときに使える。",
+      "casual": 2,
+      "alt": [
+        "Everyone is starting to crack under pressure.",
+        "The stress is taking its toll."
+      ]
+    },
+    {
+      "id": "dk-49",
+      "chapter": "ch05",
+      "text": "Hold your ground.",
+      "ja": "一歩も引くな（踏みとどまれ）。",
+      "textbook": "Maintain your position and do not back down.",
+      "pronunciationTip": "ホウルド ヤー グラウンド（ground は「グラウンド」）",
+      "nuance": "議論や交渉で自分の立場を守り抜くときの力強い表現。",
+      "casual": 2,
+      "alt": [
+        "Stand your ground.",
+        "Don't back down."
+      ]
+    },
+    {
+      "id": "dk-50",
+      "chapter": "ch05",
+      "text": "The night is darkest just before the dawn.",
+      "ja": "夜明け前が一番暗いものだ。",
+      "textbook": "Difficult times often reach their peak right before things improve.",
+      "pronunciationTip": "ザ ナイト イズ ダーキスト ジャスト ビフォー ザ ドーン（dawn は深めの「ドーン」）",
+      "nuance": "苦しい時期を乗り越えようとしている人を励ます有名な格言フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Hang in there, better days are coming.",
+        "Things always look worst right before a breakthrough."
+      ]
+    },
+    {
+      "id": "dk-51",
+      "chapter": "ch06",
+      "text": "What do you really want?",
+      "ja": "本当に望んでいるのは何だ？",
+      "textbook": "What is your true underlying objective?",
+      "pronunciationTip": "ワット ドゥ ユー リアリー ウォント（really を強めて聞く）",
+      "nuance": "表面的な要求の奥にある本音を引き出すための核心を突く質問。",
+      "casual": 2,
+      "alt": [
+        "What's your real angle?",
+        "What are you actually after?"
+      ]
+    },
+    {
+      "id": "dk-52",
+      "chapter": "ch06",
+      "text": "Stop playing games with me.",
+      "ja": "駆け引き（ごまかし）はやめろ。",
+      "textbook": "Please stop being evasive and speak honestly.",
+      "pronunciationTip": "ストップ プレイング ゲームズ ウィズ ミー（playing は「プレイング」）",
+      "nuance": "はぐらかす相手に対して真剣に向き合うよう迫る定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Cut the games.",
+        "Give me a straight answer."
+      ]
+    },
+    {
+      "id": "dk-53",
+      "chapter": "ch06",
+      "text": "Why so serious?",
+      "ja": "なんでそんなに深刻な顔をしてるんだい？",
+      "textbook": "Why are you looking so tense and grave?",
+      "pronunciationTip": "ワイ ソウ シリアス（so を少し伸ばして軽く問いかける）",
+      "nuance": "日常では緊張しすぎている友達をちょっとからかってリラックスさせるときにも使われる有名な一言。",
+      "casual": 3,
+      "alt": [
+        "Lighten up a little.",
+        "Why the long face?"
+      ]
+    },
+    {
+      "id": "dk-54",
+      "chapter": "ch06",
+      "text": "You have nothing to threaten me with.",
+      "ja": "私を脅せる材料など何もないはずだ。",
+      "textbook": "You hold no leverage over me whatsoever.",
+      "pronunciationTip": "ユー ハヴ ナッシング トゥ スレトゥン ミー ウィズ（threaten は「スレトゥン」）",
+      "nuance": "相手に主導権を握らせない強気な返し。前置詞 with で終わる自然な口語語順。",
+      "casual": 2,
+      "alt": [
+        "You have no leverage over me.",
+        "Your threats don't scare me."
+      ]
+    },
+    {
+      "id": "dk-55",
+      "chapter": "ch06",
+      "text": "Don't talk like one of them.",
+      "ja": "連中と同じような口をきくな。",
+      "textbook": "Do not speak as if you share their mindset.",
+      "pronunciationTip": "ドウント トーク ライク ワン オヴ ゼム（one of them が「ワナヴゼム」）",
+      "nuance": "相手の立場や本心を見透かして揺さぶりをかける心理戦の表現。",
+      "casual": 2,
+      "alt": [
+        "You're not like the rest of them.",
+        "Stop pretending to be someone you're not."
+      ]
+    },
+    {
+      "id": "dk-56",
+      "chapter": "ch06",
+      "text": "Where are they?",
+      "ja": "彼らはどこにいる？",
+      "textbook": "Could you tell me their exact location?",
+      "pronunciationTip": "ウェア アー ゼイ（where は「ウェア」）",
+      "nuance": "極限の緊迫感から日常の待ち合わせまで幅広く使える、最もシンプルで強い疑問文。",
+      "casual": 2,
+      "alt": [
+        "Tell me where they are.",
+        "Where have you been keeping them?"
+      ]
+    },
+    {
+      "id": "dk-57",
+      "chapter": "ch06",
+      "text": "You're making a huge mistake.",
+      "ja": "とんでもない間違いを犯しているぞ。",
+      "textbook": "You are committing a very serious error.",
+      "pronunciationTip": "ヤー メイキング ア ヒュージ ミステイク（making a が「メイキンガ」）",
+      "nuance": "取り返しのつかない決断をしようとする相手を必死に止める表現。",
+      "casual": 2,
+      "alt": [
+        "You're going to regret this.",
+        "Think about what you're doing."
+      ]
+    },
+    {
+      "id": "dk-58",
+      "chapter": "ch06",
+      "text": "There's nothing to laugh about.",
+      "ja": "笑い事じゃないんだ。",
+      "textbook": "This is a serious matter and not amusing at all.",
+      "pronunciationTip": "ゼアズ ナッシング トゥ ラフ アバウト（laugh about が「ラファバウト」）",
+      "nuance": "深刻な場面でふざけたり軽視したりする相手をたしなめる一言。",
+      "casual": 2,
+      "alt": [
+        "This is no laughing matter.",
+        "Take this seriously."
+      ]
+    },
+    {
+      "id": "dk-59",
+      "chapter": "ch06",
+      "text": "You've got it all backwards.",
+      "ja": "まったく逆の解釈をしてるよ。",
+      "textbook": "You have completely misunderstood the situation.",
+      "pronunciationTip": "ユーヴ ゴット イット オール バックワーズ（got it が「ガディット」）",
+      "nuance": "相手の思い込みを鮮やかにひっくり返すときのネイティブ定番表現。",
+      "casual": 3,
+      "alt": [
+        "You've got the wrong end of the stick.",
+        "It's the other way around."
+      ]
+    },
+    {
+      "id": "dk-60",
+      "chapter": "ch06",
+      "text": "Tell me the whole truth.",
+      "ja": "本当のことを全部話してくれ。",
+      "textbook": "Please disclose every detail truthfully.",
+      "pronunciationTip": "テル ミー ザ ホウル トゥルース（whole は w を読まず「ホウル」）",
+      "nuance": "隠し事をやめてすべて打ち明けてほしいときの真っ直ぐな言葉。",
+      "casual": 2,
+      "alt": [
+        "Give it to me straight.",
+        "Don't leave anything out."
+      ]
+    },
+    {
+      "id": "dk-61",
+      "chapter": "ch07",
+      "text": "You have to make a choice.",
+      "ja": "選択を下さなければならない。",
+      "textbook": "You must decide between the available options.",
+      "pronunciationTip": "ユー ハフトゥ メイク ア チョイス（make a が「メイカ」）",
+      "nuance": "先延ばしできない決断の瞬間を突きつけるシンプルな一言。",
+      "casual": 2,
+      "alt": [
+        "It's time to decide.",
+        "You can't have it both ways."
+      ]
+    },
+    {
+      "id": "dk-62",
+      "chapter": "ch07",
+      "text": "I still believe in people.",
+      "ja": "私はまだ人間の善意を信じている。",
+      "textbook": "I continue to have faith in human goodness.",
+      "pronunciationTip": "アイ スティル ビリーヴ イン ピープル（believe in が「ビリーヴィン」）",
+      "nuance": "シニカルになりがちな状況で、それでも人を信じる強さを語る言葉。",
+      "casual": 2,
+      "alt": [
+        "I haven't lost faith in people.",
+        "People are better than you think."
+      ]
+    },
+    {
+      "id": "dk-63",
+      "chapter": "ch07",
+      "text": "We won't stoop to his level.",
+      "ja": "やつのレベルまで落ちるわけにはいかない。",
+      "textbook": "We refuse to lower our own moral standards to match his.",
+      "pronunciationTip": "ウィ ウォウント ストゥープ トゥ ヒズ レヴェル（stoop は「ストゥープ」）",
+      "nuance": "stoop to someone's level（卑劣な相手と同じ次元に下がる）。品格を守るための強い表現。",
+      "casual": 2,
+      "alt": [
+        "We're better than that.",
+        "We won't play dirty."
+      ]
+    },
+    {
+      "id": "dk-64",
+      "chapter": "ch07",
+      "text": "Let's put it to a vote.",
+      "ja": "多数決で決めよう。",
+      "textbook": "Let us resolve this matter through a democratic vote.",
+      "pronunciationTip": "レッツ プット イット トゥ ア ヴォウト（put it が「プディット」）",
+      "nuance": "意見が割れたときに公平に決めるための会議・グループワーク必須フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's take a vote on it.",
+        "Everyone gets a say."
+      ]
+    },
+    {
+      "id": "dk-65",
+      "chapter": "ch07",
+      "text": "I'm not going to be the one to do it.",
+      "ja": "それを実行する人間にはなりたくない。",
+      "textbook": "I refuse to be the person who carries this out.",
+      "pronunciationTip": "アイム ノット ガナ ビー ザ ワン トゥ ドゥ イット（going to は「ガナ」）",
+      "nuance": "良心に従って踏みとどまるときの静かで強い拒絶表現。",
+      "casual": 2,
+      "alt": [
+        "Count me out of this.",
+        "I won't have that on my conscience."
+      ]
+    },
+    {
+      "id": "dk-66",
+      "chapter": "ch07",
+      "text": "Give it to me. I'll handle it.",
+      "ja": "それをよこせ。私が引き受ける。",
+      "textbook": "Hand that over to me; I will take care of it.",
+      "pronunciationTip": "ギヴ イット トゥ ミー アイル ハンドル イット（handle it が「ハンドリット」）",
+      "nuance": "誰もやりたがらない難しい役目を静かに引き受ける男気・リーダーシップの一言。",
+      "casual": 2,
+      "alt": [
+        "Let me take care of this.",
+        "I'll take it from here."
+      ]
+    },
+    {
+      "id": "dk-67",
+      "chapter": "ch07",
+      "text": "People are ready to believe in good.",
+      "ja": "人々は善を信じる準備ができているんだ。",
+      "textbook": "People are willing to place their faith in what is right.",
+      "pronunciationTip": "ピープル アー レディ トゥ ビリーヴ イン グッド（believe in が「ビリーヴィン」）",
+      "nuance": "絶望ではなく希望の側に立つ人間の強さを讃える名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "People still want to do the right thing.",
+        "Goodness still wins out."
+      ]
+    },
+    {
+      "id": "dk-68",
+      "chapter": "ch07",
+      "text": "It doesn't have to end like this.",
+      "ja": "こんな終わり方をする必要はない。",
+      "textbook": "This situation does not need to conclude so tragically.",
+      "pronunciationTip": "イット ダズント ハフトゥ エンド ライク ディス（have to は「ハフトゥ」）",
+      "nuance": "対立や破局の寸前で、別の道があると訴えかける切実なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "There's still another way.",
+        "We can still turn this around."
+      ]
+    },
+    {
+      "id": "dk-69",
+      "chapter": "ch07",
+      "text": "You're not alone in this.",
+      "ja": "君はひとりじゃない。",
+      "textbook": "You do not have to face this hardship by yourself.",
+      "pronunciationTip": "ヤー ノット アロウン イン ディス（not alone が「ノダロウン」）",
+      "nuance": "孤独な戦いを強いられている相手へ寄り添う、シンプルで力強い支えの言葉。",
+      "casual": 2,
+      "alt": [
+        "We're right here with you.",
+        "You don't have to carry this alone."
+      ]
+    },
+    {
+      "id": "dk-70",
+      "chapter": "ch07",
+      "text": "It's what we do that defines us.",
+      "ja": "私たちを定義するのは、何をするかだ。",
+      "textbook": "Our actions are what truly determine our character.",
+      "pronunciationTip": "イッツ ワット ウィ ドゥ ザット ディファインズ アス（defines us が「ディファインザス」）",
+      "nuance": "言葉ではなく行動こそがその人の本質を表す、という強調構文の名言。",
+      "casual": 2,
+      "alt": [
+        "Actions speak louder than words.",
+        "You are defined by your choices."
+      ]
+    },
+    {
+      "id": "dk-71",
+      "chapter": "ch08",
+      "text": "Sometimes the truth isn't good enough.",
+      "ja": "ときには真実だけでは不十分なこともある。",
+      "textbook": "In certain cases, the bare truth alone is not sufficient.",
+      "pronunciationTip": "サムタイムズ ザ トゥルース イズント グッド イナフ（good enough が「グディナフ」）",
+      "nuance": "現実の複雑さと、希望を守ることの難しさを静かに語る深い一言。",
+      "casual": 2,
+      "alt": [
+        "The truth isn't always easy to bear.",
+        "Sometimes people need more than just facts."
+      ]
+    },
+    {
+      "id": "dk-72",
+      "chapter": "ch08",
+      "text": "People need to have their faith rewarded.",
+      "ja": "信じた気持ちが報われることが必要なんだ。",
+      "textbook": "Those who keep their faith deserve to see it validated.",
+      "pronunciationTip": "ピープル ニード トゥ ハヴ ゼア フェイス リウォーディッド（faith は「フェイス」）",
+      "nuance": "have + 目的語 + 過去分詞（〜を…してもらう）を使った洗練された構文。",
+      "casual": 1,
+      "alt": [
+        "Their trust shouldn't go unrewarded.",
+        "They deserve to see hope pay off."
+      ]
+    },
+    {
+      "id": "dk-73",
+      "chapter": "ch08",
+      "text": "Put the blame on me.",
+      "ja": "すべての責任は私になすりつけていい。",
+      "textbook": "Hold me responsible for what happened.",
+      "pronunciationTip": "プット ザ ブレイム オン ミー（blame on が「ブレイモン」）",
+      "nuance": "仲間や組織を守るため、自分が泥をかぶる覚悟を示す潔い表現。",
+      "casual": 2,
+      "alt": [
+        "I'll take the fall for this.",
+        "Blame it all on me."
+      ]
+    },
+    {
+      "id": "dk-74",
+      "chapter": "ch08",
+      "text": "I can take it.",
+      "ja": "私なら耐えられる。",
+      "textbook": "I am strong enough to endure this.",
+      "pronunciationTip": "アイ キャン テイク イット（take it が「テイキット」）",
+      "nuance": "批判や重荷を静かに受け止める短くて男前な表現。日常でも「はっきり言っていいよ」の意味でよく使う。",
+      "casual": 2,
+      "alt": [
+        "I can handle it.",
+        "Don't worry about me, I'm tough."
+      ]
+    },
+    {
+      "id": "dk-75",
+      "chapter": "ch08",
+      "text": "He's not the hero we deserve.",
+      "ja": "彼は私たちがふさわしいヒーローではない。",
+      "textbook": "He is beyond the kind of hero we have earned.",
+      "pronunciationTip": "ヒーズ ノット ザ ヒーロー ウィ ディザーヴ（deserve は「ディザーヴ」）",
+      "nuance": "「ふさわしいかどうか」と「今必要かどうか」を対比させる名フレーズの前半。deserve の使い方が完璧に身につく。",
+      "casual": 2,
+      "alt": [
+        "We don't even deserve someone like him.",
+        "He gave us more than we earned."
+      ]
+    },
+    {
+      "id": "dk-76",
+      "chapter": "ch08",
+      "text": "He's the one we need right now.",
+      "ja": "今まさに私たちに必要な存在なんだ。",
+      "textbook": "He is exactly the person required at this moment.",
+      "pronunciationTip": "ヒーズ ザ ワン ウィ ニード ライト ナウ（right now は「ライトナウ」）",
+      "nuance": "チームや組織で「今この瞬間に不可欠な人」を語るときにも応用できる力強い表現。",
+      "casual": 2,
+      "alt": [
+        "He's exactly who we need.",
+        "We need someone like him today."
+      ]
+    },
+    {
+      "id": "dk-77",
+      "chapter": "ch08",
+      "text": "Some battles are fought in the shadows.",
+      "ja": "人知れず戦われる戦いもある。",
+      "textbook": "Certain struggles take place out of the public eye.",
+      "pronunciationTip": "サム バトルズ アー フォート イン ザ シャドウズ（fought は「フォート」）",
+      "nuance": "表舞台に出ない裏方の努力や静かな献身を讃える美しい表現。",
+      "casual": 2,
+      "alt": [
+        "Not all heroes stand in the spotlight.",
+        "Some work happens behind the scenes."
+      ]
+    },
+    {
+      "id": "dk-78",
+      "chapter": "ch08",
+      "text": "Do what has to be done.",
+      "ja": "やるべきことをやり遂げろ。",
+      "textbook": "Carry out whatever action is necessary.",
+      "pronunciationTip": "ドゥ ワット ハストゥ ビー ダン（has to は「ハストゥ」）",
+      "nuance": "迷いを断ち切って必要な決断を下すときの、簡潔で揺るぎない言葉。",
+      "casual": 2,
+      "alt": [
+        "Do whatever it takes.",
+        "Just do what's necessary."
+      ]
+    },
+    {
+      "id": "dk-79",
+      "chapter": "ch08",
+      "text": "He never asked for thanks.",
+      "ja": "彼は一度も感謝を求めなかった。",
+      "textbook": "He never expected any gratitude in return.",
+      "pronunciationTip": "ヒー ネヴァー アスクト フォー サンクス（asked for が「アスクトフォー」）",
+      "nuance": "見返りを求めず尽くす人の気高さを静かに称える一言。",
+      "casual": 2,
+      "alt": [
+        "He didn't do it for the credit.",
+        "He never wanted the spotlight."
+      ]
+    },
+    {
+      "id": "dk-80",
+      "chapter": "ch08",
+      "text": "A silent guardian watching over us.",
+      "ja": "静かに私たちを見守る守護者。",
+      "textbook": "A quiet protector keeping watch over everyone.",
+      "pronunciationTip": "ア サイレント ガーディアン ウォッチング オウヴァー アス（over us が「オウヴァラス」）",
+      "nuance": "物語の余韻を締めくくる荘厳なフレーズ。watch over（見守る）は日常でも使える優しい句動詞。",
+      "casual": 1,
+      "alt": [
+        "A quiet protector in the dark.",
+        "Someone always watching out for us."
+      ]
+    }
+  ]
+}

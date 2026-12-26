@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "forrest-gump",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "フォレスト・ガンプ",
+    "titleOriginal": "Forrest Gump",
+    "year": 1994,
+    "genre": [
+      "ヒューマンドラマ",
+      "人生・愛"
+    ],
+    "level": "初級〜中級",
+    "tagline": "まっすぐな心で人生を駆け抜け、愛と約束を語る実用英語80選",
+    "description": "バス停のベンチで始まる素朴な語り口、母から受け継いだ人生の知恵、全力で駆け抜けた青春、戦場での約束、そして生涯変わらぬ愛。『フォレスト・ガンプ』の温かい物語に沿って、日常会話でそのまま使えるシンプルで心のこもった実用英語80フレーズを収録しました。",
+    "themeColor": "#2d5a3c",
+    "accentColor": "#eab308",
+    "bgGradient": [
+      "#0f2217",
+      "#2d5a3c"
+    ],
+    "motifIcon": "🪶",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "柔らかな木漏れ日の中、白い羽根が舞い降りる木製ベンチと真っ直ぐ伸びる一本道",
+      "coverPath": "assets/covers/en-forrest-gump.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/forrest-gump_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88%E3%83%BB%E3%82%AC%E3%83%B3%E3%83%97+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "ベンチでの語らいと自己紹介",
+      "icon": "🪶",
+      "desc": "初対面の人に気さくに話しかけ、自分のことを素直に語る表現"
+    },
+    {
+      "id": "ch02",
+      "title": "母の教えと人生の知恵",
+      "icon": "🍫",
+      "desc": "シンプルなのに深い、生き方のヒントになる温かい表現"
+    },
+    {
+      "id": "ch03",
+      "title": "全力で走る、ただ前へ",
+      "icon": "🏃",
+      "desc": "迷わず行動し、自分の力を信じて突き進む表現"
+    },
+    {
+      "id": "ch04",
+      "title": "かけがえのない友情と約束",
+      "icon": "🤝",
+      "desc": "仲間と支え合い、交わした約束を大切に守る表現"
+    },
+    {
+      "id": "ch05",
+      "title": "嵐を越えて、もう一度立ち上がる",
+      "icon": "⛵",
+      "desc": "挫折や困難にめげず、コツコツ続けて道を開く表現"
+    },
+    {
+      "id": "ch06",
+      "title": "まっすぐな愛と優しさ",
+      "icon": "💛",
+      "desc": "飾らない言葉で大切な人への想いを伝える表現"
+    },
+    {
+      "id": "ch07",
+      "title": "迷いながら歩き続ける旅",
+      "icon": "🛣️",
+      "desc": "理由がなくても一歩を踏み出し、心を整理する表現"
+    },
+    {
+      "id": "ch08",
+      "title": "別れを受け入れ、未来へつなぐ",
+      "icon": "🌳",
+      "desc": "大切な思い出を胸に、次の世代へ愛を手渡す表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "fg-01",
+      "chapter": "ch01",
+      "text": "Hello, nice to meet you.",
+      "ja": "こんにちは、はじめまして。",
+      "textbook": "Hello, it is a pleasure to meet you.",
+      "pronunciationTip": "ヘロウ ナイス トゥ ミーチュ（meet you がミーチュに）",
+      "nuance": "誰に対しても飾らずまっすぐ挨拶するときの基本フレーズ。丁寧さと親しみやすさの両方がある。",
+      "casual": 1,
+      "alt": [
+        "Good to meet you.",
+        "Pleased to meet you."
+      ]
+    },
+    {
+      "id": "fg-02",
+      "chapter": "ch01",
+      "text": "Would you like some?",
+      "ja": "よかったら少しどうぞ。",
+      "textbook": "Would you care to have some of this?",
+      "pronunciationTip": "ウッジュ ライク サム（Would you がウッジュに）",
+      "nuance": "お菓子や飲み物を隣の人にさりげなく分けるときの、優しくて自然な英語表現。",
+      "casual": 1,
+      "alt": [
+        "Want one?",
+        "Help yourself."
+      ]
+    },
+    {
+      "id": "fg-03",
+      "chapter": "ch01",
+      "text": "Is this seat taken?",
+      "ja": "この席、空いていますか？",
+      "textbook": "May I sit in this seat?",
+      "pronunciationTip": "イズ ディス シート テイクン（seat の t は軽く）",
+      "nuance": "バス、カフェ、ベンチなどで隣に座っていいか確認するときの世界共通の定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Mind if I sit here?",
+        "Is anyone sitting here?"
+      ]
+    },
+    {
+      "id": "fg-04",
+      "chapter": "ch01",
+      "text": "Those are nice shoes.",
+      "ja": "素敵な靴ですね。",
+      "textbook": "I really like the shoes you are wearing.",
+      "pronunciationTip": "ゾウズ アー ナイス シューズ（nice に温かく強勢）",
+      "nuance": "初対面の人と会話を始めるときに、相手の持ち物を素直に褒めるのは英語圏の王道アイスブレイク。",
+      "casual": 2,
+      "alt": [
+        "I love your shoes.",
+        "Those look comfortable."
+      ]
+    },
+    {
+      "id": "fg-05",
+      "chapter": "ch01",
+      "text": "I can tell a lot about a person.",
+      "ja": "それだけで人となりがよくわかるんだ。",
+      "textbook": "You can learn a great deal about someone from small details.",
+      "pronunciationTip": "アイ キャン テル ア ロット アバウト ア パーソン（a lot about がアロッタバウトに）",
+      "nuance": "tell は「見分ける・わかる」の意味でもよく使われる。観察眼を語るときに便利。",
+      "casual": 2,
+      "alt": [
+        "Small things say a lot about people.",
+        "You can really get a sense of someone."
+      ]
+    },
+    {
+      "id": "fg-06",
+      "chapter": "ch01",
+      "text": "I've been waiting for a while.",
+      "ja": "しばらく待っているんです。",
+      "textbook": "I have been waiting here for some time.",
+      "pronunciationTip": "アイヴ ビン ウェイティング フォー ア ワイル（for a がフォラに）",
+      "nuance": "バス停や待ち合わせで「結構待ってるんだよね」と世間話を始めるときの自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I've been here a bit.",
+        "Been waiting long?"
+      ]
+    },
+    {
+      "id": "fg-07",
+      "chapter": "ch01",
+      "text": "Let me tell you a story.",
+      "ja": "ちょっと話を聞いてくれますか。",
+      "textbook": "Allow me to share an experience with you.",
+      "pronunciationTip": "レミ テル ユー ア ストーリー（Let me がレミに）",
+      "nuance": "思い出話や面白いエピソードを切り出すときの親しみやすい導入フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Have I ever told you about this?",
+        "Here's what happened."
+      ]
+    },
+    {
+      "id": "fg-08",
+      "chapter": "ch01",
+      "text": "That's all I have to say about that.",
+      "ja": "それについては以上です。",
+      "textbook": "I have nothing further to add on this subject.",
+      "pronunciationTip": "ザッツ オール アイ ハフタ セイ アバウト ザット（all I がオーライに）",
+      "nuance": "自分の話をあっさり、でもどこか余韻を残して締めくくるときに使える印象的なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's pretty much it.",
+        "And that's the end of that."
+      ]
+    },
+    {
+      "id": "fg-09",
+      "chapter": "ch01",
+      "text": "I'm not a smart man, but...",
+      "ja": "私は賢い人間じゃないけど……。",
+      "textbook": "I may not be very clever, however...",
+      "pronunciationTip": "アイム ナット ア スマート マン バット（not a がナラに近く）",
+      "nuance": "謙遜しつつも、そのあとに「でも本当に大切なことはわかっている」と核心を語る名導入。",
+      "casual": 2,
+      "alt": [
+        "I don't know much, but...",
+        "I'm no expert, but..."
+      ]
+    },
+    {
+      "id": "fg-10",
+      "chapter": "ch01",
+      "text": "It's a pleasure talking to you.",
+      "ja": "お話できて楽しかったです。",
+      "textbook": "I truly enjoyed our conversation.",
+      "pronunciationTip": "イッツ ア プレジャー トーキング トゥ ユー（pleasure のプレに強勢）",
+      "nuance": "たまたま隣り合わせた人や初めて話した人と別れるときに添える、心のこもった挨拶。",
+      "casual": 1,
+      "alt": [
+        "Nice chatting with you.",
+        "Thanks for listening."
+      ]
+    },
+    {
+      "id": "fg-11",
+      "chapter": "ch02",
+      "text": "You never know what you're gonna get.",
+      "ja": "何が出るか開けてみるまでわからないよ。",
+      "textbook": "You can never predict what life will bring.",
+      "pronunciationTip": "ユー ネヴァー ノウ ワット ユア ガナ ゲット（going to がガナに）",
+      "nuance": "人生の予測不能さを前向きに楽しむ名言。ガチャやサプライズ、新しい挑戦の場面でもそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Life is full of surprises.",
+        "You never know what might happen."
+      ]
+    },
+    {
+      "id": "fg-12",
+      "chapter": "ch02",
+      "text": "You're no different from anyone else.",
+      "ja": "あなたは他の誰とも変わらないんだよ。",
+      "textbook": "You are just as worthy as everyone else.",
+      "pronunciationTip": "ユア ノウ ディファレント フロム エニワン エルス（no different に強勢）",
+      "nuance": "周りと比べて劣等感を持つ相手に対し、ありのままの価値を肯定する温かい言葉。",
+      "casual": 2,
+      "alt": [
+        "You're just as good as anybody.",
+        "Don't let anyone make you feel less."
+      ]
+    },
+    {
+      "id": "fg-13",
+      "chapter": "ch02",
+      "text": "Actions speak louder than words.",
+      "ja": "言葉より行動がすべてを物語るよ。",
+      "textbook": "What you do matters more than what you say.",
+      "pronunciationTip": "アクションズ スピーク ラウダー ザン ワーズ（louder に強勢）",
+      "nuance": "見た目や口先ではなく、実際の行いで人の価値が決まるという英語圏の大切なことわざ。",
+      "casual": 2,
+      "alt": [
+        "It's what you do that counts.",
+        "Show it through your actions."
+      ]
+    },
+    {
+      "id": "fg-14",
+      "chapter": "ch02",
+      "text": "Put the past behind you.",
+      "ja": "過去のことは置いて前に進みなさい。",
+      "textbook": "Leave your past troubles behind and move forward.",
+      "pronunciationTip": "プット ザ パスト ビハインド ユー（behind you がビハインジュに近く）",
+      "nuance": "後悔や辛い記憶を引きずっている人に、前を向く勇気を与える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Let go of the past.",
+        "It's time to move on."
+      ]
+    },
+    {
+      "id": "fg-15",
+      "chapter": "ch02",
+      "text": "Do the best with what you've got.",
+      "ja": "今持っているものでベストを尽くしなさい。",
+      "textbook": "Make the very best use of the abilities you have.",
+      "pronunciationTip": "ドゥ ザ ベスト ウィズ ワッチュヴ ガット（what you've がワッチュヴに）",
+      "nuance": "ないものを嘆くより、手元にある才能や環境を精一杯活かそうという実直な教え。",
+      "casual": 2,
+      "alt": [
+        "Make the most of what you have.",
+        "Give it your best shot."
+      ]
+    },
+    {
+      "id": "fg-16",
+      "chapter": "ch02",
+      "text": "Things happen for a reason.",
+      "ja": "起きることにはきっと意味があるよ。",
+      "textbook": "Every event in life has a purpose.",
+      "pronunciationTip": "シングズ ハプン フォー ア リーズン（for a がフォラに）",
+      "nuance": "思いがけない出来事や遠回りに見えた経験も、後になってつながると信じるときの表現。",
+      "casual": 2,
+      "alt": [
+        "Everything happens for a reason.",
+        "It'll make sense someday."
+      ]
+    },
+    {
+      "id": "fg-17",
+      "chapter": "ch02",
+      "text": "Don't be afraid.",
+      "ja": "怖がらなくていいよ。",
+      "textbook": "There is no need to feel frightened.",
+      "pronunciationTip": "ドントゥ ビー アフレイド（afraid のフレイに強勢）",
+      "nuance": "新しい環境や大きな別れを前に不安がる相手を優しく包むシンプルなひと言。",
+      "casual": 2,
+      "alt": [
+        "There's nothing to be scared of.",
+        "It's going to be okay."
+      ]
+    },
+    {
+      "id": "fg-18",
+      "chapter": "ch02",
+      "text": "You only need so much.",
+      "ja": "本当に必要なものなんて、ほんの少しだよ。",
+      "textbook": "A person does not require excessive wealth to be happy.",
+      "pronunciationTip": "ユー オウンリー ニード ソウ マッチ（so much は「ある一定量だけ」）",
+      "nuance": "お金や物に執着しすぎず、足るを知る生き方をさらっと語る素敵な表現。",
+      "casual": 2,
+      "alt": [
+        "Less is more.",
+        "Enough is enough."
+      ]
+    },
+    {
+      "id": "fg-19",
+      "chapter": "ch02",
+      "text": "Always keep your promises.",
+      "ja": "約束は必ず守りなさい。",
+      "textbook": "You should always honor the commitments you make.",
+      "pronunciationTip": "オールウェイズ キープ ユア プロミシズ（promises のプロに強勢）",
+      "nuance": "シンプルだからこそ重い、人としての誠実さを表す基本フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Be a person of your word.",
+        "Never break a promise."
+      ]
+    },
+    {
+      "id": "fg-20",
+      "chapter": "ch02",
+      "text": "That's just part of life.",
+      "ja": "それも人生の一部なんだよ。",
+      "textbook": "That is simply a natural aspect of living.",
+      "pronunciationTip": "ザッツ ジャスト パート オブ ライフ（part of がパートヴに）",
+      "nuance": "喜びも悲しみも、老いも別れも、自然なものとして静かに受け止めるときの言葉。",
+      "casual": 2,
+      "alt": [
+        "That's life.",
+        "It comes with the territory."
+      ]
+    },
+    {
+      "id": "fg-21",
+      "chapter": "ch03",
+      "text": "Just run!",
+      "ja": "とにかく走れ！",
+      "textbook": "Run as fast as you possibly can!",
+      "pronunciationTip": "ジャスト ラン（短く力強く）",
+      "nuance": "迷いを振り切って全力で駆け出すときの、象徴的でシンプルな掛け声。",
+      "casual": 3,
+      "alt": [
+        "Run as fast as you can!",
+        "Go, go, go!"
+      ]
+    },
+    {
+      "id": "fg-22",
+      "chapter": "ch03",
+      "text": "Don't look back.",
+      "ja": "後ろを振り返るな。",
+      "textbook": "Keep looking forward without hesitation.",
+      "pronunciationTip": "ドントゥ ルック バック（back をはっきり）",
+      "nuance": "全力疾走するときにも、新しい人生へ踏み出すときの比喩としてもよく使われる。",
+      "casual": 2,
+      "alt": [
+        "Keep moving forward.",
+        "Eyes ahead."
+      ]
+    },
+    {
+      "id": "fg-23",
+      "chapter": "ch03",
+      "text": "I ran like the wind.",
+      "ja": "風のように走ったよ。",
+      "textbook": "I ran at an extraordinarily fast speed.",
+      "pronunciationTip": "アイ ラン ライク ザ ウィンド（wind は「風」なのでウィンド）",
+      "nuance": "run like the wind は英語の定番イディオム。爽快感とスピード感が伝わる。",
+      "casual": 2,
+      "alt": [
+        "I ran as fast as my legs could carry me.",
+        "I was flying."
+      ]
+    },
+    {
+      "id": "fg-24",
+      "chapter": "ch03",
+      "text": "Keep your eye on the ball.",
+      "ja": "ボールから目を離すな（集中しろ）。",
+      "textbook": "Maintain your focus on the task at hand.",
+      "pronunciationTip": "キープ ユア アイ オン ザ ボール（eye on がアイオンにつながる）",
+      "nuance": "卓球やスポーツのコツとしてだけでなく、仕事で「本質に集中しろ」と言うときの定番イディオム。",
+      "casual": 2,
+      "alt": [
+        "Stay focused.",
+        "Don't lose sight of the goal."
+      ]
+    },
+    {
+      "id": "fg-25",
+      "chapter": "ch03",
+      "text": "You're a natural!",
+      "ja": "才能あるね！（天性の素質だよ！）",
+      "textbook": "You have an innate talent for this!",
+      "pronunciationTip": "ユア ア ナチュラル（a natural で「天才肌・向いている人」）",
+      "nuance": "初めてやったのにすごく上手い相手を褒めるときにネイティブがよく使う表現。",
+      "casual": 2,
+      "alt": [
+        "You're a born talent.",
+        "You make it look so easy."
+      ]
+    },
+    {
+      "id": "fg-26",
+      "chapter": "ch03",
+      "text": "Just do what you're told.",
+      "ja": "言われた通りにやればいいんだ。",
+      "textbook": "Simply follow the instructions given to you.",
+      "pronunciationTip": "ジャスト ドゥ ワッチュア トウルド（what you're がワッチュアに）",
+      "nuance": "難しく考えすぎず、まずは基本や指示を素直にこなす姿勢を表すフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Follow the instructions.",
+        "Keep it simple."
+      ]
+    },
+    {
+      "id": "fg-27",
+      "chapter": "ch03",
+      "text": "I never thought I'd make it this far.",
+      "ja": "ここまで来られるとは思わなかったよ。",
+      "textbook": "I never imagined reaching this level of success.",
+      "pronunciationTip": "アイ ネヴァー ソート アイド メイキット ディス ファー（make it がメイキットに）",
+      "nuance": "コツコツ続けた結果、思わぬ高みに到達したときの素直な驚きと感謝。",
+      "casual": 2,
+      "alt": [
+        "Look how far we've come.",
+        "I can't believe I made it here."
+      ]
+    },
+    {
+      "id": "fg-28",
+      "chapter": "ch03",
+      "text": "Take it one step at a time.",
+      "ja": "一歩ずつ進めばいいよ。",
+      "textbook": "Progress gradually, focusing on each step.",
+      "pronunciationTip": "テイキット ワン ステップ アタ タイム（at a がアタに縮まる）",
+      "nuance": "大きな目標に圧倒されそうなときに、落ち着いて目の前の一歩に集中させる定番表現。",
+      "casual": 2,
+      "alt": [
+        "One day at a time.",
+        "Slow and steady."
+      ]
+    },
+    {
+      "id": "fg-29",
+      "chapter": "ch03",
+      "text": "Practice makes perfect.",
+      "ja": "継続は力なり（練習あるのみ）。",
+      "textbook": "Consistent practice leads to mastery.",
+      "pronunciationTip": "プラクティス メイクス パーフェクト（practice のプラに強勢）",
+      "nuance": "スポーツや楽器、英語学習など、毎日の積み重ねを語るときの王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Hard work pays off.",
+        "Keep at it."
+      ]
+    },
+    {
+      "id": "fg-30",
+      "chapter": "ch03",
+      "text": "I'm ready whenever you are.",
+      "ja": "いつでも準備OKだよ。",
+      "textbook": "I am prepared to begin at your convenience.",
+      "pronunciationTip": "アイム レディ ウェネヴァー ユー アー（whenever に強勢）",
+      "nuance": "出発前やプレゼン前など、相手のペースに優しく合わせる大人の定番表現。",
+      "casual": 2,
+      "alt": [
+        "Whenever you're ready.",
+        "I'm good to go."
+      ]
+    },
+    {
+      "id": "fg-31",
+      "chapter": "ch04",
+      "text": "We're like peas and carrots.",
+      "ja": "私たち、切っても切れない仲だよね。",
+      "textbook": "We get along together wonderfully.",
+      "pronunciationTip": "ウィア ライク ピーズ アンド キャロッツ（peas and がピーザンに）",
+      "nuance": "付け合わせの定番のように「いつも一緒・相性抜群」を表す、ほっこり可愛い英語表現。",
+      "casual": 2,
+      "alt": [
+        "We're inseparable.",
+        "We go way back."
+      ]
+    },
+    {
+      "id": "fg-32",
+      "chapter": "ch04",
+      "text": "I've got your back.",
+      "ja": "君の背中は俺が守るよ（任せて）。",
+      "textbook": "You can count on my full support.",
+      "pronunciationTip": "アイヴ ガッチュア バック（got your がガッチュアにつながる）",
+      "nuance": "チームや親友の間で「何かあったら絶対味方するよ」と伝える最高に頼もしい表現。",
+      "casual": 3,
+      "alt": [
+        "I'm right behind you.",
+        "You can count on me."
+      ]
+    },
+    {
+      "id": "fg-33",
+      "chapter": "ch04",
+      "text": "Don't leave anyone behind.",
+      "ja": "誰も置き去りにするな。",
+      "textbook": "Make sure everyone is brought to safety.",
+      "pronunciationTip": "ドントゥ リーヴ エニワン ビハインド（leave anyone がリーヴェニワンに）",
+      "nuance": "仲間を見捨てない強い連帯感を表す言葉。チームワークを語る場面でもよく使われる。",
+      "casual": 2,
+      "alt": [
+        "We stick together.",
+        "Nobody gets left behind."
+      ]
+    },
+    {
+      "id": "fg-34",
+      "chapter": "ch04",
+      "text": "I'm not leaving without you.",
+      "ja": "君を置いて行くわけにはいかないよ。",
+      "textbook": "I refuse to depart unless you come with me.",
+      "pronunciationTip": "アイム ナット リーヴィング ウィザウト ユー（without you がウィザウチュに）",
+      "nuance": "危険な状況でも大切な人を決して見捨てない、まっすぐな覚悟のひとこと。",
+      "casual": 2,
+      "alt": [
+        "We go together.",
+        "I'm staying right here with you."
+      ]
+    },
+    {
+      "id": "fg-35",
+      "chapter": "ch04",
+      "text": "Let's go into business together.",
+      "ja": "一緒にビジネスを始めようよ。",
+      "textbook": "Let us start a company as partners.",
+      "pronunciationTip": "レッツ ゴウ イントゥ ビジネス トゥゲザー（go into がゴウイントゥに）",
+      "nuance": "仲間と夢の事業計画を語り合うときのワクワクする表現。",
+      "casual": 2,
+      "alt": [
+        "Let's be partners.",
+        "We'd make a great team."
+      ]
+    },
+    {
+      "id": "fg-36",
+      "chapter": "ch04",
+      "text": "I made a promise.",
+      "ja": "約束したんだ。",
+      "textbook": "I gave my word on this.",
+      "pronunciationTip": "アイ メイド ア プロミス（made a がメイダにつながる）",
+      "nuance": "どんなに大変でも「約束したからやる」と静かに言い切る、誠実さあふれるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I gave my word.",
+        "A deal is a deal."
+      ]
+    },
+    {
+      "id": "fg-37",
+      "chapter": "ch04",
+      "text": "You're my best friend.",
+      "ja": "君は俺の一番の親友だよ。",
+      "textbook": "You are my closest companion.",
+      "pronunciationTip": "ユア マイ ベスト フレンド（best の t は軽く）",
+      "nuance": "照れずに素直に口にすることで、相手の心に深く届くシンプルな友情の言葉。",
+      "casual": 2,
+      "alt": [
+        "You mean a lot to me.",
+        "I'm lucky to have you as a friend."
+      ]
+    },
+    {
+      "id": "fg-38",
+      "chapter": "ch04",
+      "text": "Stay safe out there.",
+      "ja": "気をつけてね（無事でいてね）。",
+      "textbook": "Please take every precaution to remain safe.",
+      "pronunciationTip": "ステイ セイフ アウト ゼア（out の t は軽く止める）",
+      "nuance": "旅立つ相手や悪天候の中を出かける相手を気遣う、温かく実用的な見送りの言葉。",
+      "casual": 2,
+      "alt": [
+        "Be careful out there.",
+        "Take good care of yourself."
+      ]
+    },
+    {
+      "id": "fg-39",
+      "chapter": "ch04",
+      "text": "Write to me when you can.",
+      "ja": "時間があるときに連絡してね。",
+      "textbook": "Please send me a message whenever you are able.",
+      "pronunciationTip": "ライト トゥ ミー ウェン ユー キャン（write to がライトゥに）",
+      "nuance": "離れ離れになる相手へ「いつでも待っているよ」と伝える優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Keep in touch.",
+        "Drop me a line sometime."
+      ]
+    },
+    {
+      "id": "fg-40",
+      "chapter": "ch04",
+      "text": "I'll never let you down.",
+      "ja": "絶対に期待を裏切らないよ。",
+      "textbook": "I will never disappoint you.",
+      "pronunciationTip": "アイル ネヴァー レッチュ ダウン（let you がレッチュに）",
+      "nuance": "信頼してくれた仲間や家族に対する、揺るぎない誓いのフレーズ。",
+      "casual": 2,
+      "alt": [
+        "You can rely on me.",
+        "I won't fail you."
+      ]
+    },
+    {
+      "id": "fg-41",
+      "chapter": "ch05",
+      "text": "It wasn't easy at first.",
+      "ja": "最初は簡単じゃなかったよ。",
+      "textbook": "It was quite challenging in the beginning.",
+      "pronunciationTip": "イット ワズントゥ イージー アット ファースト（wasn't easy がワズンティージーに）",
+      "nuance": "苦労した立ち上げ期を振り返るときの自然な表現。仕事のプレゼンやインタビューでもよく使える。",
+      "casual": 2,
+      "alt": [
+        "We had a rough start.",
+        "It took some time to get going."
+      ]
+    },
+    {
+      "id": "fg-42",
+      "chapter": "ch05",
+      "text": "Nothing went our way.",
+      "ja": "何ひとつ思い通りにいかなくてね。",
+      "textbook": "Nothing worked out in our favor.",
+      "pronunciationTip": "ナッシング ウェント アワー ウェイ（went our がウェンタワーに）",
+      "nuance": "go one's way は「思い通りに進む」。不運続きだった時期をさらっと語るときに便利。",
+      "casual": 2,
+      "alt": [
+        "We couldn't catch a break.",
+        "Luck wasn't on our side."
+      ]
+    },
+    {
+      "id": "fg-43",
+      "chapter": "ch05",
+      "text": "Just keep trying.",
+      "ja": "とにかくやり続けよう。",
+      "textbook": "Continue making an effort.",
+      "pronunciationTip": "ジャスト キープ トライイング（keep に強勢）",
+      "nuance": "結果がすぐに出なくても淡々と続ける強さを表す、シンプルで力強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Don't stop now.",
+        "Keep pushing forward."
+      ]
+    },
+    {
+      "id": "fg-44",
+      "chapter": "ch05",
+      "text": "We made it through the storm.",
+      "ja": "嵐を乗り越えたんだ。",
+      "textbook": "We survived the most difficult period.",
+      "pronunciationTip": "ウィ メイディット スルー ザ ストーム（made it がメイディットに）",
+      "nuance": "実際の悪天候にも、人生やビジネスの大ピンチを乗り越えたときの比喩にも使える。",
+      "casual": 2,
+      "alt": [
+        "The worst is behind us.",
+        "We pulled through."
+      ]
+    },
+    {
+      "id": "fg-45",
+      "chapter": "ch05",
+      "text": "Our luck finally turned around.",
+      "ja": "ようやく運が向いてきたよ。",
+      "textbook": "Our fortune finally began to improve.",
+      "pronunciationTip": "アワー ラック ファイナリー ターンド アラウンド（turned around がターンダラウンドに）",
+      "nuance": "turn around は「好転する」。長い低迷期を抜けたときの嬉しい報告表現。",
+      "casual": 2,
+      "alt": [
+        "Things are looking up.",
+        "Our hard work paid off."
+      ]
+    },
+    {
+      "id": "fg-46",
+      "chapter": "ch05",
+      "text": "I never thanked you.",
+      "ja": "ちゃんとお礼を言ってなかったな。",
+      "textbook": "I realized I never properly expressed my gratitude to you.",
+      "pronunciationTip": "アイ ネヴァー サンクト ユー（thanked you がサンクチュに近く）",
+      "nuance": "ずっと素直になれなかった相手が、ようやく心を開いて感謝を伝える感動的なひと言。",
+      "casual": 2,
+      "alt": [
+        "I owe you a thank you.",
+        "I appreciate what you did for me."
+      ]
+    },
+    {
+      "id": "fg-47",
+      "chapter": "ch05",
+      "text": "You don't have to say anything.",
+      "ja": "何も言わなくていいんだよ。",
+      "textbook": "There is no need for you to explain or apologize.",
+      "pronunciationTip": "ユー ドントゥ ハフタ セイ エニシング（have to がハフタに）",
+      "nuance": "言葉に詰まる相手を優しく受け入れる、包容力のある大人のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "No need to explain.",
+        "I understand."
+      ]
+    },
+    {
+      "id": "fg-48",
+      "chapter": "ch05",
+      "text": "I made peace with it.",
+      "ja": "やっと受け入れられたよ（折り合いがついた）。",
+      "textbook": "I have come to terms with the situation.",
+      "pronunciationTip": "アイ メイド ピース ウィズ イット（with it がウィズィットに）",
+      "nuance": "make peace with 〜 は「〜と和解する・納得する」。過去の苦しみから解放されたときの美しい表現。",
+      "casual": 2,
+      "alt": [
+        "I've come to terms with it.",
+        "I'm finally at peace."
+      ]
+    },
+    {
+      "id": "fg-49",
+      "chapter": "ch05",
+      "text": "One less thing to worry about.",
+      "ja": "心配事がひとつ減ったね。",
+      "textbook": "That is one fewer concern for us to deal with.",
+      "pronunciationTip": "ワン レス シング トゥ ウォーリー アバウト（less に強勢）",
+      "nuance": "懸案事項が片付いたときにホッと息をつく、日常会話でとてもよく使う実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's a weight off my mind.",
+        "Good, that's settled."
+      ]
+    },
+    {
+      "id": "fg-50",
+      "chapter": "ch05",
+      "text": "Share what you have.",
+      "ja": "持っているものを分かち合おう。",
+      "textbook": "Be generous and share your blessings with others.",
+      "pronunciationTip": "シェア ワッチュ ハヴ（what you がワッチュに）",
+      "nuance": "成功を独り占めせず、大切な人や周囲に還元する温かな価値観を表すひと言。",
+      "casual": 2,
+      "alt": [
+        "Give back when you can.",
+        "It's better when shared."
+      ]
+    },
+    {
+      "id": "fg-51",
+      "chapter": "ch06",
+      "text": "I know what love is.",
+      "ja": "愛がどんなものかはわかっているよ。",
+      "textbook": "I truly understand the meaning of love.",
+      "pronunciationTip": "アイ ノウ ワット ラヴ イズ（know と love に静かな強勢）",
+      "nuance": "理屈ではなく心で愛を知っている、と静かに語る胸を打つシンプル表現。",
+      "casual": 2,
+      "alt": [
+        "I know how much I love you.",
+        "Love isn't complicated."
+      ]
+    },
+    {
+      "id": "fg-52",
+      "chapter": "ch06",
+      "text": "I've missed you so much.",
+      "ja": "ずっと会いたかったよ。",
+      "textbook": "I have deeply missed your presence.",
+      "pronunciationTip": "アイヴ ミスト ユー ソウ マッチ（missed you がミスチュに）",
+      "nuance": "久しぶりに再会した恋人や家族、友人にかける最も温かく自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "It's so good to see you again.",
+        "I've been waiting for you."
+      ]
+    },
+    {
+      "id": "fg-53",
+      "chapter": "ch06",
+      "text": "Will you marry me?",
+      "ja": "私と結婚してくれますか？",
+      "textbook": "Would you do me the honor of marrying me?",
+      "pronunciationTip": "ウィル ユー メリー ミー（まっすぐ丁寧に）",
+      "nuance": "英語で最も有名なプロポーズの言葉。飾らないからこそ真っ直ぐ心に響く。",
+      "casual": 2,
+      "alt": [
+        "Spend the rest of your life with me.",
+        "I want to be with you forever."
+      ]
+    },
+    {
+      "id": "fg-54",
+      "chapter": "ch06",
+      "text": "I'd make a good husband.",
+      "ja": "いい夫になってみせるよ。",
+      "textbook": "I promise I would be a devoted husband.",
+      "pronunciationTip": "アイド メイク ア グッド ハズバンド（make a がメイカに）",
+      "nuance": "make a good 〜 は「良い〜になる素質がある」。仕事や役割に立候補するときにも使える便利な構文。",
+      "casual": 2,
+      "alt": [
+        "I'll take good care of you.",
+        "I'll always be there for you."
+      ]
+    },
+    {
+      "id": "fg-55",
+      "chapter": "ch06",
+      "text": "You don't have to go.",
+      "ja": "行かなくてもいいんだよ。",
+      "textbook": "You are welcome to stay here with me.",
+      "pronunciationTip": "ユー ドントゥ ハフタ ゴウ（優しく引き止めるトーンで）",
+      "nuance": "無理に引き止めるのではなく「ここにいていいんだよ」と安心させる優しい表現。",
+      "casual": 2,
+      "alt": [
+        "Stay as long as you want.",
+        "You're always welcome here."
+      ]
+    },
+    {
+      "id": "fg-56",
+      "chapter": "ch06",
+      "text": "I wish you had been there.",
+      "ja": "君もそこにいてくれたらよかったのに。",
+      "textbook": "I truly wished you could have shared that moment with me.",
+      "pronunciationTip": "アイ ウィッシュ ユー ハド ビン ゼア（wish you がウィッシュに溶け込む）",
+      "nuance": "美しい景色や嬉しい出来事を経験したとき「君にも見せたかった」と伝えるロマンチックな表現。",
+      "casual": 2,
+      "alt": [
+        "I wished you were there with me.",
+        "You would have loved it."
+      ]
+    },
+    {
+      "id": "fg-57",
+      "chapter": "ch06",
+      "text": "I'll always be right here.",
+      "ja": "いつでもここで待っているよ。",
+      "textbook": "I will always remain here for you.",
+      "pronunciationTip": "アイル オールウェイズ ビー ライト ヒア（right の t は軽く止める）",
+      "nuance": "相手がどこへ行っても変わらない居場所があることを伝える、安心感たっぷりの言葉。",
+      "casual": 2,
+      "alt": [
+        "I'm not going anywhere.",
+        "You know where to find me."
+      ]
+    },
+    {
+      "id": "fg-58",
+      "chapter": "ch06",
+      "text": "You look just as beautiful.",
+      "ja": "昔と変わらず美しいね。",
+      "textbook": "You are every bit as lovely as I remember.",
+      "pronunciationTip": "ユー ルック ジャスト アズ ビューティフル（just as がジャスタズに）",
+      "nuance": "年月が経っても変わらない相手の魅力を素直に伝える、心温まる褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "You haven't changed a bit.",
+        "You're still gorgeous."
+      ]
+    },
+    {
+      "id": "fg-59",
+      "chapter": "ch06",
+      "text": "I just wanted to see you.",
+      "ja": "ただ君に会いたかっただけなんだ。",
+      "textbook": "My only reason for coming was to see you.",
+      "pronunciationTip": "アイ ジャスト ウォンティッド トゥ シー ユー（wanted to がウォニトゥに近く）",
+      "nuance": "特別な用事がなくても会いに来たことを伝える、シンプルで胸がキュンとする表現。",
+      "casual": 2,
+      "alt": [
+        "I just needed to see your face.",
+        "No reason, I just missed you."
+      ]
+    },
+    {
+      "id": "fg-60",
+      "chapter": "ch06",
+      "text": "You're my girl.",
+      "ja": "君は俺の大切な人だよ。",
+      "textbook": "You mean everything to me.",
+      "pronunciationTip": "ユア マイ ガール（優しく包み込むように）",
+      "nuance": "親愛と信頼を込めたアメリカ英語らしい呼びかけ。パートナーや娘への愛情表現として使われる。",
+      "casual": 3,
+      "alt": [
+        "You mean the world to me.",
+        "You're everything to me."
+      ]
+    },
+    {
+      "id": "fg-61",
+      "chapter": "ch07",
+      "text": "I just felt like running.",
+      "ja": "なんとなく走りたくなったんだ。",
+      "textbook": "I simply had the urge to go for a run.",
+      "pronunciationTip": "アイ ジャスト フェルト ライク ラニング（feel like -ing で「〜したい気分」）",
+      "nuance": "feel like -ing は日常会話の超必須表現。「深い理由はないけどそうしたかった」と軽く伝えるときに最高。",
+      "casual": 2,
+      "alt": [
+        "I just needed to clear my head.",
+        "No particular reason."
+      ]
+    },
+    {
+      "id": "fg-62",
+      "chapter": "ch07",
+      "text": "There's no particular reason.",
+      "ja": "特別な理由はないよ。",
+      "textbook": "I do not have any specific motive.",
+      "pronunciationTip": "ゼアズ ノウ パーティキュラー リーズン（particular のティに強勢）",
+      "nuance": "「なんでやってるの？」と聞かれたときに、気負わずさらっと答える大人の表現。",
+      "casual": 2,
+      "alt": [
+        "Just because.",
+        "Nothing special."
+      ]
+    },
+    {
+      "id": "fg-63",
+      "chapter": "ch07",
+      "text": "I kept going.",
+      "ja": "そのまま進み続けたんだ。",
+      "textbook": "I continued moving forward.",
+      "pronunciationTip": "アイ ケプト ゴウイング（kept の t は軽く止める）",
+      "nuance": "keep -ing で「〜し続ける」。立ち止まらずにやり抜いた経験を語るときの基本フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I didn't stop.",
+        "I just kept moving."
+      ]
+    },
+    {
+      "id": "fg-64",
+      "chapter": "ch07",
+      "text": "Might as well keep going.",
+      "ja": "せっかくここまで来たんだし、続けようか。",
+      "textbook": "Since I have come this far, I may as well continue.",
+      "pronunciationTip": "マイタズ ウェル キープ ゴウイング（might as がマイタズにつながる）",
+      "nuance": "might as well 〜 は「どうせなら〜しよう」。ネイティブが日常で本当によく使うこなれた表現。",
+      "casual": 3,
+      "alt": [
+        "I've come this far already.",
+        "Why stop now?"
+      ]
+    },
+    {
+      "id": "fg-65",
+      "chapter": "ch07",
+      "text": "It happens.",
+      "ja": "そういうこともあるさ。",
+      "textbook": "Unfortunate things occasionally occur.",
+      "pronunciationTip": "イット ハプンズ（肩をすくめるように軽く）",
+      "nuance": "予期せぬトラブルや小さな失敗を笑い飛ばして受け流す、究極にシンプルなひと言。",
+      "casual": 3,
+      "alt": [
+        "These things happen.",
+        "What can you do?"
+      ]
+    },
+    {
+      "id": "fg-66",
+      "chapter": "ch07",
+      "text": "Have a nice day.",
+      "ja": "良い一日を！",
+      "textbook": "I hope you have a pleasant day.",
+      "pronunciationTip": "ハヴァ ナイス デイ（have a がハヴァにつながる）",
+      "nuance": "お店でも道端でも毎日交わされる、英語圏で最も親しみやすい別れの挨拶。",
+      "casual": 2,
+      "alt": [
+        "Have a good one.",
+        "Enjoy your day."
+      ]
+    },
+    {
+      "id": "fg-67",
+      "chapter": "ch07",
+      "text": "I'm pretty tired.",
+      "ja": "もうけっこう疲れたよ。",
+      "textbook": "I am feeling rather exhausted.",
+      "pronunciationTip": "アイム プリティ タイアード（pretty は「かなり・けっこう」）",
+      "nuance": "長い挑戦や仕事のあとに、肩の力を抜いて区切りをつけるときの素直なひとこと。",
+      "casual": 2,
+      "alt": [
+        "I'm worn out.",
+        "I think I've had enough."
+      ]
+    },
+    {
+      "id": "fg-68",
+      "chapter": "ch07",
+      "text": "I think I'll go home now.",
+      "ja": "もう家に帰ろうと思う。",
+      "textbook": "I believe it is time for me to return home.",
+      "pronunciationTip": "アイ シンク アイル ゴウ ホウム ナウ（think I'll がシンカイルに）",
+      "nuance": "やるべきことをやり終えて、穏やかに日常へ戻るときの静かな決断のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Time to head home.",
+        "I'm ready to call it a day."
+      ]
+    },
+    {
+      "id": "fg-69",
+      "chapter": "ch07",
+      "text": "What are we supposed to do now?",
+      "ja": "これからどうすればいいんだろう？",
+      "textbook": "What should our next course of action be?",
+      "pronunciationTip": "ワタ ウィ サポウズド トゥ ドゥ ナウ（supposed to がサポウストゥに）",
+      "nuance": "指針を失って途方に暮れたとき、あるいは次のステップを尋ねるときによく使う表現。",
+      "casual": 2,
+      "alt": [
+        "What do we do now?",
+        "Where do we go from here?"
+      ]
+    },
+    {
+      "id": "fg-70",
+      "chapter": "ch07",
+      "text": "Find your own way.",
+      "ja": "自分なりの道を見つけてごらん。",
+      "textbook": "Discover the path that is right for you.",
+      "pronunciationTip": "ファインド ユア オウン ウェイ（own に強勢）",
+      "nuance": "誰かの後ろをついていくのではなく、自分の足で歩いていこうと促す自立の言葉。",
+      "casual": 2,
+      "alt": [
+        "Follow your own path.",
+        "Figure out what's right for you."
+      ]
+    },
+    {
+      "id": "fg-71",
+      "chapter": "ch08",
+      "text": "He's the smartest kid I know.",
+      "ja": "あの子は私が知る中で一番賢い子だよ。",
+      "textbook": "He is the most intelligent child I have ever met.",
+      "pronunciationTip": "ヒーズ ザ スマーティスト キッド アイ ノウ（kid I がキダイにつながる）",
+      "nuance": "我が子や大切な人の成長を誇らしげに語るときの、愛情あふれる表現。",
+      "casual": 2,
+      "alt": [
+        "He's so bright.",
+        "I'm so proud of him."
+      ]
+    },
+    {
+      "id": "fg-72",
+      "chapter": "ch08",
+      "text": "Is he like me?",
+      "ja": "あの子、私に似てるかな？",
+      "textbook": "Does he resemble me in any way?",
+      "pronunciationTip": "イズ ヒー ライク ミー（不安と愛情が混ざった静かなトーンで）",
+      "nuance": "自分の弱さや個性を思い出しながら、子どもを心配してそっと尋ねる切ないひと言。",
+      "casual": 2,
+      "alt": [
+        "Does he take after me?",
+        "Is he doing okay?"
+      ]
+    },
+    {
+      "id": "fg-73",
+      "chapter": "ch08",
+      "text": "You don't have to worry.",
+      "ja": "心配しなくて大丈夫だよ。",
+      "textbook": "There is no reason for you to be anxious.",
+      "pronunciationTip": "ユー ドントゥ ハフタ ウォーリー（優しく言い切る）",
+      "nuance": "不安を抱える相手の心をふっと軽くする、温かな安心のフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Everything is going to be alright.",
+        "Put your mind at ease."
+      ]
+    },
+    {
+      "id": "fg-74",
+      "chapter": "ch08",
+      "text": "I miss you every day.",
+      "ja": "毎日、君が恋しいよ。",
+      "textbook": "I feel your absence every single day.",
+      "pronunciationTip": "アイ ミス ユー エヴリデイ（miss you がミッシューに）",
+      "nuance": "離れて暮らす人や亡くなった大切な人へ、静かに語りかける普遍的な愛情表現。",
+      "casual": 2,
+      "alt": [
+        "Not a day goes by without thinking of you.",
+        "I think about you all the time."
+      ]
+    },
+    {
+      "id": "fg-75",
+      "chapter": "ch08",
+      "text": "If there's anything you need...",
+      "ja": "何か必要なことがあったら（いつでも言ってね）。",
+      "textbook": "Please let me know if I can be of any assistance.",
+      "pronunciationTip": "イフ ゼアズ エニシング ユー ニード（there's anything がゼアゼニシングに）",
+      "nuance": "相手を気遣うときに添える定番の優しさ。I'm right here. や Just let me know. と続けると完璧。",
+      "casual": 2,
+      "alt": [
+        "Just let me know if you need anything.",
+        "I'm always here if you need me."
+      ]
+    },
+    {
+      "id": "fg-76",
+      "chapter": "ch08",
+      "text": "I'm not far away.",
+      "ja": "すぐそばにいるからね。",
+      "textbook": "I will remain close by.",
+      "pronunciationTip": "アイム ナット ファー アウェイ（far away がファーラウェイに）",
+      "nuance": "物理的な距離だけでなく「心はいつも近くにいるよ」という温かな安心感を与える言葉。",
+      "casual": 2,
+      "alt": [
+        "I'm right around the corner.",
+        "I'm just a call away."
+      ]
+    },
+    {
+      "id": "fg-77",
+      "chapter": "ch08",
+      "text": "Maybe it's both.",
+      "ja": "きっと両方なんだろうね。",
+      "textbook": "Perhaps both possibilities are true at the same time.",
+      "pronunciationTip": "メイビー イッツ ボウス（both の th は舌先を軽く挟む）",
+      "nuance": "運命か偶然か、白か黒かと割り切れない人生の不思議を柔らかく受け止める名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Maybe it's a little bit of both.",
+        "Who's to say?"
+      ]
+    },
+    {
+      "id": "fg-78",
+      "chapter": "ch08",
+      "text": "Have a good day at school.",
+      "ja": "学校、楽しんでおいでね。",
+      "textbook": "I hope you have a wonderful day at school.",
+      "pronunciationTip": "ハヴァ グッド デイ アット スクール（have a がハヴァに）",
+      "nuance": "子どもを送り出す朝の定番表現。at work に変えれば家族やパートナーにもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Have fun today.",
+        "See you after school."
+      ]
+    },
+    {
+      "id": "fg-79",
+      "chapter": "ch08",
+      "text": "I'll be right here waiting.",
+      "ja": "ここでずっと待っているからね。",
+      "textbook": "I will be waiting right here for your return.",
+      "pronunciationTip": "アイル ビー ライト ヒア ウェイティング（right の t は軽く止める）",
+      "nuance": "新しい世界へ踏み出す子どもの背中を見送りながらかける、変わらぬ愛の言葉。",
+      "casual": 2,
+      "alt": [
+        "I'll be here when you get back.",
+        "See you soon."
+      ]
+    },
+    {
+      "id": "fg-80",
+      "chapter": "ch08",
+      "text": "Life goes on.",
+      "ja": "それでも人生は続いていく。",
+      "textbook": "Life continues to move forward.",
+      "pronunciationTip": "ライフ ゴウズ オン（goes on がゴウゾンにつながる）",
+      "nuance": "別れや変化のあとも、白い羽根のように軽やかに次の一歩へつながっていく余韻のひと言。",
+      "casual": 2,
+      "alt": [
+        "The journey continues.",
+        "Tomorrow brings a new chapter."
+      ]
+    }
+  ]
+}

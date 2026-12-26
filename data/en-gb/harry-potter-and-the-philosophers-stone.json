@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "harry-potter-and-the-philosophers-stone",
+    "lang": "en-gb",
+    "region": "UK",
+    "tier": 1,
+    "titleJa": "ハリー・ポッターと賢者の石",
+    "titleOriginal": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "genre": [
+      "ファンタジー",
+      "冒険・友情"
+    ],
+    "level": "初級〜中級",
+    "tagline": "魔法の世界への扉を開き、イギリス英語の自然な掛け合いを学ぶ実用80選",
+    "description": "退屈な日常から不思議な世界へ飛び出す驚き、寄宿学校で芽生える友情、そして勇気を出して一歩踏み出す瞬間。『ハリー・ポッターと賢者の石』の物語の流れに沿って、イギリス英語ならではの語彙や発音のコツを日常でそのまま使い回せる実用80フレーズにまとめました。",
+    "themeColor": "#2b1b3d",
+    "accentColor": "#d4af37",
+    "bgGradient": [
+      "#120b1f",
+      "#2b1b3d"
+    ],
+    "motifIcon": "🦉",
+    "homageThumbnail": {
+      "status": "ready",
+      "motif": "霧の立ち込める夜の英国風の古城、満月の空を飛ぶ白いフクロウ、手紙と黄金のきらめき",
+      "coverPath": "assets/covers/en-gb-harry-potter-and-the-philosophers-stone.png"
+    },
+    "media": {
+      "mp3Url": "audio/en-gb/harry-potter-and-the-philosophers-stone_full.mp3",
+      "youtubeId": "",
+      "duration": ""
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%9D%E3%83%83%E3%82%BF%E3%83%BC%E3%81%A8%E8%B3%A2%E8%80%85%E3%81%AE%E7%9F%B3+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "退屈な日常と不思議な気配",
+      "icon": "✉️",
+      "desc": "日常の違和感やちょっとした驚きをイギリス英語で伝える表現"
+    },
+    {
+      "id": "ch02",
+      "title": "新しい世界への出発",
+      "icon": "🚂",
+      "desc": "初めての場所へ旅立つときの質問・挨拶・自己紹介フレーズ"
+    },
+    {
+      "id": "ch03",
+      "title": "寮生活と仲間との出会い",
+      "icon": "🏰",
+      "desc": "友達との距離が縮まる英国らしい褒め言葉と相づち"
+    },
+    {
+      "id": "ch04",
+      "title": "学びと挑戦、ルールの中で",
+      "icon": "🪄",
+      "desc": "練習・アドバイス・注意喚起など学校や仕事でも使える表現"
+    },
+    {
+      "id": "ch05",
+      "title": "チームワークと競い合い",
+      "icon": "🧹",
+      "desc": "応援・作戦・称賛など仲間と盛り上がるためのフレーズ"
+    },
+    {
+      "id": "ch06",
+      "title": "謎解きとひそかな相談",
+      "icon": "🕯️",
+      "desc": "推理・疑問・秘密の共有に使える会話表現"
+    },
+    {
+      "id": "ch07",
+      "title": "勇気を出して踏み出す瞬間",
+      "icon": "♟️",
+      "desc": "困難に立ち向かうとき、仲間を信じて背中を押す表現"
+    },
+    {
+      "id": "ch08",
+      "title": "成長と帰る場所のぬくもり",
+      "icon": "✨",
+      "desc": "感謝・振り返り・別れと再会をあたたかく伝えるフレーズ"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "hp-01",
+      "chapter": "ch01",
+      "text": "Nothing unusual ever happens here.",
+      "ja": "ここでは変わったことなんて何ひとつ起きない。",
+      "textbook": "Everything here is always very ordinary.",
+      "pronunciationTip": "ナッシング アンユージュアル エヴァ ハプンズ ヒア（英音は語尾の r を巻かず「エヴァ」「ヒア」）",
+      "nuance": "退屈な日常や平穏な町の様子を表す自然な表現。ever を入れることで「一度たりとも」という強調が出る。",
+      "casual": 2,
+      "alt": [
+        "Nothing exciting happens around here.",
+        "It's always quiet round here."
+      ]
+    },
+    {
+      "id": "hp-02",
+      "chapter": "ch01",
+      "text": "That's rather odd, isn't it?",
+      "ja": "それ、ちょっと変じゃない？",
+      "textbook": "That seems quite strange.",
+      "pronunciationTip": "ザッツ ラーザ オッド イズント イット（rather は英音で長めの「ラーザ」、t ははっきり発音）",
+      "nuance": "イギリス英語らしい控えめな違和感の伝え方。rather＋付加疑問文で上品かつ親しみやすい響きになる。",
+      "casual": 2,
+      "alt": [
+        "That's a bit strange, isn't it?",
+        "Something feels a bit off."
+      ]
+    },
+    {
+      "id": "hp-03",
+      "chapter": "ch01",
+      "text": "Don't ask questions.",
+      "ja": "余計な質問はするな。",
+      "textbook": "Please do not ask any questions.",
+      "pronunciationTip": "ドウント アースク クエスチョンズ（英音の ask は長母音の「アースク」）",
+      "nuance": "厳しい大人や秘密を隠したい相手がよく使う短い命令文。英音では ask の a が「アー」と深く響く。",
+      "casual": 2,
+      "alt": [
+        "Stop asking so many questions.",
+        "Just do as you're told."
+      ]
+    },
+    {
+      "id": "hp-04",
+      "chapter": "ch01",
+      "text": "There's a letter for you.",
+      "ja": "君宛てに手紙が来ているよ。",
+      "textbook": "You have received a letter.",
+      "pronunciationTip": "ゼアズ ア レタ フォー ユー（letter の t は弾かずはっきり「レタ」、語尾 r は発音しない）",
+      "nuance": "日常の郵便やメッセージ到着を知らせる基本表現。イギリス英語では letter の t をクリアに発音するのが特徴。",
+      "casual": 2,
+      "alt": [
+        "You've got post.",
+        "This letter is addressed to you."
+      ]
+    },
+    {
+      "id": "hp-05",
+      "chapter": "ch01",
+      "text": "Give it back! It's mine.",
+      "ja": "返してよ！僕のだよ。",
+      "textbook": "Please return that to me because it belongs to me.",
+      "pronunciationTip": "ギヴ イット バック イッツ マイン（Give it はつながって「ギヴィット」）",
+      "nuance": "取り上げられたものを取り返したいときの直球表現。子ども同士だけでなく家族や友達との軽いやり取りにも使える。",
+      "casual": 3,
+      "alt": [
+        "Hand it over, it's mine.",
+        "Hey, that belongs to me."
+      ]
+    },
+    {
+      "id": "hp-06",
+      "chapter": "ch01",
+      "text": "I can't believe my eyes.",
+      "ja": "自分の目が信じられないよ。",
+      "textbook": "I am completely amazed by what I see.",
+      "pronunciationTip": "アイ カーント ビリーヴ マイ アイズ（英音の can't は「カーント」と長く低く響く）",
+      "nuance": "予想外の光景や奇跡のような出来事を目にしたときの定番フレーズ。英音の can't は「カーント」で肯定の can と区別しやすい。",
+      "casual": 2,
+      "alt": [
+        "I can hardly believe this.",
+        "Are you seeing this?"
+      ]
+    },
+    {
+      "id": "hp-07",
+      "chapter": "ch01",
+      "text": "You've got to be joking.",
+      "ja": "冗談でしょう。",
+      "textbook": "I find that very hard to believe.",
+      "pronunciationTip": "ユーヴ ゴット トゥ ビー ジョウキング（英音の got は口を丸く「ゴット」）",
+      "nuance": "ありえない話を聞いたときの自然なリアクション。イギリス英語では You have got to の短縮形 You've got to をよく使う。",
+      "casual": 3,
+      "alt": [
+        "You must be joking.",
+        "You're having me on."
+      ]
+    },
+    {
+      "id": "hp-08",
+      "chapter": "ch01",
+      "text": "What on earth is going on?",
+      "ja": "一体全体どうなっているんだ？",
+      "textbook": "Could you explain what is happening?",
+      "pronunciationTip": "ウォット オン アース イズ ゴウイング オン（what の o は丸く「ウォット」、earth は r を巻かず「アース」）",
+      "nuance": "混乱した状況で「一体何が？」と強める英国でも大定番の表現。強いスラングを使わずに驚きを出せる。",
+      "casual": 2,
+      "alt": [
+        "What's going on here?",
+        "What in the world is happening?"
+      ]
+    },
+    {
+      "id": "hp-09",
+      "chapter": "ch01",
+      "text": "I'm afraid there's been a mistake.",
+      "ja": "申し訳ないのですが、何か間違いがあるようです。",
+      "textbook": "I think an error has occurred.",
+      "pronunciationTip": "アイム アフレイド ゼアズ ビーン ア ミステイク（been は英音で長めの「ビーン」）",
+      "nuance": "イギリス英語で非常によく使われる丁寧な前置き I'm afraid...。ホテルやお店、仕事で間違いを指摘するときに万能。",
+      "casual": 1,
+      "alt": [
+        "I think you've got the wrong person.",
+        "There must be some sort of mix-up."
+      ]
+    },
+    {
+      "id": "hp-10",
+      "chapter": "ch01",
+      "text": "It's time you knew the truth.",
+      "ja": "そろそろ真実を知る時だよ。",
+      "textbook": "Now is the right time for you to learn the truth.",
+      "pronunciationTip": "イッツ タイム ユー ニュー ザ トゥルース（knew は「ニュー」と澄んだ音）",
+      "nuance": "It's time + 過去形で「もう〜してもいい頃だ」という重要文法。秘密を打ち明ける場面だけでなく日常でもよく使う。",
+      "casual": 2,
+      "alt": [
+        "You deserve to know the truth.",
+        "It's high time we told you."
+      ]
+    },
+    {
+      "id": "hp-11",
+      "chapter": "ch02",
+      "text": "Come along, we haven't got all day.",
+      "ja": "さあ早く、一日中かけてはいられないよ。",
+      "textbook": "Please hurry up, as we have limited time.",
+      "pronunciationTip": "カム アロング ウィ ハヴント ゴット オール デイ（all は深めの「オール」）",
+      "nuance": "Come along は「さあ来て」「急いで」というイギリスらしい促し表現。haven't got も英国で定番の「持っていない」。",
+      "casual": 2,
+      "alt": [
+        "Come on, let's get moving.",
+        "Hurry up, we're short on time."
+      ]
+    },
+    {
+      "id": "hp-12",
+      "chapter": "ch02",
+      "text": "Excuse me, could you help me?",
+      "ja": "すみません、ちょっと助けていただけますか？",
+      "textbook": "Pardon me, would you be able to assist me?",
+      "pronunciationTip": "イクスキューズ ミー クッジュー ヘルプ ミー（could you はつながって「クッジュー」）",
+      "nuance": "駅や街中で道を聞くときの基本にして最強の礼儀正しい表現。イギリスではまず Excuse me で優しく切り出すのが好印象。",
+      "casual": 1,
+      "alt": [
+        "Sorry to bother you, could you help?",
+        "Excuse me, do you mind helping me?"
+      ]
+    },
+    {
+      "id": "hp-13",
+      "chapter": "ch02",
+      "text": "Where do I catch the train?",
+      "ja": "その電車はどこから乗れますか？",
+      "textbook": "Which platform does the train depart from?",
+      "pronunciationTip": "ウェア ドゥ アイ キャッチ ザ トレイン（where は語尾の r を巻かず「ウェア」）",
+      "nuance": "旅行や出張の駅でそのまま使える実用表現。take だけでなく catch the train もネイティブの定番。",
+      "casual": 2,
+      "alt": [
+        "Which platform is it?",
+        "How do I get to the platform?"
+      ]
+    },
+    {
+      "id": "hp-14",
+      "chapter": "ch02",
+      "text": "Best do it at a bit of a run.",
+      "ja": "少し走りながらやったほうがいいよ。",
+      "textbook": "It is better to do it while running slightly.",
+      "pronunciationTip": "ベスト ドゥ イット アット ア ビット オヴ ア ラン（a bit of a が軽くつながる）",
+      "nuance": "イギリス英語でよく見られる Best + 動詞（〜したほうがいい）の省略形。少し緊張している相手の背中を優しく押す言い方。",
+      "casual": 3,
+      "alt": [
+        "You'd better take a running start.",
+        "It's easier if you jog a bit."
+      ]
+    },
+    {
+      "id": "hp-15",
+      "chapter": "ch02",
+      "text": "Mind if I sit here?",
+      "ja": "ここに座ってもいい？",
+      "textbook": "Would you mind if I took this seat?",
+      "pronunciationTip": "マインド イフ アイ シット ヒア（Mind if はつながって「マインディフ」）",
+      "nuance": "電車やカフェで相席をお願いするときの自然なひとこと。Do you を省くことで同年代や親しみやすい距離感になる。",
+      "casual": 2,
+      "alt": [
+        "Is anyone sitting here?",
+        "Is this seat taken?"
+      ]
+    },
+    {
+      "id": "hp-16",
+      "chapter": "ch02",
+      "text": "Everywhere else is full.",
+      "ja": "他の席はどこもいっぱいでさ。",
+      "textbook": "All the other seats are occupied.",
+      "pronunciationTip": "エヴリウェア エルス イズ フル（everywhere の語尾 r は発音しない）",
+      "nuance": "相席やレストランで理由を添えるときにぴったり。everywhere else（他のあらゆる場所）は応用範囲が広い。",
+      "casual": 2,
+      "alt": [
+        "There are no other seats left.",
+        "The rest of the carriage is packed."
+      ]
+    },
+    {
+      "id": "hp-17",
+      "chapter": "ch02",
+      "text": "Would you like anything from the trolley?",
+      "ja": "車内販売から何かいかがですか？",
+      "textbook": "Would you like to buy any snacks or drinks?",
+      "pronunciationTip": "ウッジュー ライク エニシング フロム ザ トロリー（trolley は英音で丸い o の「トロリー」）",
+      "nuance": "trolley はイギリス英語で「ワゴン・カート・車内販売のカート」（米語は cart）。英国のスーパーや鉄道で必ず聞く単語。",
+      "casual": 1,
+      "alt": [
+        "Can I get you anything?",
+        "Fancy a snack or a drink?"
+      ]
+    },
+    {
+      "id": "hp-18",
+      "chapter": "ch02",
+      "text": "We'll take the lot.",
+      "ja": "全部もらうよ。",
+      "textbook": "We would like to buy all of them.",
+      "pronunciationTip": "ウィル テイク ザ ロット（lot の o は口を丸めて「ロット」、t をはっきり）",
+      "nuance": "the lot はイギリス英語で「全部・そっくりそのまま」という意味の超定番口語。気前よく買い物をするときに粋に決まる。",
+      "casual": 3,
+      "alt": [
+        "We'll have all of them.",
+        "I'll take everything."
+      ]
+    },
+    {
+      "id": "hp-19",
+      "chapter": "ch02",
+      "text": "Nice to meet you, mate.",
+      "ja": "よろしくな、相棒。",
+      "textbook": "It is a pleasure to meet you.",
+      "pronunciationTip": "ナイス トゥ ミート ユー メイト（mate は「メイト」、語尾 t は軽く止めても自然）",
+      "nuance": "mate はイギリス英語で「友達・相棒・君」を表す親しみの呼びかけ。初対面でも気が合いそうな相手にさらっと使える。",
+      "casual": 3,
+      "alt": [
+        "Good to meet you.",
+        "Pleased to meet you."
+      ]
+    },
+    {
+      "id": "hp-20",
+      "chapter": "ch02",
+      "text": "We'll be arriving shortly.",
+      "ja": "まもなく到着します。",
+      "textbook": "We are going to reach our destination soon.",
+      "pronunciationTip": "ウィル ビー アライヴィング ショートリー（shortly の r は巻かず長めの「ショートリー」）",
+      "nuance": "電車や飛行機のアナウンス、友人との移動中にも使える上品な表現。shortly は soon より少し丁寧で落ち着いた響き。",
+      "casual": 1,
+      "alt": [
+        "We're nearly there.",
+        "We'll be there in a minute."
+      ]
+    },
+    {
+      "id": "hp-21",
+      "chapter": "ch03",
+      "text": "Blimey, look at the size of that!",
+      "ja": "うわあ、あれの大きさをみろよ！",
+      "textbook": "Goodness, that is extraordinarily large.",
+      "pronunciationTip": "ブライミー ルック アット ザ サイズ オヴ ザット（Blimey は最初の「ブライ」を強めに）",
+      "nuance": "Blimey! はイギリス英語の愛嬌ある驚きの感嘆詞。強い汚い言葉を使わず、素直な驚きを可愛く表せる。",
+      "casual": 3,
+      "alt": [
+        "Whoa, that's massive!",
+        "Look how huge that is!"
+      ]
+    },
+    {
+      "id": "hp-22",
+      "chapter": "ch03",
+      "text": "That's brilliant!",
+      "ja": "それ、最高だね！",
+      "textbook": "That is wonderful news.",
+      "pronunciationTip": "ザッツ ブリリアント（英音は語尾の t まで軽やかに「ブリリアント」）",
+      "nuance": "イギリス英語で最もよく使う褒め言葉のひとつ。アメリカの awesome にあたり、良いアイデアや嬉しい知らせに万能。",
+      "casual": 2,
+      "alt": [
+        "That's fantastic!",
+        "How marvellous!"
+      ]
+    },
+    {
+      "id": "hp-23",
+      "chapter": "ch03",
+      "text": "Welcome to your new home.",
+      "ja": "新しい我が家へようこそ。",
+      "textbook": "We are glad to welcome you to this place.",
+      "pronunciationTip": "ウェルカム トゥ ヨー ニュー ホウム（home は英音で少し丸い「ホウム」）",
+      "nuance": "引っ越しや新生活、チームへの加入をあたたかく迎える定番表現。相手の緊張をほぐす優しさがある。",
+      "casual": 2,
+      "alt": [
+        "Make yourself at home.",
+        "Glad to have you here."
+      ]
+    },
+    {
+      "id": "hp-24",
+      "chapter": "ch03",
+      "text": "I'm a bit nervous, to be honest.",
+      "ja": "正直なところ、ちょっと緊張してるんだ。",
+      "textbook": "Honestly, I feel slightly anxious.",
+      "pronunciationTip": "アイム ア ビット ナーヴァス トゥ ビー オニスト（nervous は r を巻かず「ナーヴァス」、honest は丸く「オニスト」）",
+      "nuance": "イギリス英語らしい控えめな a bit と、本音を添える to be honest の組み合わせ。初対面の相手とも距離が縮まる。",
+      "casual": 2,
+      "alt": [
+        "I've got butterflies in my stomach.",
+        "I'm slightly anxious, honestly."
+      ]
+    },
+    {
+      "id": "hp-25",
+      "chapter": "ch03",
+      "text": "You'll fit right in.",
+      "ja": "すぐになじめるよ。",
+      "textbook": "You will adapt to this group very easily.",
+      "pronunciationTip": "ユール フィット ライト イン（fit right in がリズミカルにつながる）",
+      "nuance": "新しい職場や学校で不安になっている人を安心させる最高の励まし。right を入れることで「ぴったり・すぐに」の感じが出る。",
+      "casual": 2,
+      "alt": [
+        "You'll settle in no time.",
+        "Everyone's going to like you."
+      ]
+    },
+    {
+      "id": "hp-26",
+      "chapter": "ch03",
+      "text": "I can tell the wrong sort for myself.",
+      "ja": "付き合うべきじゃない相手くらい、自分で判断できるよ。",
+      "textbook": "I am capable of judging people's character on my own.",
+      "pronunciationTip": "アイ キャン テル ザ ロング ソート フォー マイセルフ（sort は r を巻かず「ソート」）",
+      "nuance": "the wrong sort はイギリス英語で「良くないタイプの人たち」。自分の価値観を静かに、しかしきっぱり示す大人の表現。",
+      "casual": 2,
+      "alt": [
+        "I can choose my own friends.",
+        "I'm a good judge of character."
+      ]
+    },
+    {
+      "id": "hp-27",
+      "chapter": "ch03",
+      "text": "Dig in, everyone!",
+      "ja": "さあみんな、どんどん食べて！",
+      "textbook": "Please start eating, everyone.",
+      "pronunciationTip": "ディグ イン エヴリワン（Dig in がつながって「ディギン」）",
+      "nuance": "食卓でごちそうを前にしたときの元気なひとこと。ホームパーティーや友人との食事でそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "Help yourselves!",
+        "Tuck in, everyone!"
+      ]
+    },
+    {
+      "id": "hp-28",
+      "chapter": "ch03",
+      "text": "This looks absolutely lovely.",
+      "ja": "これ、すごくおいしそう（素敵）だね。",
+      "textbook": "This appears to be very nice.",
+      "pronunciationTip": "ディス ルックス アブソルートリー ラヴリー（lovely は「ラヴリー」）",
+      "nuance": "lovely はイギリス英語の万能な褒め言葉。料理・天気・人柄・贈り物まで何でも品よく褒められる。",
+      "casual": 2,
+      "alt": [
+        "This looks delicious.",
+        "What a lovely spread!"
+      ]
+    },
+    {
+      "id": "hp-29",
+      "chapter": "ch03",
+      "text": "Watch your step on the stairs.",
+      "ja": "階段、足元に気をつけて。",
+      "textbook": "Please be careful while walking up the stairs.",
+      "pronunciationTip": "ウォッチ ヨー ステップ オン ザ ステアーズ（watch は丸い「ウォッチ」、stairs は「ステアーズ」）",
+      "nuance": "動く階段や段差の多い場所で相手を気遣う定番表現。Mind your step もイギリス英語で非常によく使われる。",
+      "casual": 2,
+      "alt": [
+        "Mind your step.",
+        "Careful on the stairs."
+      ]
+    },
+    {
+      "id": "hp-30",
+      "chapter": "ch03",
+      "text": "It's been a long day.",
+      "ja": "長い一日だったね。",
+      "textbook": "Today has been quite tiring.",
+      "pronunciationTip": "イッツ ビーン ア ロング デイ（been は「ビーン」、long は丸く「ロング」）",
+      "nuance": "疲れと充実感が混ざった一日の終わりにしみじみ言う定番表現。仕事終わりや旅行の夜にもぴったり。",
+      "casual": 2,
+      "alt": [
+        "What a day it's been.",
+        "I'm knackered after today."
+      ]
+    },
+    {
+      "id": "hp-31",
+      "chapter": "ch04",
+      "text": "Pay close attention, please.",
+      "ja": "よく注意して聞いてください。",
+      "textbook": "Please listen very carefully.",
+      "pronunciationTip": "ペイ クロウス アテンション プリーズ（close は濁らず「クロウス」）",
+      "nuance": "授業やプレゼン、大事な手順を説明するときの引き締め表現。close を入れることで集中を促すニュアンスが強まる。",
+      "casual": 1,
+      "alt": [
+        "Listen carefully, please.",
+        "Keep your eyes on this."
+      ]
+    },
+    {
+      "id": "hp-32",
+      "chapter": "ch04",
+      "text": "You're saying it wrong.",
+      "ja": "言い方が間違ってるよ。",
+      "textbook": "Your pronunciation is not quite correct.",
+      "pronunciationTip": "ヨー セイング イット ロング（saying it が滑らかにつながる）",
+      "nuance": "発音や言葉遣いを指摘するときのストレートな表現。語学学習や友達同士のツッコミにもそのまま使える。",
+      "casual": 3,
+      "alt": [
+        "That's not quite how you say it.",
+        "You've got the pronunciation slightly off."
+      ]
+    },
+    {
+      "id": "hp-33",
+      "chapter": "ch04",
+      "text": "Let me show you how it's done.",
+      "ja": "どうやってやるか見せてあげるよ。",
+      "textbook": "Allow me to demonstrate the proper method.",
+      "pronunciationTip": "レット ミー ショウ ユー ハウ イッツ ダン（how it's がつながって「ハウィッツ」）",
+      "nuance": "少し自信満々に、あるいは親切にお手本を見せるときの決まり文句。スポーツや料理、仕事の指導でも大活躍。",
+      "casual": 2,
+      "alt": [
+        "Watch how I do it.",
+        "Here, I'll show you."
+      ]
+    },
+    {
+      "id": "hp-34",
+      "chapter": "ch04",
+      "text": "Have another go.",
+      "ja": "もう一回やってごらん。",
+      "textbook": "Please try doing it one more time.",
+      "pronunciationTip": "ハヴ アナザ ゴウ（another は語尾の r を巻かず「アナザ」）",
+      "nuance": "have a go は「試してみる」という超頻出のイギリス英語。失敗した相手を優しく励ますときにぴったり。",
+      "casual": 2,
+      "alt": [
+        "Give it another try.",
+        "Try it once more."
+      ]
+    },
+    {
+      "id": "hp-35",
+      "chapter": "ch04",
+      "text": "Spot on! Well done.",
+      "ja": "ドンピシャ！よくやったね。",
+      "textbook": "That is completely correct. Good job.",
+      "pronunciationTip": "スポット オン ウェル ダン（spot on はつながって「スポトン」）",
+      "nuance": "spot on はイギリス英語で「まさに的確・完璧」という最高の褒め言葉。クイズや仕事で正解したときに大活躍する。",
+      "casual": 2,
+      "alt": [
+        "Exactly right! Good job.",
+        "You nailed it!"
+      ]
+    },
+    {
+      "id": "hp-36",
+      "chapter": "ch04",
+      "text": "Rules are there for a reason.",
+      "ja": "ルールにはちゃんと理由があるんだ。",
+      "textbook": "Regulations exist for an important purpose.",
+      "pronunciationTip": "ルールズ アー ゼア フォー ア リーズン（for a がつながって「フォーラ」）",
+      "nuance": "無茶をしようとする相手をたしなめる落ち着いた表現。学校・家庭・職場どこでも使える汎用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We have rules for a good reason.",
+        "There's a reason we follow the rules."
+      ]
+    },
+    {
+      "id": "hp-37",
+      "chapter": "ch04",
+      "text": "That's completely out of bounds.",
+      "ja": "そこは完全に立ち入り禁止だよ。",
+      "textbook": "Entry to that area is strictly forbidden.",
+      "pronunciationTip": "ザッツ コンプリートリー アウト オヴ バウンズ（out of がつながって「アウトヴ」）",
+      "nuance": "out of bounds は英国の学校や施設で「立ち入り禁止区域」を指す定番語。比喩的に「許されない言動」にも使える。",
+      "casual": 2,
+      "alt": [
+        "That area is strictly off-limits.",
+        "We're not allowed in there."
+      ]
+    },
+    {
+      "id": "hp-38",
+      "chapter": "ch04",
+      "text": "Don't take it personally.",
+      "ja": "個人的に気に病まないで。",
+      "textbook": "Please do not feel personally offended.",
+      "pronunciationTip": "ドウント テイク イット パーソナリー（personally は r を巻かず「パーソナリー」）",
+      "nuance": "厳しい先生や上司に叱られた友達をフォローするときの定番。相手を慰める大人なひとこと。",
+      "casual": 2,
+      "alt": [
+        "Try not to let it get to you.",
+        "It's nothing against you."
+      ]
+    },
+    {
+      "id": "hp-39",
+      "chapter": "ch04",
+      "text": "I'm terribly sorry about that.",
+      "ja": "その件は本当に申し訳ありません。",
+      "textbook": "I apologise sincerely for what happened.",
+      "pronunciationTip": "アイム テリブリー ソリー アバウト ザット（sorry は英音で丸く「ソリー」）",
+      "nuance": "terribly sorry はイギリス英語らしい丁寧で心のこもった謝罪。ちょっとした失敗から真剣なお詫びまで品よく使える。",
+      "casual": 1,
+      "alt": [
+        "I'm awfully sorry.",
+        "I really apologise for that."
+      ]
+    },
+    {
+      "id": "hp-40",
+      "chapter": "ch04",
+      "text": "Practice makes perfect, after all.",
+      "ja": "結局のところ、練習あるのみだからね。",
+      "textbook": "Regular practice leads to mastery.",
+      "pronunciationTip": "プラクティス メイクス パーフェクト アーフタ オール（after は英音で長めの「アーフタ」）",
+      "nuance": "ことわざに after all を添えることで、会話の中で押しつけがましくなく前向きに締めくくれる。",
+      "casual": 2,
+      "alt": [
+        "You'll get the hang of it soon.",
+        "Keep at it and you'll get there."
+      ]
+    },
+    {
+      "id": "hp-41",
+      "chapter": "ch05",
+      "text": "Keep your eye on the ball.",
+      "ja": "ボールから目を離すな。",
+      "textbook": "Stay focused on your target.",
+      "pronunciationTip": "キープ ヨー アイ オン ザ ボール（ball は深めの「ボール」）",
+      "nuance": "スポーツの試合だけでなく、ビジネスや勉強で「大事な目標に集中しろ」という比喩でも非常によく使われる。",
+      "casual": 2,
+      "alt": [
+        "Stay focused on the goal.",
+        "Don't lose sight of what matters."
+      ]
+    },
+    {
+      "id": "hp-42",
+      "chapter": "ch05",
+      "text": "You're a natural at this!",
+      "ja": "これ、天性の才能があるよ！",
+      "textbook": "You have a natural talent for this activity.",
+      "pronunciationTip": "ヨー ア ナチュラル アット ディス（natural は「ナチュラル」）",
+      "nuance": "初めて挑戦したのに驚くほどうまくできた相手を褒める最高のフレーズ。スポーツ・料理・語学など何にでも使える。",
+      "casual": 2,
+      "alt": [
+        "You've got a real knack for this.",
+        "You were born to do this."
+      ]
+    },
+    {
+      "id": "hp-43",
+      "chapter": "ch05",
+      "text": "Look out! Right behind you!",
+      "ja": "危ない！すぐ後ろだよ！",
+      "textbook": "Be careful, something is directly behind you.",
+      "pronunciationTip": "ルック アウト ライト ビハインド ユー（Look out はつながって「ルッカウト」）",
+      "nuance": "とっさの危険を知らせる瞬発フレーズ。Watch out! と並んで覚えておくと旅行やスポーツで役立つ。",
+      "casual": 3,
+      "alt": [
+        "Watch out behind you!",
+        "Heads up!"
+      ]
+    },
+    {
+      "id": "hp-44",
+      "chapter": "ch05",
+      "text": "That was a close call.",
+      "ja": "危ないところだったね。",
+      "textbook": "We narrowly avoided a dangerous situation.",
+      "pronunciationTip": "ザット ワズ ア クロウス コール（close は「クロウス」、call は深めの「コール」）",
+      "nuance": "ギリギリで助かった・間に合ったときの定番表現。イギリスでは That was a close shave と言うこともある。",
+      "casual": 2,
+      "alt": [
+        "That was way too close.",
+        "Phew, we barely made it."
+      ]
+    },
+    {
+      "id": "hp-45",
+      "chapter": "ch05",
+      "text": "Stick together, all right?",
+      "ja": "離れずに一緒に行動しよう、いい？",
+      "textbook": "Let us stay close to one another, okay?",
+      "pronunciationTip": "スティック トゥゲザ オール ライト（together は語尾 r を巻かず「トゥゲザ」）",
+      "nuance": "人混みや慣れない場所、チーム行動のときに必ず使える頼もしい表現。all right? は確認の優しい語尾。",
+      "casual": 2,
+      "alt": [
+        "Let's stay together, okay?",
+        "Don't wander off on your own."
+      ]
+    },
+    {
+      "id": "hp-46",
+      "chapter": "ch05",
+      "text": "I've got your back.",
+      "ja": "後ろは任せて（味方だよ）。",
+      "textbook": "You can count on my full support.",
+      "pronunciationTip": "アイヴ ゴット ヨー バック（got your はつながって「ゴッチョー」）",
+      "nuance": "仲間との信頼関係を一言で表す力強い表現。困っている友達や同僚を安心させたいときに使える。",
+      "casual": 3,
+      "alt": [
+        "I'm right behind you.",
+        "You can count on me."
+      ]
+    },
+    {
+      "id": "hp-47",
+      "chapter": "ch05",
+      "text": "We did it! What a match!",
+      "ja": "やったぞ！なんて試合だ！",
+      "textbook": "We succeeded! That was an exciting game.",
+      "pronunciationTip": "ウィ ディッド イット ウォット ア マッチ（did it は「ディディット」、what a は「ウォタ」）",
+      "nuance": "イギリス英語では試合を game だけでなく match と言うことが多い（サッカーやテニス等）。勝利の喜びを分かち合う表現。",
+      "casual": 3,
+      "alt": [
+        "We pulled it off!",
+        "What a brilliant game!"
+      ]
+    },
+    {
+      "id": "hp-48",
+      "chapter": "ch05",
+      "text": "Fair play to you.",
+      "ja": "あっぱれだよ、見事だね。",
+      "textbook": "You deserve credit for doing so well.",
+      "pronunciationTip": "フェア プレイ トゥ ユー（fair は r を巻かず「フェア」）",
+      "nuance": "イギリス英語特有の「大したものだ・感心したよ」という称賛の決まり文句。相手を素直に認めるかっこいい表現。",
+      "casual": 2,
+      "alt": [
+        "Credit where it's due.",
+        "Hats off to you."
+      ]
+    },
+    {
+      "id": "hp-49",
+      "chapter": "ch05",
+      "text": "Don't get too cocky.",
+      "ja": "あんまり調子に乗るなよ。",
+      "textbook": "Try not to become overconfident.",
+      "pronunciationTip": "ドウント ゲット トゥー コッキー（cocky は丸い o で「コッキー」）",
+      "nuance": "うまくいった友達に軽くクギを刺すユーモラスな表現。親しい間柄でのツッコミとして自然。",
+      "casual": 3,
+      "alt": [
+        "Don't let it go to your head.",
+        "Stay humble, mate."
+      ]
+    },
+    {
+      "id": "hp-50",
+      "chapter": "ch05",
+      "text": "That's the spirit!",
+      "ja": "その意気だよ！",
+      "textbook": "That is the right attitude to have.",
+      "pronunciationTip": "ザッツ ザ スピリット（spirit はクリアに「スピリット」）",
+      "nuance": "前向きな発言ややる気を見せた相手を明るく後押しする定番フレーズ。子どもから大人まで広く使える。",
+      "casual": 2,
+      "alt": [
+        "Now you're talking!",
+        "Good on you!"
+      ]
+    },
+    {
+      "id": "hp-51",
+      "chapter": "ch06",
+      "text": "Something doesn't add up.",
+      "ja": "どうもつじつまが合わないな。",
+      "textbook": "There is something inconsistent about this.",
+      "pronunciationTip": "サムシング ダズント アッド アップ（add up がつながって「アダップ」）",
+      "nuance": "謎解きや仕事の数字・話の食い違いに気づいたときの超定番表現。直感的な違和感をスマートに言える。",
+      "casual": 2,
+      "alt": [
+        "This doesn't make sense.",
+        "Something's not quite right here."
+      ]
+    },
+    {
+      "id": "hp-52",
+      "chapter": "ch06",
+      "text": "Keep your voice down.",
+      "ja": "声を落として（静かにして）。",
+      "textbook": "Please speak more quietly.",
+      "pronunciationTip": "キープ ヨー ヴォイス ダウン（your は弱く「ヨ」）",
+      "nuance": "図書館やひそひそ話の場面で「もう少し小声で」と伝える実用フレーズ。命令形でもトーンを落とせば優しい。",
+      "casual": 2,
+      "alt": [
+        "Lower your voice a bit.",
+        "Shh, not so loud."
+      ]
+    },
+    {
+      "id": "hp-53",
+      "chapter": "ch06",
+      "text": "I shouldn't have said that.",
+      "ja": "今の、言わなきゃよかったな。",
+      "textbook": "I regret mentioning that information.",
+      "pronunciationTip": "アイ シュドゥント ハヴ セッド ザット（shouldn't have は会話で「シュドゥントヴ」）",
+      "nuance": "うっかり秘密を漏らしたり失言したりしたときの後悔表現。shouldn't have + 過去分詞の重要文法がそのまま身につく。",
+      "casual": 2,
+      "alt": [
+        "I wish I hadn't brought that up.",
+        "Oops, I let that slip."
+      ]
+    },
+    {
+      "id": "hp-54",
+      "chapter": "ch06",
+      "text": "Let's look it up in the library.",
+      "ja": "図書館で調べてみようよ。",
+      "textbook": "Let us research this topic at the library.",
+      "pronunciationTip": "レッツ ルック イット アップ イン ザ ライブラリー（look it up が「ルキタップ」）",
+      "nuance": "look up は辞書・本・ネットで情報を調べる基本句動詞。分からないことがあるときの建設的な提案に使える。",
+      "casual": 2,
+      "alt": [
+        "Let's check the books.",
+        "We should do some research on this."
+      ]
+    },
+    {
+      "id": "hp-55",
+      "chapter": "ch06",
+      "text": "Wait a tick, I've read about this!",
+      "ja": "ちょっと待って、これ読んだことあるよ！",
+      "textbook": "Hold on a moment, I remember reading about this.",
+      "pronunciationTip": "ウェイト ア ティック アイヴ レッド アバウト ディス（wait a は「ウェイタ」、read 過去分詞は「レッド」）",
+      "nuance": "Wait a tick / Hang on a sec はイギリス英語の軽快な「ちょっと待って」。ひらめいた瞬間にぴったり。",
+      "casual": 3,
+      "alt": [
+        "Hold on, this rings a bell!",
+        "Wait a second, I know this!"
+      ]
+    },
+    {
+      "id": "hp-56",
+      "chapter": "ch06",
+      "text": "What do you reckon?",
+      "ja": "君はどう思う？",
+      "textbook": "What is your opinion on this matter?",
+      "pronunciationTip": "ウォット ドゥ ユー レコン（reckon は短く「レコン」）",
+      "nuance": "reckon はイギリス英語で think に代わって大活躍する動詞。相手の意見を気軽に尋ねるときにとても英国らしい。",
+      "casual": 3,
+      "alt": [
+        "What do you make of it?",
+        "What's your take on this?"
+      ]
+    },
+    {
+      "id": "hp-57",
+      "chapter": "ch06",
+      "text": "Don't jump to conclusions.",
+      "ja": "早合点しないで。",
+      "textbook": "Please do not make a hasty judgement.",
+      "pronunciationTip": "ドウント ジャンプ トゥ コンクルージョンズ（jump to は軽くつながる）",
+      "nuance": "証拠が揃う前に決めつけそうな相手を落ち着かせる定番表現。議論やミステリー、仕事の判断でも役立つ。",
+      "casual": 2,
+      "alt": [
+        "Let's not get ahead of ourselves.",
+        "We don't have all the facts yet."
+      ]
+    },
+    {
+      "id": "hp-58",
+      "chapter": "ch06",
+      "text": "That's a load of rubbish.",
+      "ja": "そんなのまったくのでたらめだよ。",
+      "textbook": "That statement is completely untrue.",
+      "pronunciationTip": "ザッツ ア ロウド オヴ ラビッシュ（rubbish は英音で「ラビッシュ」）",
+      "nuance": "rubbish はイギリス英語で「ゴミ・くだらない話」（米語は trash / nonsense）。噂話やデマを一蹴するときに定番。",
+      "casual": 3,
+      "alt": [
+        "That's complete nonsense.",
+        "I don't buy that for a second."
+      ]
+    },
+    {
+      "id": "hp-59",
+      "chapter": "ch06",
+      "text": "We need to get to the bottom of this.",
+      "ja": "この件の真相を突き止めないと。",
+      "textbook": "We must discover the true cause of this situation.",
+      "pronunciationTip": "ウィ ニード トゥ ゲット トゥ ザ ボトム オヴ ディス（bottom は英音で丸い o と明確な t の「ボトム」）",
+      "nuance": "get to the bottom of... は「〜の核心・真相を解明する」。トラブル解決や調査の場面でそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "We have to figure out what's really going on.",
+        "Let's find out the truth."
+      ]
+    },
+    {
+      "id": "hp-60",
+      "chapter": "ch06",
+      "text": "Promise you won't tell a soul.",
+      "ja": "誰にも言わないって約束して。",
+      "textbook": "Please promise that you will keep this strictly secret.",
+      "pronunciationTip": "プロミス ユー ウォウント テル ア ソウル（tell a がつながって「テラ」）",
+      "nuance": "not a soul で「誰ひとりとして〜ない」。秘密を打ち明ける前の定番の念押しフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Keep this between us, okay?",
+        "My lips are sealed."
+      ]
+    },
+    {
+      "id": "hp-61",
+      "chapter": "ch07",
+      "text": "We're in this together.",
+      "ja": "僕たちは一蓮托生だよ。",
+      "textbook": "We will face this challenge as a team.",
+      "pronunciationTip": "ウィア イン ディス トゥゲザ（We're in がつながって「ウィアリン」）",
+      "nuance": "一人で抱え込もうとする仲間に対して「一緒に行くよ」と寄り添うあたたかい言葉。日常でも仕事でも心強い。",
+      "casual": 2,
+      "alt": [
+        "You're not doing this alone.",
+        "We sink or swim together."
+      ]
+    },
+    {
+      "id": "hp-62",
+      "chapter": "ch07",
+      "text": "There's no turning back now.",
+      "ja": "もう引き返せないよ。",
+      "textbook": "We have passed the point of returning.",
+      "pronunciationTip": "ゼアズ ノウ ターニング バック ナウ（turning は r を巻かず「ターニング」）",
+      "nuance": "大きな決断をして踏み出した瞬間の覚悟を表す定番表現。プロジェクト始動や挑戦の場面にも使える。",
+      "casual": 2,
+      "alt": [
+        "We've come too far to stop now.",
+        "It's too late to turn back."
+      ]
+    },
+    {
+      "id": "hp-63",
+      "chapter": "ch07",
+      "text": "Stay calm and think.",
+      "ja": "落ち着いて考えるんだ。",
+      "textbook": "Please remain composed and consider your options.",
+      "pronunciationTip": "ステイ カーム アンド シンク（calm は l を読まず長めの「カーム」）",
+      "nuance": "パニックになりそうな自分を律するときや、焦る相手を落ち着かせるときのシンプルで強い言葉。",
+      "casual": 2,
+      "alt": [
+        "Take a deep breath and focus.",
+        "Don't panic, let's think this through."
+      ]
+    },
+    {
+      "id": "hp-64",
+      "chapter": "ch07",
+      "text": "You're much braver than you think.",
+      "ja": "君は自分で思っているよりずっと勇敢だよ。",
+      "textbook": "You possess far more courage than you realise.",
+      "pronunciationTip": "ヨー マッチ ブレイヴァ ザン ユー シンク（braver は語尾 r を巻かず「ブレイヴァ」）",
+      "nuance": "自信をなくした友達の背中を押す名フレーズ。much + 比較級で「ずっと〜」と強調できる。",
+      "casual": 2,
+      "alt": [
+        "You're stronger than you realise.",
+        "Give yourself more credit."
+      ]
+    },
+    {
+      "id": "hp-65",
+      "chapter": "ch07",
+      "text": "It's your move now.",
+      "ja": "今度は君の番だよ。",
+      "textbook": "It is now your turn to act.",
+      "pronunciationTip": "イッツ ヨー ムーヴ ナウ（move は長めの「ムーヴ」）",
+      "nuance": "チェスなどのボードゲームから来た表現で、交渉や人生の選択で「次の一手は君次第」という意味でも大活躍する。",
+      "casual": 2,
+      "alt": [
+        "The ball's in your court.",
+        "Over to you now."
+      ]
+    },
+    {
+      "id": "hp-66",
+      "chapter": "ch07",
+      "text": "Go on without me!",
+      "ja": "僕を置いて先に行って！",
+      "textbook": "Please continue forward without waiting for me.",
+      "pronunciationTip": "ゴウ オン ウィザウト ミー（Go on は軽くつながって「ゴウウォン」）",
+      "nuance": "冒険のクライマックスだけでなく、日常でも「準備に時間がかかるから先に行ってて！」と気軽に使える表現。",
+      "casual": 2,
+      "alt": [
+        "Go ahead, I'll catch up.",
+        "Don't wait up for me."
+      ]
+    },
+    {
+      "id": "hp-67",
+      "chapter": "ch07",
+      "text": "I won't let you down.",
+      "ja": "君の期待は裏切らないよ。",
+      "textbook": "I promise not to disappoint you.",
+      "pronunciationTip": "アイ ウォウント レット ユー ダウン（let you がつながって「レッチュー」）",
+      "nuance": "let someone down（〜をがっかりさせる）の否定形。信頼に応える決意を伝える王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You can rely on me.",
+        "I'll do my very best."
+      ]
+    },
+    {
+      "id": "hp-68",
+      "chapter": "ch07",
+      "text": "Stand up for what's right.",
+      "ja": "正しいと思うことのために立ち上がれ。",
+      "textbook": "Defend the principles that you believe are right.",
+      "pronunciationTip": "スタンド アップ フォー ウォッツ ライト（Stand up が「スタンダップ」）",
+      "nuance": "stand up for... は「〜を擁護する・守るために声を上げる」。勇気や正義感を語る上で覚えておきたい句動詞。",
+      "casual": 2,
+      "alt": [
+        "Do the right thing.",
+        "Speak up for what you believe in."
+      ]
+    },
+    {
+      "id": "hp-69",
+      "chapter": "ch07",
+      "text": "Trust your instincts.",
+      "ja": "自分の直感を信じろ。",
+      "textbook": "Have confidence in your own intuition.",
+      "pronunciationTip": "トラスト ヨー インスティンクツ（instincts は語尾まで軽く「インスティンクツ」）",
+      "nuance": "迷ったときに背中を押す短い一言。ビジネスでも人間関係でも、最終的な判断を後押しするときによく使う。",
+      "casual": 2,
+      "alt": [
+        "Go with your gut.",
+        "Follow your heart."
+      ]
+    },
+    {
+      "id": "hp-70",
+      "chapter": "ch07",
+      "text": "Everything's going to be fine.",
+      "ja": "すべてうまくいくから大丈夫だよ。",
+      "textbook": "Things will turn out well in the end.",
+      "pronunciationTip": "エヴリシングズ ゴウイング トゥ ビー ファイン（going to は会話で「ガナ」または丁寧に「ゴウイング トゥ」）",
+      "nuance": "不安な相手の心をすっと落ち着かせる定番の安心フレーズ。トーンを少し下げてゆっくり言うと説得力が増す。",
+      "casual": 2,
+      "alt": [
+        "It'll all work out.",
+        "Don't worry, we'll be all right."
+      ]
+    },
+    {
+      "id": "hp-71",
+      "chapter": "ch08",
+      "text": "Are you feeling any better?",
+      "ja": "少しは気分よくなった？",
+      "textbook": "Has your health improved since earlier?",
+      "pronunciationTip": "アー ユー フィーリング エニー ベタ（better は英音で t をはっきり「ベタ」）",
+      "nuance": "体調を崩した人や落ち込んでいた人を見舞うときの優しい声かけ。any を入れることで「少しでも」の気遣いが出る。",
+      "casual": 2,
+      "alt": [
+        "How are you holding up?",
+        "Feeling a bit better today?"
+      ]
+    },
+    {
+      "id": "hp-72",
+      "chapter": "ch08",
+      "text": "I owe you a huge thank you.",
+      "ja": "君には本当に感謝してもしきれないよ。",
+      "textbook": "I am deeply grateful for everything you have done.",
+      "pronunciationTip": "アイ オウ ユー ア ヒュージ サンク ユー（owe you が滑らかにつながる）",
+      "nuance": "ただの Thank you より一歩踏み込んで、大きな恩や助けへの感謝を伝える表現。",
+      "casual": 2,
+      "alt": [
+        "I can't thank you enough.",
+        "I owe you one, mate."
+      ]
+    },
+    {
+      "id": "hp-73",
+      "chapter": "ch08",
+      "text": "It takes real courage to stand up to friends.",
+      "ja": "友達に面と向かって止めるのは、本当の勇気がいることだよ。",
+      "textbook": "Opposing one's own friends requires great bravery.",
+      "pronunciationTip": "イット テイクス リアル カレッジ トゥ スタンド アップ トゥ フレンズ（courage は「カレッジ」）",
+      "nuance": "It takes + 名詞 + to do（〜するには…が必要だ）という超重要構文。相手の小さな勇気を称えるときに心に響く。",
+      "casual": 2,
+      "alt": [
+        "Speaking up to people you care about takes guts.",
+        "That took a lot of bravery."
+      ]
+    },
+    {
+      "id": "hp-74",
+      "chapter": "ch08",
+      "text": "Well deserved! Cheers to you.",
+      "ja": "当然の報い（ご褒美）だよ！乾杯！",
+      "textbook": "You truly earned this recognition. Congratulations.",
+      "pronunciationTip": "ウェル ディザーヴド チアーズ トゥ ユー（deserved は r を巻かず「ディザーヴド」）",
+      "nuance": "努力が報われた相手を祝福する表現。イギリス英語では Cheers! が乾杯だけでなく「ありがとう・またね」にも使われる。",
+      "casual": 2,
+      "alt": [
+        "You really earned it!",
+        "Here's to you!"
+      ]
+    },
+    {
+      "id": "hp-75",
+      "chapter": "ch08",
+      "text": "I can't believe the year's already over.",
+      "ja": "もう一年が終わるなんて信じられないよ。",
+      "textbook": "It is hard to believe how quickly this year has passed.",
+      "pronunciationTip": "アイ カーント ビリーヴ ザ イヤーズ オールレディ オウヴァ（year's は「イヤーズ」、over は「オウヴァ」）",
+      "nuance": "学期末や年末、プロジェクト完了時など、時間の早さをしみじみ語り合う万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Where did the time go?",
+        "This year has flown by."
+      ]
+    },
+    {
+      "id": "hp-76",
+      "chapter": "ch08",
+      "text": "Promise you'll write to me.",
+      "ja": "手紙（連絡）くれるって約束してね。",
+      "textbook": "Please make sure to send me letters regularly.",
+      "pronunciationTip": "プロミス ユール ライト トゥ ミー（write to の t は重なって1回で軽く）",
+      "nuance": "長期休みや引っ越しでしばらく離れる友達との別れ際にぴったり。手紙だけでなくメールやメッセージにも使える。",
+      "casual": 2,
+      "alt": [
+        "Make sure you stay in touch.",
+        "Don't forget to drop me a line."
+      ]
+    },
+    {
+      "id": "hp-77",
+      "chapter": "ch08",
+      "text": "It feels strange to be leaving.",
+      "ja": "ここを離れるなんて不思議な気分だよ。",
+      "textbook": "Departing from this place feels rather unusual.",
+      "pronunciationTip": "イット フィールズ ストレンジ トゥ ビー リーヴィング（leaving は長めの「リーヴィング」）",
+      "nuance": "愛着のある場所を去るときの少し切ない気持ちを表す表現。卒業・異動・旅行の最終日などにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "It's bittersweet to say goodbye.",
+        "I'm not quite ready to leave."
+      ]
+    },
+    {
+      "id": "hp-78",
+      "chapter": "ch08",
+      "text": "I'm not really going home.",
+      "ja": "本当の意味で帰るわけじゃないんだ。",
+      "textbook": "This place feels more like my true home.",
+      "pronunciationTip": "アイム ノット リアリー ゴウイング ホウム（not は丸く「ノット」、home は「ホウム」）",
+      "nuance": "「帰る場所＝自分の居場所」という深い余韻を残す一言。心から安らげる場所を見つけた喜びがにじむ。",
+      "casual": 2,
+      "alt": [
+        "This feels like my real home now.",
+        "I finally feel like I belong somewhere."
+      ]
+    },
+    {
+      "id": "hp-79",
+      "chapter": "ch08",
+      "text": "See you next term!",
+      "ja": "また次の学期に会おうね！",
+      "textbook": "I look forward to seeing you in the upcoming term.",
+      "pronunciationTip": "シー ユー ネクスト ターム（term は r を巻かず長めの「ターム」）",
+      "nuance": "イギリスの学校では「学期」を semester ではなく term と言うのが一般的。明るく前向きな別れの挨拶。",
+      "casual": 2,
+      "alt": [
+        "See you after the holidays!",
+        "Catch you next term, mate!"
+      ]
+    },
+    {
+      "id": "hp-80",
+      "chapter": "ch08",
+      "text": "It's been a brilliant year.",
+      "ja": "本当に最高の一年だったよ。",
+      "textbook": "This past year has been truly wonderful.",
+      "pronunciationTip": "イッツ ビーン ア ブリリアント イヤー（been は「ビーン」、year は「イヤー」）",
+      "nuance": "イギリス英語らしい brilliant で締めくくるあたたかい一言。一年の振り返りや感謝のメッセージにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "What an unforgettable year.",
+        "I wouldn't trade this year for anything."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "about-time",
+    "lang": "en-gb",
+    "region": "UK",
+    "tier": 1,
+    "titleJa": "アバウト・タイム 〜愛おしい時間について〜",
+    "titleOriginal": "About Time",
+    "year": 2013,
+    "genre": [
+      "ロマンス",
+      "家族・ヒューマンドラマ"
+    ],
+    "level": "初級〜中級",
+    "tagline": "かけがえのない日常と愛をイギリス英語で味わい尽くす実用80選",
+    "description": "海辺の家族との穏やかな日々、ロンドンでの恋のはじまり、不器用なやり直し、そして何気ない一日を愛おしむ生き方。『アバウト・タイム』の世界観と物語の流れに沿って、優しくて上品なイギリス英語の日常フレーズ80選を収録しました。",
+    "themeColor": "#3b2322",
+    "accentColor": "#e07a5f",
+    "bgGradient": [
+      "#1c1110",
+      "#3b2322"
+    ],
+    "motifIcon": "⏳",
+    "homageThumbnail": {
+      "status": "ready",
+      "motif": "雨上がりのロンドンの街角と赤い傘、夕陽に染まるコーンウォールの海辺、静かに時を刻む懐中時計",
+      "coverPath": "assets/covers/en-gb-about-time.png"
+    },
+    "media": {
+      "mp3Url": "audio/en-gb/about-time_full.mp3",
+      "youtubeId": "",
+      "duration": ""
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%90%E3%82%A6%E3%83%88%E3%83%BB%E3%82%BF%E3%82%A4%E3%83%A0+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "コーンウォールの穏やかな家族",
+      "icon": "🌊",
+      "desc": "海辺の暮らしや家族との何気ない会話で使うあたたかい英国表現"
+    },
+    {
+      "id": "ch02",
+      "title": "秘密の打ち明けと小さなやり直し",
+      "icon": "🕰️",
+      "desc": "信じられない話を聞くとき、やり直したいときのユーモラスな表現"
+    },
+    {
+      "id": "ch03",
+      "title": "ロンドンの新生活と初めての恋",
+      "icon": "🚇",
+      "desc": "都会での出会い・会話のきっかけ・デートに誘う自然な表現"
+    },
+    {
+      "id": "ch04",
+      "title": "不器用なアピールと距離の縮まり",
+      "icon": "☕",
+      "desc": "緊張しながら気持ちを伝えたり、相手を褒めたりするフレーズ"
+    },
+    {
+      "id": "ch05",
+      "title": "雨の日の結婚式とふたりの暮らし",
+      "icon": "☔",
+      "desc": "ハプニングを笑い飛ばし、パートナーへの愛を伝える表現"
+    },
+    {
+      "id": "ch06",
+      "title": "思いやりとすれ違いの乗り越え方",
+      "icon": "🤍",
+      "desc": "大切な人を気遣い、助け合いながら迷いを解く表現"
+    },
+    {
+      "id": "ch07",
+      "title": "父との時間、かけがえのない別れ",
+      "icon": "🏓",
+      "desc": "感謝と誇り、静かな愛情を親しい人に伝える表現"
+    },
+    {
+      "id": "ch08",
+      "title": "今日という一日を愛おしむ",
+      "icon": "☀️",
+      "desc": "平凡な毎日の中にある小さな幸せを味わうための表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "at-01",
+      "chapter": "ch01",
+      "text": "Fancy a cup of tea?",
+      "ja": "お茶でも一杯いかが？",
+      "textbook": "Would you like to have a cup of tea?",
+      "pronunciationTip": "ファンシー ア カップ オヴ ティー（cup of は会話で「カッパ」）",
+      "nuance": "イギリス英語の代名詞とも言える気さくなお誘い。Fancy...? で「〜したい気分？」と柔らかく聞ける。",
+      "casual": 3,
+      "alt": [
+        "Would you like a cuppa?",
+        "Shall I put the kettle on?"
+      ]
+    },
+    {
+      "id": "at-02",
+      "chapter": "ch01",
+      "text": "It's rather chilly out today.",
+      "ja": "今日は外がちょっと肌寒いね。",
+      "textbook": "The weather outside is somewhat cold today.",
+      "pronunciationTip": "イッツ ラーザ チリー アウト トゥデイ（rather は英音で「ラーザ」）",
+      "nuance": "イギリス人との会話の入り口である天気トークの定番。rather chilly で上品に「やや肌寒い」と表現できる。",
+      "casual": 2,
+      "alt": [
+        "It's a bit nippy outside.",
+        "Bit cold out there, isn't it?"
+      ]
+    },
+    {
+      "id": "at-03",
+      "chapter": "ch01",
+      "text": "We're a bit of an eccentric bunch.",
+      "ja": "うちはちょっと変わり者の集まりなんだ。",
+      "textbook": "My family is somewhat unconventional.",
+      "pronunciationTip": "ウィア ア ビット オヴ アン イクセントリック バンチ（eccentric は「イクセントリック」）",
+      "nuance": "自分の家族や仲間を愛情たっぷりに自虐するイギリスらしいユーモア表現。bunch は「仲間・連中」。",
+      "casual": 2,
+      "alt": [
+        "My family's a little quirky.",
+        "We're not your typical family."
+      ]
+    },
+    {
+      "id": "at-04",
+      "chapter": "ch01",
+      "text": "Make the most of the sunshine.",
+      "ja": "せっかくの晴れ間を満喫しよう。",
+      "textbook": "Take full advantage of the sunny weather.",
+      "pronunciationTip": "メイク ザ モウスト オヴ ザ サンシャイン（most of が「モウストヴ」）",
+      "nuance": "雨や曇りの多いイギリスならではの口癖。make the most of...（〜を最大限に楽しむ）は旅行や休日にも万能。",
+      "casual": 2,
+      "alt": [
+        "Enjoy the sun while it lasts.",
+        "Let's soak up the sunshine."
+      ]
+    },
+    {
+      "id": "at-05",
+      "chapter": "ch01",
+      "text": "What are your plans for the year?",
+      "ja": "今年はどんな予定があるの？",
+      "textbook": "What do you intend to do this year?",
+      "pronunciationTip": "ウォット アー ヨー プランズ フォー ザ イヤー（plans は英音で「プランズ」、year は「イヤー」）",
+      "nuance": "新年や誕生日、久々の再会で会話が自然に広がる質問。重すぎず親しみやすい聞き方。",
+      "casual": 2,
+      "alt": [
+        "Got any big plans this year?",
+        "What are you hoping to do this year?"
+      ]
+    },
+    {
+      "id": "at-06",
+      "chapter": "ch01",
+      "text": "I'm not quite sure yet.",
+      "ja": "まだはっきりとは決めてないんだ。",
+      "textbook": "I have not fully decided yet.",
+      "pronunciationTip": "アイム ノット クワイト シュア イェット（not は丸く「ノット」、sure は「シュア」）",
+      "nuance": "イギリス英語で多用される not quite（完全には〜でない）。断定を避けて柔らかい印象を与える便利な表現。",
+      "casual": 2,
+      "alt": [
+        "I haven't quite figured it out yet.",
+        "Still working that out."
+      ]
+    },
+    {
+      "id": "at-07",
+      "chapter": "ch01",
+      "text": "That went well, didn't it?",
+      "ja": "うまくいったよね、ね？",
+      "textbook": "That turned out quite successfully.",
+      "pronunciationTip": "ザット ウェント ウェル ディドゥント イット（didn't it は軽く「ディドゥンティット」）",
+      "nuance": "イベントや会話のあとに、ほっと一息つきながら同意を求める表現。皮肉っぽく使えば「やっちゃったね」にもなる英国流。",
+      "casual": 2,
+      "alt": [
+        "That wasn't too bad, was it?",
+        "I think that went pretty well."
+      ]
+    },
+    {
+      "id": "at-08",
+      "chapter": "ch01",
+      "text": "Happy New Year, everyone!",
+      "ja": "みんな、あけましておめでとう！",
+      "textbook": "Wishing everyone a wonderful new year.",
+      "pronunciationTip": "ハッピー ニュー イヤー エヴリワン（New は英音で澄んだ「ニュー」）",
+      "nuance": "家族や友人とのカウントダウンに欠かせない定番の挨拶。英音の New は「ヌー」ではなく「ニュー」と発音する。",
+      "casual": 2,
+      "alt": [
+        "Cheers to the new year!",
+        "All the best for the new year!"
+      ]
+    },
+    {
+      "id": "at-09",
+      "chapter": "ch01",
+      "text": "Can I have a quick word with you?",
+      "ja": "ちょっとだけお話してもいい？",
+      "textbook": "May I speak with you privately for a moment?",
+      "pronunciationTip": "キャン アイ ハヴ ア クイック ワード ウィズ ユー（word は r を巻かず「ワード」）",
+      "nuance": "大事な話や内緒話を切り出すときのイギリス英語の超定番。職場でも家庭でも丁寧に距離を詰められる。",
+      "casual": 2,
+      "alt": [
+        "Got a minute for a quick chat?",
+        "Could we talk for a second?"
+      ]
+    },
+    {
+      "id": "at-10",
+      "chapter": "ch01",
+      "text": "Come into the study for a moment.",
+      "ja": "ちょっと書斎に来てくれるかい。",
+      "textbook": "Please come into my office for a short while.",
+      "pronunciationTip": "カム イントゥ ザ スタディ フォー ア モウメント（moment は「モウメント」）",
+      "nuance": "study はイギリスの家庭でよくある「書斎」。落ち着いたトーンで大切な話を始めるときの自然な一言。",
+      "casual": 2,
+      "alt": [
+        "Let's step inside for a minute.",
+        "Come sit down for a moment."
+      ]
+    },
+    {
+      "id": "at-11",
+      "chapter": "ch02",
+      "text": "You're pulling my leg, right?",
+      "ja": "からかってるんでしょ？",
+      "textbook": "You are joking with me, aren't you?",
+      "pronunciationTip": "ヨー プリング マイ レッグ ライト（pulling は「プリング」）",
+      "nuance": "pull someone's leg は「人をからかう・冗談を言う」という定番イディオム。信じがたい話を聞いたときの明るいツッコミ。",
+      "casual": 3,
+      "alt": [
+        "You're having me on, aren't you?",
+        "Come off it, you're joking."
+      ]
+    },
+    {
+      "id": "at-12",
+      "chapter": "ch02",
+      "text": "I'm being completely serious.",
+      "ja": "大真面目に言ってるんだよ。",
+      "textbook": "I am telling you the absolute truth.",
+      "pronunciationTip": "アイム ビーイング コンプリートリー シアリアス（serious は「シアリアス」）",
+      "nuance": "冗談だと思われたときに「本当に本当なんだ」と念を押す表現。I'm being + 形容詞で「今この瞬間の態度」を強調できる。",
+      "casual": 2,
+      "alt": [
+        "I'm deadly serious.",
+        "No, really, I'm not joking."
+      ]
+    },
+    {
+      "id": "at-13",
+      "chapter": "ch02",
+      "text": "How on earth does that work?",
+      "ja": "一体どうやったらそんなことができるの？",
+      "textbook": "Could you explain how that functions?",
+      "pronunciationTip": "ハウ オン アース ダズ ザット ワーク（earth は「アース」、work は「ワーク」）",
+      "nuance": "仕組みがさっぱり分からないときの自然な驚き。on earth を挟むだけでイギリスらしい生き生きした疑問文になる。",
+      "casual": 2,
+      "alt": [
+        "How is that even possible?",
+        "Walk me through how that works."
+      ]
+    },
+    {
+      "id": "at-14",
+      "chapter": "ch02",
+      "text": "Give it a try and see for yourself.",
+      "ja": "試しにやって、自分の目で確かめてごらん。",
+      "textbook": "Try it yourself to confirm that it works.",
+      "pronunciationTip": "ギヴ イット ア トライ アンド シー フォー ヨーセルフ（Give it a が「ギヴィタ」）",
+      "nuance": "言葉で説明するより体験してもらいたいときの定番。see for yourself（自分で確かめる）は日常でも頻出。",
+      "casual": 2,
+      "alt": [
+        "Have a go and see what happens.",
+        "Try it out for yourself."
+      ]
+    },
+    {
+      "id": "at-15",
+      "chapter": "ch02",
+      "text": "If I could do it all over again...",
+      "ja": "もし最初からやり直せたらなあ…",
+      "textbook": "If I had the chance to repeat that experience...",
+      "pronunciationTip": "イフ アイ クッド ドゥ イット オール オウヴァ アゲイン（over again がつながる）",
+      "nuance": "誰しも一度は思う「やり直せたら」の仮定法表現。少し失敗したあとの笑い話や本音トークでよく使われる。",
+      "casual": 2,
+      "alt": [
+        "I'd love a second chance at that.",
+        "If only I could rewind that moment."
+      ]
+    },
+    {
+      "id": "at-16",
+      "chapter": "ch02",
+      "text": "That didn't quite go to plan.",
+      "ja": "ちょっと予定どおりにはいかなかったね。",
+      "textbook": "Things did not happen as we had planned.",
+      "pronunciationTip": "ザット ディドゥント クワイト ゴウ トゥ プラン（plan は英音で「プラン」）",
+      "nuance": "失敗やハプニングを大げさにせず、さりげなく受け止めるイギリス流の控えめ表現（アンダーステイトメント）。",
+      "casual": 2,
+      "alt": [
+        "Well, that went a bit sideways.",
+        "Not quite what I had in mind."
+      ]
+    },
+    {
+      "id": "at-17",
+      "chapter": "ch02",
+      "text": "Let's pretend that never happened.",
+      "ja": "今の、なかったことにしよう。",
+      "textbook": "Let us act as though that did not occur.",
+      "pronunciationTip": "レッツ プリテンド ザット ネヴァ ハプンド（never は「ネヴァ」）",
+      "nuance": "気まずい言い間違いや小さな失敗を笑って流すときの万能フレーズ。会話の空気を軽くしてくれる。",
+      "casual": 3,
+      "alt": [
+        "Forget I ever said that.",
+        "Can we rewind and try again?"
+      ]
+    },
+    {
+      "id": "at-18",
+      "chapter": "ch02",
+      "text": "You can't force someone to love you.",
+      "ja": "誰かに自分を愛させることはできないよ。",
+      "textbook": "It is impossible to make another person fall in love with you.",
+      "pronunciationTip": "ユー カーント フォース サムワン トゥ ラヴ ユー（can't は英音で「カーント」、force は「フォース」）",
+      "nuance": "恋や人間関係の本質を静かに語る一言。force A to do（Aに無理やり〜させる）は応用の効く重要表現。",
+      "casual": 2,
+      "alt": [
+        "You can't make people feel what they don't feel.",
+        "Love isn't something you can force."
+      ]
+    },
+    {
+      "id": "at-19",
+      "chapter": "ch02",
+      "text": "What would you use it for?",
+      "ja": "君ならそれを何に使う？",
+      "textbook": "For what purpose would you use that ability?",
+      "pronunciationTip": "ウォット ウッド ユー ユーズ イット フォー（would you がつながって「ウッジュー」）",
+      "nuance": "仮定の質問で盛り上がる定番フレーズ。お金や時間、特技の話題で「あなたならどうする？」と聞くときに便利。",
+      "casual": 2,
+      "alt": [
+        "What would you do with it?",
+        "How would you put it to use?"
+      ]
+    },
+    {
+      "id": "at-20",
+      "chapter": "ch02",
+      "text": "I just want to find love.",
+      "ja": "ただ、愛を見つけたいだけなんだ。",
+      "textbook": "My main wish is to meet someone to love.",
+      "pronunciationTip": "アイ ジャスト ウォント トゥ ファインド ラヴ（want to は会話で「ウォントゥ」）",
+      "nuance": "飾らない素直な願いを伝えるシンプルな英文。just を置くことで謙虚でピュアな響きになる。",
+      "casual": 2,
+      "alt": [
+        "All I want is to meet the right person.",
+        "I'd just like to fall in love."
+      ]
+    },
+    {
+      "id": "at-21",
+      "chapter": "ch03",
+      "text": "I've just moved to London.",
+      "ja": "ロンドンに引っ越してきたばかりなんです。",
+      "textbook": "I recently relocated to London.",
+      "pronunciationTip": "アイヴ ジャスト ムーヴド トゥ ロンドン（London は英音で「ランドン」に近く）",
+      "nuance": "現在完了 + just で「〜したばかり」。イギリス英語ではアメリカ英語より現在完了を好んで使う。",
+      "casual": 2,
+      "alt": [
+        "I'm fairly new to London.",
+        "I only just moved here."
+      ]
+    },
+    {
+      "id": "at-22",
+      "chapter": "ch03",
+      "text": "I'm still getting used to the Tube.",
+      "ja": "まだ地下鉄に慣れていないんだ。",
+      "textbook": "I am still adjusting to using the underground train.",
+      "pronunciationTip": "アイム スティル ゲッティング ユーズド トゥ ザ チューブ（Tube は「チューブ」）",
+      "nuance": "the Tube はロンドン地下鉄の愛称（一般には Underground）。get used to...（〜に慣れる）は新生活の必須表現。",
+      "casual": 2,
+      "alt": [
+        "I'm still finding my way around.",
+        "The Underground still confuses me a bit."
+      ]
+    },
+    {
+      "id": "at-23",
+      "chapter": "ch03",
+      "text": "Have you got a flat near work?",
+      "ja": "職場の近くにアパート借りたの？",
+      "textbook": "Do you have an apartment close to your office?",
+      "pronunciationTip": "ハヴ ユー ゴット ア フラット ニア ワーク（near は「ニア」、work は「ワーク」）",
+      "nuance": "イギリス英語ではアパート・マンションを flat と言い、Do you have...? を Have you got...? と言うのがとても自然。",
+      "casual": 2,
+      "alt": [
+        "Are you living close to the office?",
+        "Whereabouts are you staying?"
+      ]
+    },
+    {
+      "id": "at-24",
+      "chapter": "ch03",
+      "text": "It's lovely to finally meet you.",
+      "ja": "やっとお会いできて本当に嬉しいです。",
+      "textbook": "I am very pleased to meet you at last.",
+      "pronunciationTip": "イッツ ラヴリー トゥ ファイナリー ミート ユー（lovely は「ラヴリー」）",
+      "nuance": "Nice to meet you より一歩あたたかく、イギリスらしい品格のある初対面の挨拶。紹介された相手にもぴったり。",
+      "casual": 1,
+      "alt": [
+        "So lovely to meet you.",
+        "I've heard so much about you."
+      ]
+    },
+    {
+      "id": "at-25",
+      "chapter": "ch03",
+      "text": "I love your accent, by the way.",
+      "ja": "ところで、その話し方（アクセント）素敵ですね。",
+      "textbook": "Incidentally, I find your accent very charming.",
+      "pronunciationTip": "アイ ラヴ ヨー アクセント バイ ザ ウェイ（accent は「アクセント」）",
+      "nuance": "初対面やデートで距離をぐっと縮める自然な褒め言葉。by the way を後ろに置くとさらっとした印象になる。",
+      "casual": 2,
+      "alt": [
+        "You have such a nice voice.",
+        "Whereabouts are you from?"
+      ]
+    },
+    {
+      "id": "at-26",
+      "chapter": "ch03",
+      "text": "We seem to have a lot in common.",
+      "ja": "私たち、共通点が多いみたいですね。",
+      "textbook": "It appears that we share many similar interests.",
+      "pronunciationTip": "ウィ シーム トゥ ハヴ ア ロット イン コモン（lot in が「ロティン」）",
+      "nuance": "会話が弾んだときの嬉しい一言。have a lot in common（共通点が多い）は恋愛でもビジネスでも大活躍。",
+      "casual": 2,
+      "alt": [
+        "We're on the same wavelength.",
+        "Looks like we like the same things."
+      ]
+    },
+    {
+      "id": "at-27",
+      "chapter": "ch03",
+      "text": "Could I possibly get your number?",
+      "ja": "よかったら連絡先を教えてもらえますか？",
+      "textbook": "Would you be willing to share your phone number?",
+      "pronunciationTip": "クッド アイ ポシブリー ゲット ヨー ナンバ（possibly は丸く「ポシブリー」、number は「ナンバ」）",
+      "nuance": "possibly を入れることで「もしよろしければ」という英国流の奥ゆかしさが出て、とても好印象な誘い方になる。",
+      "casual": 1,
+      "alt": [
+        "Could we swap numbers?",
+        "Would you mind if I got your number?"
+      ]
+    },
+    {
+      "id": "at-28",
+      "chapter": "ch03",
+      "text": "I had a truly wonderful evening.",
+      "ja": "本当に素敵な夜でした。",
+      "textbook": "I enjoyed spending this evening with you very much.",
+      "pronunciationTip": "アイ ハッド ア トゥルーリー ワンダフル イーヴニング（wonderful は「ワンダフル」）",
+      "nuance": "デートや食事会の別れ際にそのまま使える上品な感想。truly を添えることで心からの気持ちが伝わる。",
+      "casual": 1,
+      "alt": [
+        "Tonight was really lovely.",
+        "I had such a great time tonight."
+      ]
+    },
+    {
+      "id": "at-29",
+      "chapter": "ch03",
+      "text": "Shall we do this again sometime?",
+      "ja": "また今度、ご一緒しませんか？",
+      "textbook": "Would you like to meet again on another occasion?",
+      "pronunciationTip": "シャル ウィ ドゥ ディス アゲイン サムタイム（Shall we は軽く「シャルウィ」）",
+      "nuance": "Shall we...? はイギリス英語で頻繁に使われる上品な提案表現。次の約束につなげるスマートな一言。",
+      "casual": 2,
+      "alt": [
+        "I'd love to see you again soon.",
+        "Let's catch up again sometime."
+      ]
+    },
+    {
+      "id": "at-30",
+      "chapter": "ch03",
+      "text": "I can't stop thinking about you.",
+      "ja": "君のことが頭から離れないんだ。",
+      "textbook": "You are constantly on my mind.",
+      "pronunciationTip": "アイ カーント ストップ シンキング アバウト ユー（can't は「カーント」、stop は丸く「ストップ」）",
+      "nuance": "恋に落ちた素直な気持ちを表す王道フレーズ。can't stop -ing（〜せずにはいられない）は日常でも応用自在。",
+      "casual": 2,
+      "alt": [
+        "You've been on my mind all day.",
+        "I haven't been able to stop thinking of you."
+      ]
+    },
+    {
+      "id": "at-31",
+      "chapter": "ch04",
+      "text": "I'm terribly awkward at this.",
+      "ja": "こういうの、すごく不器用なんです。",
+      "textbook": "I am quite clumsy in situations like this.",
+      "pronunciationTip": "アイム テリブリー オークワード アット ディス（awkward は深めの「オークワード」）",
+      "nuance": "緊張してうまく話せないときに正直に笑って言える、愛嬌たっぷりのイギリス英語フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm really bad at small talk.",
+        "Sorry, I'm being a bit clumsy."
+      ]
+    },
+    {
+      "id": "at-32",
+      "chapter": "ch04",
+      "text": "You look gorgeous tonight.",
+      "ja": "今夜の君、すごく綺麗だよ。",
+      "textbook": "You look very beautiful this evening.",
+      "pronunciationTip": "ユー ルック ゴージャス トゥナイト（gorgeous は r を巻かず「ゴージャス」）",
+      "nuance": "イギリス英語で恋人やパートナーを褒めるときによく使う gorgeous。温かみがあって特別感が出る。",
+      "casual": 2,
+      "alt": [
+        "You look absolutely stunning.",
+        "You look lovely tonight."
+      ]
+    },
+    {
+      "id": "at-33",
+      "chapter": "ch04",
+      "text": "Wait, let me start that sentence again.",
+      "ja": "待って、今の言い直させて。",
+      "textbook": "Excuse me, allow me to rephrase what I just said.",
+      "pronunciationTip": "ウェイト レット ミー スタート ザット センテンス アゲイン（start は「スタート」）",
+      "nuance": "緊張して言葉が詰まったときに可愛く立て直す表現。英会話の練習中やプレゼンでもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Sorry, that came out all wrong.",
+        "Let me try saying that again."
+      ]
+    },
+    {
+      "id": "at-34",
+      "chapter": "ch04",
+      "text": "You're making me blush.",
+      "ja": "そんなこと言われたら照れるよ。",
+      "textbook": "Your compliment is making me feel shy.",
+      "pronunciationTip": "ヨー メイキング ミー ブラッシュ（blush は「ブラッシュ」）",
+      "nuance": "褒められたときのチャーミングな返し方。照れ隠しに笑いながら言うと会話がぐっと和む。",
+      "casual": 2,
+      "alt": [
+        "Stop it, you'll make me blush.",
+        "Oh, you're too kind."
+      ]
+    },
+    {
+      "id": "at-35",
+      "chapter": "ch04",
+      "text": "Do you fancy grabbing a coffee?",
+      "ja": "コーヒーでも飲みに行かない？",
+      "textbook": "Would you like to go get a cup of coffee?",
+      "pronunciationTip": "ドゥ ユー ファンシー グラビング ア コフィー（coffee は丸く「コフィー」）",
+      "nuance": "イギリス英語の fancy + -ing と、カジュアルな grab a coffee の組み合わせ。重すぎない自然な誘い方。",
+      "casual": 3,
+      "alt": [
+        "Want to pop out for a coffee?",
+        "Shall we grab a quick coffee?"
+      ]
+    },
+    {
+      "id": "at-36",
+      "chapter": "ch04",
+      "text": "I'm completely smitten with you.",
+      "ja": "君にすっかり夢中なんだ。",
+      "textbook": "I have fallen deeply in love with you.",
+      "pronunciationTip": "アイム コンプリートリー スミトゥン ウィズ ユー（smitten は「スミトゥン」）",
+      "nuance": "smitten はイギリス英語で好まれる少しロマンチックで品のある「べた惚れ・夢中」という表現。",
+      "casual": 2,
+      "alt": [
+        "I'm head over heels for you.",
+        "I'm crazy about you."
+      ]
+    },
+    {
+      "id": "at-37",
+      "chapter": "ch04",
+      "text": "It feels like we've known each other forever.",
+      "ja": "ずっと前から知り合いだったみたいな気分だよ。",
+      "textbook": "I feel as if we have been acquainted for a very long time.",
+      "pronunciationTip": "イット フィールズ ライク ウィヴ ノウン イーチ アザ フォーエヴァ（forever は「フォーエヴァ」）",
+      "nuance": "相性の良さを感じたときの心温まるフレーズ。恋人だけでなく気が合う親友にも使える。",
+      "casual": 2,
+      "alt": [
+        "I feel so comfortable around you.",
+        "It's like I've known you all my life."
+      ]
+    },
+    {
+      "id": "at-38",
+      "chapter": "ch04",
+      "text": "Would you like to meet my parents?",
+      "ja": "僕の両親に会ってくれる？",
+      "textbook": "Would you be willing to be introduced to my parents?",
+      "pronunciationTip": "ウッジュー ライク トゥ ミート マイ ペアレンツ（parents は「ペアレンツ」）",
+      "nuance": "関係が一歩深まるときの大切な一言。優しく丁寧に聞く Would you like to...? がぴったり。",
+      "casual": 1,
+      "alt": [
+        "I'd love for you to meet my family.",
+        "Come down to Cornwall and meet my parents."
+      ]
+    },
+    {
+      "id": "at-39",
+      "chapter": "ch04",
+      "text": "They're going to adore you.",
+      "ja": "みんな君のことを大好きになるよ。",
+      "textbook": "My family will certainly like you very much.",
+      "pronunciationTip": "ゼア ゴウイング トゥ アドア ユー（adore は r を巻かず「アドア」）",
+      "nuance": "緊張している相手を安心させるあたたかい言葉。adore は like よりずっと強い「心から愛する・気に入る」。",
+      "casual": 2,
+      "alt": [
+        "They're going to love you.",
+        "You'll win them over in no time."
+      ]
+    },
+    {
+      "id": "at-40",
+      "chapter": "ch04",
+      "text": "Will you marry me?",
+      "ja": "僕と結婚してくれる？",
+      "textbook": "Would you consider becoming my spouse?",
+      "pronunciationTip": "ウィル ユー マリー ミー（marry は短く明るく「マリー」）",
+      "nuance": "余計な飾りのいらない、世界で最もシンプルで真っ直ぐなプロポーズの言葉。",
+      "casual": 2,
+      "alt": [
+        "Spend the rest of your life with me.",
+        "Let's grow old together."
+      ]
+    },
+    {
+      "id": "at-41",
+      "chapter": "ch05",
+      "text": "Typical British weather, eh?",
+      "ja": "いかにもイギリスらしい天気だね。",
+      "textbook": "This weather is very characteristic of Britain.",
+      "pronunciationTip": "ティピカル ブリティッシュ ウェザ エイ（British は t をはっきり「ブリティッシュ」）",
+      "nuance": "突然の雨に降られたとき、イギリス人が笑いながら口にする定番ジョーク。天気の愚痴をユーモアに変える一言。",
+      "casual": 3,
+      "alt": [
+        "Classic British rain.",
+        "Only in Britain, right?"
+      ]
+    },
+    {
+      "id": "at-42",
+      "chapter": "ch05",
+      "text": "It's pouring down out there!",
+      "ja": "外は土砂降りだよ！",
+      "textbook": "It is raining very heavily outside.",
+      "pronunciationTip": "イッツ ポーリング ダウン アウト ゼア（pouring は「ポーリング」）",
+      "nuance": "強い雨を表す日常の超定番フレーズ。raining heavily より圧倒的にネイティブらしい。",
+      "casual": 2,
+      "alt": [
+        "It's chucking it down!",
+        "It's absolutely bucketing down."
+      ]
+    },
+    {
+      "id": "at-43",
+      "chapter": "ch05",
+      "text": "Who cares about a bit of rain?",
+      "ja": "ちょっとした雨なんて気にするもんか！",
+      "textbook": "A little rain does not matter at all.",
+      "pronunciationTip": "フー ケアーズ アバウト ア ビット オヴ レイン（cares は「ケアーズ」）",
+      "nuance": "ハプニングを笑い飛ばして楽しむ前向きな表現。雨の日の予定変更やアウトドアでも使える。",
+      "casual": 3,
+      "alt": [
+        "A little rain won't stop us.",
+        "Never mind the rain!"
+      ]
+    },
+    {
+      "id": "at-44",
+      "chapter": "ch05",
+      "text": "Honestly, I wouldn't change a thing.",
+      "ja": "正直、何ひとつ変えたいとは思わないよ。",
+      "textbook": "In truth, I am completely satisfied with how everything turned out.",
+      "pronunciationTip": "オニストリー アイ ウドゥント チェンジ ア シング（Honestly は丸く「オニストリー」）",
+      "nuance": "完璧じゃなくても今の瞬間が最高だ、と伝える感動的な一言。結婚式や記念日のスピーチにもぴったり。",
+      "casual": 2,
+      "alt": [
+        "It was perfect just the way it was.",
+        "I wouldn't have it any other way."
+      ]
+    },
+    {
+      "id": "at-45",
+      "chapter": "ch05",
+      "text": "I'm the luckiest person alive.",
+      "ja": "僕は世界で一番幸せ者だよ。",
+      "textbook": "I feel extraordinarily fortunate.",
+      "pronunciationTip": "アイム ザ ラキエスト パーソン アライヴ（person は「パーソン」）",
+      "nuance": "喜びや感謝があふれたときの真っ直ぐな表現。最上級 + alive（生きている中で一番）で強調できる。",
+      "casual": 2,
+      "alt": [
+        "I couldn't be happier.",
+        "I feel so blessed right now."
+      ]
+    },
+    {
+      "id": "at-46",
+      "chapter": "ch05",
+      "text": "Let's just stay in tonight.",
+      "ja": "今夜は出かけずに家でゆっくりしよう。",
+      "textbook": "Let us remain at home this evening.",
+      "pronunciationTip": "レッツ ジャスト ステイ イン トゥナイト（stay in がつながって「ステイイン」）",
+      "nuance": "stay in（家で過ごす）⇔ go out（外出する）。カップルや家族の穏やかな夜の定番表現。",
+      "casual": 2,
+      "alt": [
+        "Fancy a cosy night in?",
+        "Let's have a quiet night at home."
+      ]
+    },
+    {
+      "id": "at-47",
+      "chapter": "ch05",
+      "text": "How was your day, love?",
+      "ja": "今日はどうだった？",
+      "textbook": "How did your day go today?",
+      "pronunciationTip": "ハウ ワズ ヨー デイ ラヴ（love は優しく軽く「ラヴ」）",
+      "nuance": "イギリス英語ではパートナーや家族への親愛の呼びかけとして love を自然に添える。帰宅時の定番の挨拶。",
+      "casual": 3,
+      "alt": [
+        "Did you have a good day?",
+        "How did work go today?"
+      ]
+    },
+    {
+      "id": "at-48",
+      "chapter": "ch05",
+      "text": "I'll put the kettle on.",
+      "ja": "お湯を沸かすね（お茶にしよう）。",
+      "textbook": "I will boil some water to make tea.",
+      "pronunciationTip": "アイル プット ザ ケトル オン（kettle は英音でクリアに「ケトル」）",
+      "nuance": "イギリスの家庭で1日に何度も聞く魔法のフレーズ。疲れたとき、相談したいとき、まずはお茶を淹れる文化が表れている。",
+      "casual": 2,
+      "alt": [
+        "Shall I make us a brew?",
+        "Let me get you a hot drink."
+      ]
+    },
+    {
+      "id": "at-49",
+      "chapter": "ch05",
+      "text": "You're going to be a brilliant mum.",
+      "ja": "君はきっと素晴らしいお母さんになるよ。",
+      "textbook": "You will become a wonderful mother.",
+      "pronunciationTip": "ヨー ゴウイング トゥ ビー ア ブリリアント マム（mum は「マム」）",
+      "nuance": "イギリス英語では「お母さん」の綴りは mom ではなく mum。パートナーを安心させ称えるあたたかい一言。",
+      "casual": 2,
+      "alt": [
+        "You'll be an amazing parent.",
+        "Our baby's so lucky to have you."
+      ]
+    },
+    {
+      "id": "at-50",
+      "chapter": "ch05",
+      "text": "Look how fast they grow up.",
+      "ja": "子どもが大きくなるのって本当に早いね。",
+      "textbook": "Notice how quickly children mature.",
+      "pronunciationTip": "ルック ハウ ファースト ゼイ グロウ アップ（fast は英音で長めの「ファースト」）",
+      "nuance": "家族写真を見返したり、子どもの成長を感じたりしたときに誰もが共感する優しいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "They grow up in the blink of an eye.",
+        "Time really flies with kids."
+      ]
+    },
+    {
+      "id": "at-51",
+      "chapter": "ch06",
+      "text": "Is everything all right? You seem quiet.",
+      "ja": "大丈夫？なんだか静かだね。",
+      "textbook": "Is there anything troubling you? You appear unusually quiet.",
+      "pronunciationTip": "イズ エヴリシング オール ライト ユー シーム クワイエット（quiet は「クワイエット」）",
+      "nuance": "相手のちょっとした変化に気づいてそっと声をかける表現。無理に聞き出さず気遣いが伝わる。",
+      "casual": 2,
+      "alt": [
+        "Are you okay? Something on your mind?",
+        "You look a bit down. Everything okay?"
+      ]
+    },
+    {
+      "id": "at-52",
+      "chapter": "ch06",
+      "text": "I'm always here if you need to talk.",
+      "ja": "話したくなったら、いつでもここにいるからね。",
+      "textbook": "Please remember that I am always available to listen.",
+      "pronunciationTip": "アイム オールウェイズ ヒア イフ ユー ニード トゥ トーク（talk は深めの「トーク」）",
+      "nuance": "悩んでいる家族や友人に寄り添う最強のサポート表現。押しつけず安心感を与えられる。",
+      "casual": 2,
+      "alt": [
+        "You can talk to me anytime.",
+        "I'm just a phone call away."
+      ]
+    },
+    {
+      "id": "at-53",
+      "chapter": "ch06",
+      "text": "You can't fix everyone's problems.",
+      "ja": "みんなの悩みを全部解決してあげることはできないよ。",
+      "textbook": "It is not possible for you to solve every problem for others.",
+      "pronunciationTip": "ユー カーント フィックス エヴリワンズ プロブレムズ（can't は「カーント」、problems は丸く「プロブレムズ」）",
+      "nuance": "責任感が強すぎる相手に「一人で抱え込まなくていい」と気づかせる大人のアドバイス。",
+      "casual": 2,
+      "alt": [
+        "You can't carry the weight of the world.",
+        "Some things people have to work out themselves."
+      ]
+    },
+    {
+      "id": "at-54",
+      "chapter": "ch06",
+      "text": "Everyone has to make their own mistakes.",
+      "ja": "誰でも自分で失敗して学んでいくものだよ。",
+      "textbook": "Each person must learn from their own errors.",
+      "pronunciationTip": "エヴリワン ハズ トゥ メイク ゼア オウン ミステイクス（has to は「ハストゥ」）",
+      "nuance": "大切な人の選択を見守る難しさと優しさを表すフレーズ。子育てや後輩指導にもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "People learn best by making mistakes.",
+        "You have to let them find their own way."
+      ]
+    },
+    {
+      "id": "at-55",
+      "chapter": "ch06",
+      "text": "I'm sorry I let my temper get the best of me.",
+      "ja": "ついカッとなってしまってごめん。",
+      "textbook": "I apologise for losing control of my anger.",
+      "pronunciationTip": "アイム ソリー アイ レット マイ テンパ ゲット ザ ベスト オヴ ミー（temper は「テンパ」）",
+      "nuance": "get the best of someone（〜を負かす・感情に飲み込まれる）。素直に謝って関係を修復できる大人な表現。",
+      "casual": 2,
+      "alt": [
+        "Sorry I snapped at you earlier.",
+        "I shouldn't have lost my cool."
+      ]
+    },
+    {
+      "id": "at-56",
+      "chapter": "ch06",
+      "text": "We'll sort this out together.",
+      "ja": "一緒に解決しよう。",
+      "textbook": "We will resolve this issue as a team.",
+      "pronunciationTip": "ウィル ソート ディス アウト トゥゲザ（sort out はつながって「ソートアウト」）",
+      "nuance": "sort out はイギリス英語で「片付ける・解決する・手配する」という意味の超万能句動詞。",
+      "casual": 2,
+      "alt": [
+        "We'll figure it out, don't worry.",
+        "Let's work through this together."
+      ]
+    },
+    {
+      "id": "at-57",
+      "chapter": "ch06",
+      "text": "Thank you for always sticking by me.",
+      "ja": "いつもそばにいてくれてありがとう。",
+      "textbook": "I am grateful that you have always supported me.",
+      "pronunciationTip": "サンク ユー フォー オールウェイズ スティッキング バイ ミー（stick by は「寄り添い続ける」）",
+      "nuance": "stick by someone は良いときも悪いときも味方でいてくれること。家族やパートナーへの深い感謝にぴったり。",
+      "casual": 2,
+      "alt": [
+        "Thanks for always having my back.",
+        "I don't know what I'd do without you."
+      ]
+    },
+    {
+      "id": "at-58",
+      "chapter": "ch06",
+      "text": "You deserve to be happy.",
+      "ja": "君には幸せになる資格があるよ。",
+      "textbook": "You are truly worthy of happiness.",
+      "pronunciationTip": "ユー ディザーヴ トゥ ビー ハッピー（deserve は r を巻かず「ディザーヴ」）",
+      "nuance": "自己肯定感が下がっている大切な人を抱きしめるような温かい一言。deserve（〜に値する）は頻出動詞。",
+      "casual": 2,
+      "alt": [
+        "You've earned every bit of happiness.",
+        "Don't settle for less than you deserve."
+      ]
+    },
+    {
+      "id": "at-59",
+      "chapter": "ch06",
+      "text": "Sometimes you just have to let go.",
+      "ja": "ときには手放すことも必要なんだよ。",
+      "textbook": "Occasionally, it is necessary to release your hold on things.",
+      "pronunciationTip": "サムタイムズ ユー ジャスト ハヴ トゥ レット ゴウ（have to は「ハフトゥ」）",
+      "nuance": "過去の後悔や執着をそっと手放すときの静かな名言。let go はシンプルながら深い余韻がある。",
+      "casual": 2,
+      "alt": [
+        "You have to move forward eventually.",
+        "It's okay to let the past go."
+      ]
+    },
+    {
+      "id": "at-60",
+      "chapter": "ch06",
+      "text": "What matters most is right here.",
+      "ja": "一番大切なものは、すぐここにあるよ。",
+      "textbook": "The most important thing is already present with us.",
+      "pronunciationTip": "ウォット マターズ モウスト イズ ライト ヒア（matters は「マターズ」）",
+      "nuance": "迷ったときに原点へ立ち返る一言。what matters most（最も大切なこと）は日常会話でもスピーチでも使える。",
+      "casual": 2,
+      "alt": [
+        "Everything that counts is right in front of us.",
+        "This is what truly matters."
+      ]
+    },
+    {
+      "id": "at-61",
+      "chapter": "ch07",
+      "text": "Fancy a quick game of table tennis?",
+      "ja": "ちょっと卓球でも一勝負どうだい？",
+      "textbook": "Would you like to play a brief match of table tennis?",
+      "pronunciationTip": "ファンシー ア クイック ゲーム オヴ テーブル テニス（table は「テーブル」）",
+      "nuance": "何気ない遊びに誘う英国らしいフレーズ。ゲーム名を変えればボードゲームやカードなど何でも誘える。",
+      "casual": 3,
+      "alt": [
+        "Up for a quick match?",
+        "How about a game before dinner?"
+      ]
+    },
+    {
+      "id": "at-62",
+      "chapter": "ch07",
+      "text": "Let's go for a walk on the beach.",
+      "ja": "海辺を少し散歩しようか。",
+      "textbook": "Let us take a stroll along the shoreline.",
+      "pronunciationTip": "レッツ ゴウ フォー ア ウォーク オン ザ ビーチ（walk は深めの「ウォーク」）",
+      "nuance": "go for a walk はイギリス英語で「散歩に出かける」の定番。大事な話や気分転換にぴったりの誘い方。",
+      "casual": 2,
+      "alt": [
+        "Shall we take a stroll by the sea?",
+        "Let's get some fresh air outside."
+      ]
+    },
+    {
+      "id": "at-63",
+      "chapter": "ch07",
+      "text": "I've never been prouder of you.",
+      "ja": "これほど君を誇りに思ったことはないよ。",
+      "textbook": "I am exceedingly proud of who you have become.",
+      "pronunciationTip": "アイヴ ネヴァ ビーン プラウダ オヴ ユー（prouder は「プラウダ」）",
+      "nuance": "親から子へ、師から弟子へ、あるいは友人へ贈る最高の称賛。比較級 + never で「今までで一番」を表現する。",
+      "casual": 2,
+      "alt": [
+        "I'm so proud of you.",
+        "You've made me so proud."
+      ]
+    },
+    {
+      "id": "at-64",
+      "chapter": "ch07",
+      "text": "You've taught me everything I know.",
+      "ja": "僕が知っていることは全部、あなたに教わったんだよ。",
+      "textbook": "Everything I understand comes from your guidance.",
+      "pronunciationTip": "ユーヴ トート ミー エヴリシング アイ ノウ（taught は深めの「トート」）",
+      "nuance": "父や恩師、先輩への深い感謝と敬意を伝えるあたたかい表現。",
+      "casual": 2,
+      "alt": [
+        "I owe so much of who I am to you.",
+        "I learned the best things from you."
+      ]
+    },
+    {
+      "id": "at-65",
+      "chapter": "ch07",
+      "text": "I'm not ready to say goodbye.",
+      "ja": "まださよならを言う準備ができていないよ。",
+      "textbook": "I do not feel prepared to part ways yet.",
+      "pronunciationTip": "アイム ノット レディ トゥ セイ グッドバイ（not は丸く「ノット」）",
+      "nuance": "別れの寂しさを飾らずに伝える素直な言葉。引っ越しや卒業、大切な人との最後の時間にも響く。",
+      "casual": 2,
+      "alt": [
+        "I wish we had a little more time.",
+        "I hate saying goodbye."
+      ]
+    },
+    {
+      "id": "at-66",
+      "chapter": "ch07",
+      "text": "Don't waste a single minute.",
+      "ja": "一分たりとも無駄にするなよ。",
+      "textbook": "Make sure you use every moment wisely.",
+      "pronunciationTip": "ドウント ウェイスト ア シングル ミニット（minute は「ミニット」）",
+      "nuance": "時間の尊さを伝えるシンプルで力強いアドバイス。single を入れることで「たった1分も」と強調される。",
+      "casual": 2,
+      "alt": [
+        "Cherish every moment you get.",
+        "Make every second count."
+      ]
+    },
+    {
+      "id": "at-67",
+      "chapter": "ch07",
+      "text": "I'll miss you more than words can say.",
+      "ja": "言葉では言い表せないほど寂しくなるよ。",
+      "textbook": "I will feel your absence deeply beyond expression.",
+      "pronunciationTip": "アイル ミス ユー モー ザン ワーズ キャン セイ（more は「モー」、words は「ワーズ」）",
+      "nuance": "more than words can say（言葉にできないほど）は感謝や愛情、別れのメッセージで美しく使える慣用句。",
+      "casual": 2,
+      "alt": [
+        "I'm going to miss you terribly.",
+        "Words can't describe how much I'll miss you."
+      ]
+    },
+    {
+      "id": "at-68",
+      "chapter": "ch07",
+      "text": "Thank you for being such a wonderful dad.",
+      "ja": "こんなにも素敵なお父さんでいてくれてありがとう。",
+      "textbook": "I am grateful that you have been such a great father.",
+      "pronunciationTip": "サンク ユー フォー ビーイング サッチ ア ワンダフル ダッド（such a が「サッチャ」）",
+      "nuance": "父の日や誕生日、手紙でもそのまま使える心温まる感謝フレーズ。dad を friend や mentor に変えても万能。",
+      "casual": 2,
+      "alt": [
+        "I couldn't have asked for a better dad.",
+        "Thanks for everything, Dad."
+      ]
+    },
+    {
+      "id": "at-69",
+      "chapter": "ch07",
+      "text": "You'll always be with me.",
+      "ja": "いつまでも僕と一緒にいるよ。",
+      "textbook": "Your memory will remain with me forever.",
+      "pronunciationTip": "ユール オールウェイズ ビー ウィズ ミー（always は「オールウェイズ」）",
+      "nuance": "離れても心の中で生き続ける絆を伝える静かな表現。",
+      "casual": 2,
+      "alt": [
+        "I'll carry you in my heart.",
+        "You'll never truly be gone."
+      ]
+    },
+    {
+      "id": "at-70",
+      "chapter": "ch07",
+      "text": "Take good care of yourself, son.",
+      "ja": "体を大切にするんだよ、息子よ。",
+      "textbook": "Please look after your health and well-being.",
+      "pronunciationTip": "テイク グッド ケア オヴ ヨーセルフ サン（care は「ケア」）",
+      "nuance": "別れ際に相手の幸せを願う定番の温かい言葉。son を省けば誰にでも使える。",
+      "casual": 2,
+      "alt": [
+        "Look after yourself.",
+        "Stay well and be happy."
+      ]
+    },
+    {
+      "id": "at-71",
+      "chapter": "ch08",
+      "text": "Try to live every day as if it were your last.",
+      "ja": "毎日を最後の日であるかのように生きてごらん。",
+      "textbook": "Attempt to experience each day as though it were your final one.",
+      "pronunciationTip": "トライ トゥ リヴ エヴリ デイ アズ イフ イット ワー ヨー ラースト（last は英音で長めの「ラースト」）",
+      "nuance": "as if it were...（まるで〜であるかのように）という美しい仮定法。人生のモットーとして覚えておきたい一文。",
+      "casual": 2,
+      "alt": [
+        "Live each day to the fullest.",
+        "Treat every day like a gift."
+      ]
+    },
+    {
+      "id": "at-72",
+      "chapter": "ch08",
+      "text": "Notice the little things around you.",
+      "ja": "身の回りの小さなことに目を向けてごらん。",
+      "textbook": "Pay attention to the small details in your daily life.",
+      "pronunciationTip": "ノウティス ザ リトル シングズ アラウンド ユー（little は英音で t をはっきり「リトル」）",
+      "nuance": "忙しい毎日の中で見落としがちな幸せに気づくための優しい言葉。",
+      "casual": 2,
+      "alt": [
+        "Appreciate the small moments.",
+        "Take time to smell the roses."
+      ]
+    },
+    {
+      "id": "at-73",
+      "chapter": "ch08",
+      "text": "Smile at a stranger today.",
+      "ja": "今日はすれ違う人に微笑んでみよう。",
+      "textbook": "Offer a friendly smile to someone you do not know.",
+      "pronunciationTip": "スマイル アット ア ストレンジャ トゥデイ（stranger は「ストレンジャ」）",
+      "nuance": "日常の空気をちょっと明るくする小さなアクション。シンプルで爽やかな響き。",
+      "casual": 2,
+      "alt": [
+        "Share a warm smile with someone.",
+        "A little kindness goes a long way."
+      ]
+    },
+    {
+      "id": "at-74",
+      "chapter": "ch08",
+      "text": "Slow down and enjoy the moment.",
+      "ja": "少しペースを落として、今この瞬間を楽しもう。",
+      "textbook": "Reduce your pace and appreciate the present.",
+      "pronunciationTip": "スロウ ダウン アンド エンジョイ ザ モウメント（moment は「モウメント」）",
+      "nuance": "急ぎすぎてしまう自分や友達にかける癒やしのひとこと。旅行中や休日のカフェでもぴったり。",
+      "casual": 2,
+      "alt": [
+        "Take a breath and soak it all in.",
+        "Be present in the moment."
+      ]
+    },
+    {
+      "id": "at-75",
+      "chapter": "ch08",
+      "text": "Ordinary days can be extraordinary.",
+      "ja": "何気ない日常だって、特別な一日になり得るんだ。",
+      "textbook": "Even simple, everyday moments can feel truly remarkable.",
+      "pronunciationTip": "オーディナリー デイズ キャン ビー イクストローディナリー（英音は「オーディナリー」「イクストローディナリー」）",
+      "nuance": "ordinary と extraordinary の対比が美しい表現。イギリス英語では -ary を短く詰めて発音するのがコツ。",
+      "casual": 2,
+      "alt": [
+        "There's magic in an ordinary day.",
+        "Simple days are often the best ones."
+      ]
+    },
+    {
+      "id": "at-76",
+      "chapter": "ch08",
+      "text": "Don't let the stress blind you.",
+      "ja": "ストレスで大切なものを見失わないで。",
+      "textbook": "Do not allow daily pressures to obscure what is good.",
+      "pronunciationTip": "ドウント レット ザ ストレス ブラインド ユー（blind は「ブラインド」）",
+      "nuance": "動詞の blind（〜の目を曇らせる）を使った表現。仕事や人間関係で余裕がないときの戒めになる。",
+      "casual": 2,
+      "alt": [
+        "Don't get caught up in the rush.",
+        "Try not to sweat the small stuff."
+      ]
+    },
+    {
+      "id": "at-77",
+      "chapter": "ch08",
+      "text": "We're all travelling through time together.",
+      "ja": "僕たちはみんな、一緒に時間の中を旅しているんだ。",
+      "textbook": "Every one of us moves forward through time side by side.",
+      "pronunciationTip": "ウィア オール トラヴェリング スルー タイム トゥゲザ（英綴りは l を重ねて travelling）",
+      "nuance": "イギリス英語では travel の進行形が travelling（l が2つ）になる。人生を穏やかに肯定する美しい一文。",
+      "casual": 2,
+      "alt": [
+        "We're all on this journey together.",
+        "We share this life one day at a time."
+      ]
+    },
+    {
+      "id": "at-78",
+      "chapter": "ch08",
+      "text": "All we can do is enjoy the ride.",
+      "ja": "僕たちにできるのは、この旅を楽しむことだけだよ。",
+      "textbook": "The best thing we can do is appreciate the experience.",
+      "pronunciationTip": "オール ウィ キャン ドゥ イズ エンジョイ ザ ライド（ride は「ライド」）",
+      "nuance": "All we can do is + 動詞の原形（〜することだけだ）の定番構文。肩の力を抜いて前を向ける表現。",
+      "casual": 2,
+      "alt": [
+        "Just relish the journey.",
+        "Make the best of the ride."
+      ]
+    },
+    {
+      "id": "at-79",
+      "chapter": "ch08",
+      "text": "I don't need to go back anymore.",
+      "ja": "もう過去に戻る必要なんてないんだ。",
+      "textbook": "I no longer feel the need to revisit the past.",
+      "pronunciationTip": "アイ ドウント ニード トゥ ゴウ バック エニモー（anymore は「エニモー」）",
+      "nuance": "過去をやり直すのではなく、今を精一杯生きる覚悟がにじむ静かな一言。",
+      "casual": 2,
+      "alt": [
+        "I'm happy right where I am.",
+        "I've got everything I need right now."
+      ]
+    },
+    {
+      "id": "at-80",
+      "chapter": "ch08",
+      "text": "What a lovely day to be alive.",
+      "ja": "生きているだけでなんて素敵な日なんだろう。",
+      "textbook": "It is truly a wonderful day to be living.",
+      "pronunciationTip": "ウォット ア ラヴリー デイ トゥ ビー アライヴ（What a は「ウォタ」、lovely は「ラヴリー」）",
+      "nuance": "イギリス英語らしい lovely で締めくくる幸福感あふれるフレーズ。晴れた朝につぶやきたくなる一言。",
+      "casual": 2,
+      "alt": [
+        "It's good to be alive.",
+        "What a brilliant day!"
+      ]
+    }
+  ]
+}

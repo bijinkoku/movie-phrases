@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "back-to-the-future",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "バック・トゥ・ザ・フューチャー",
+    "titleOriginal": "Back to the Future",
+    "year": 1985,
+    "genre": [
+      "SFアドベンチャー",
+      "コメディ・青春"
+    ],
+    "level": "初級〜中級",
+    "tagline": "ピンチを機転で乗り切り、未来を切り開くテンポ抜群の実用英語80選",
+    "description": "遅刻ギリギリの毎日から突然の時空旅行、1955年での大騒動、親世代との奇妙な出会い、そして落雷の瞬間へ向けた起死回生の作戦。『バック・トゥ・ザ・フューチャー』の痛快な展開に沿って、日常会話でそのまま使えるテンポの良い実用英語80フレーズを収録しました。",
+    "themeColor": "#1d3557",
+    "accentColor": "#f97316",
+    "bgGradient": [
+      "#0b132b",
+      "#1d3557"
+    ],
+    "motifIcon": "⚡",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "深夜の濡れたアスファルトに伸びる2本の炎のタイヤ痕と、時計台へ走る青白い稲妻",
+      "coverPath": "assets/covers/en-back-to-the-future.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/back-to-the-future_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%83%E3%82%AF%E3%83%BB%E3%83%88%E3%82%A5%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%95%E3%83%A5%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "遅刻とドタバタな日常",
+      "icon": "⏰",
+      "desc": "時間に追われたり、ちょっとしたトラブルに反応するテンポの良い表現"
+    },
+    {
+      "id": "ch02",
+      "title": "驚きの実験とタイムトラベル",
+      "icon": "🚗",
+      "desc": "信じられない光景に目を見張り、興奮を伝えるリアクション表現"
+    },
+    {
+      "id": "ch03",
+      "title": "カルチャーギャップと混乱",
+      "icon": "📻",
+      "desc": "状況が飲み込めず戸惑ったり、話が噛み合わないときの表現"
+    },
+    {
+      "id": "ch04",
+      "title": "ピンチを救う相棒との作戦会議",
+      "icon": "🧪",
+      "desc": "問題を分析し、解決策を一緒に考えるときの会話表現"
+    },
+    {
+      "id": "ch05",
+      "title": "恋と人間関係のドタバタ",
+      "icon": "💃",
+      "desc": "気まずい状況を回避したり、相手の背中を押す表現"
+    },
+    {
+      "id": "ch06",
+      "title": "いじめっ子への立ち向かいと勇気",
+      "icon": "🥊",
+      "desc": "理不尽に屈せず、自分のプライドと大切な人を守る表現"
+    },
+    {
+      "id": "ch07",
+      "title": "カウントダウンと起死回生",
+      "icon": "⚡",
+      "desc": "時間ギリギリの緊張感の中で指示を出し合う表現"
+    },
+    {
+      "id": "ch08",
+      "title": "変わった現在と新しい未来",
+      "icon": "🌅",
+      "desc": "努力が実を結び、明るい未来へ踏み出す爽快な表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "bf-01",
+      "chapter": "ch01",
+      "text": "I'm gonna be late!",
+      "ja": "遅刻しちゃう！",
+      "textbook": "I am going to be late.",
+      "pronunciationTip": "アイム ガナ ビー レイト（going to がガナに縮まる）",
+      "nuance": "朝の登校や出勤前、時計を見て慌てて飛び出すときの超定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "I'm running out of time!",
+        "I gotta run!"
+      ]
+    },
+    {
+      "id": "bf-02",
+      "chapter": "ch01",
+      "text": "What time is it?",
+      "ja": "今、何時？",
+      "textbook": "Could you tell me the current time?",
+      "pronunciationTip": "ワット タイム イズ イット（is it がイジットにつながる）",
+      "nuance": "基本中の基本だが、早口だと What time is it? が「ワタイミジット」のように聞こえるので音に慣れると便利。",
+      "casual": 2,
+      "alt": [
+        "Do you have the time?",
+        "Got the time?"
+      ]
+    },
+    {
+      "id": "bf-03",
+      "chapter": "ch01",
+      "text": "Is anyone home?",
+      "ja": "誰かいる？",
+      "textbook": "Is there anybody inside?",
+      "pronunciationTip": "イズ エニワン ホウム（語尾を上げて呼びかける）",
+      "nuance": "人の家や部屋に入って反応がないときに声をかける自然なひとこと。",
+      "casual": 2,
+      "alt": [
+        "Hello? Anybody here?",
+        "Are you in there?"
+      ]
+    },
+    {
+      "id": "bf-04",
+      "chapter": "ch01",
+      "text": "Whoa, that's loud!",
+      "ja": "うわっ、音デカっ！",
+      "textbook": "The volume is extremely high.",
+      "pronunciationTip": "ウォウ ザッツ ラウド（Whoa は驚きの定番リアクション）",
+      "nuance": "スピーカーの音や予想外の物音にびっくりしたときに思わず出るリアルな口語。",
+      "casual": 3,
+      "alt": [
+        "Turn it down!",
+        "That's way too loud!"
+      ]
+    },
+    {
+      "id": "bf-05",
+      "chapter": "ch01",
+      "text": "Give me a break.",
+      "ja": "勘弁してくれよ。",
+      "textbook": "Please stop bothering me.",
+      "pronunciationTip": "ギミ ア ブレイク（Give me がギミに縮まる）",
+      "nuance": "小言を言われたり、あり得ない要求をされたときに呆れて返すネイティブ頻出フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Come on, really?",
+        "Cut me some slack."
+      ]
+    },
+    {
+      "id": "bf-06",
+      "chapter": "ch01",
+      "text": "I can't handle rejection.",
+      "ja": "断られるの（落ちるの）は耐えられないよ。",
+      "textbook": "I find it difficult to deal with being rejected.",
+      "pronunciationTip": "アイ キャントゥ ハンドル リジェクション（handle は「対処する」）",
+      "nuance": "オーディションや告白など、失敗が怖くて一歩踏み出せないときの素直な本音。",
+      "casual": 2,
+      "alt": [
+        "What if they say no?",
+        "I hate getting turned down."
+      ]
+    },
+    {
+      "id": "bf-07",
+      "chapter": "ch01",
+      "text": "If you put your mind to it.",
+      "ja": "本気でやれば（何でもできるよ）。",
+      "textbook": "If you dedicate yourself fully to a goal.",
+      "pronunciationTip": "イフ ユー プット ユア マインド トゥ イット（to it がトゥイットに）",
+      "nuance": "put one's mind to 〜 は「〜に本気で取り組む」。誰かを励ますときに使える名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You can do anything if you try.",
+        "When you set your mind to it."
+      ]
+    },
+    {
+      "id": "bf-08",
+      "chapter": "ch01",
+      "text": "Don't worry about it.",
+      "ja": "気にしないで。",
+      "textbook": "There is no need to be concerned.",
+      "pronunciationTip": "ドントゥ ウォーリー アバウティット（about it がアバウティットに）",
+      "nuance": "相手の謝罪や不安をさらっと受け流す、日常会話で毎日使える万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "No worries.",
+        "It's not a big deal."
+      ]
+    },
+    {
+      "id": "bf-09",
+      "chapter": "ch01",
+      "text": "You're just in time.",
+      "ja": "ちょうどいいタイミングだったね。",
+      "textbook": "You arrived at the exact right moment.",
+      "pronunciationTip": "ユア ジャスト イン タイム（just in がジャスティンにつながる）",
+      "nuance": "ギリギリ間に合った相手や、助けが欲しい瞬間に現れた相手を迎える定番表現。",
+      "casual": 2,
+      "alt": [
+        "Great timing!",
+        "You made it just in time."
+      ]
+    },
+    {
+      "id": "bf-10",
+      "chapter": "ch01",
+      "text": "What's going on?",
+      "ja": "何が起こってるの？",
+      "textbook": "What is happening here?",
+      "pronunciationTip": "ワッツ ゴウイング オン（going on がゴウインゴンに）",
+      "nuance": "異変に気づいたときにも、友人への「最近どう？」という挨拶にも使える超重要表現。",
+      "casual": 3,
+      "alt": [
+        "What's happening?",
+        "What's the deal?"
+      ]
+    },
+    {
+      "id": "bf-11",
+      "chapter": "ch02",
+      "text": "Are you telling me...?",
+      "ja": "それってつまり……ってこと？",
+      "textbook": "Do you mean to say that...?",
+      "pronunciationTip": "アー ユー テリング ミー（驚いて聞き返すトーンで）",
+      "nuance": "相手の信じられない説明を聞いて「ちょっと待って、本気で言ってるの？」と確認する切り出し。",
+      "casual": 2,
+      "alt": [
+        "Wait, you mean...?",
+        "Are you saying...?"
+      ]
+    },
+    {
+      "id": "bf-12",
+      "chapter": "ch02",
+      "text": "No way!",
+      "ja": "うそだろ！／ありえない！",
+      "textbook": "That is completely unbelievable!",
+      "pronunciationTip": "ノウ ウェイ（way を上げて驚きを出す）",
+      "nuance": "良い驚きにも悪い驚きにも使える、英語会話で最も頻出するリアクション。",
+      "casual": 3,
+      "alt": [
+        "You've got to be kidding me!",
+        "Unbelievable!"
+      ]
+    },
+    {
+      "id": "bf-13",
+      "chapter": "ch02",
+      "text": "This is heavy.",
+      "ja": "こいつはヤバいね（重大だ）。",
+      "textbook": "This situation is quite serious.",
+      "pronunciationTip": "ディス イズ ヘヴィ（heavy はスラングで「深刻・すごい」）",
+      "nuance": "物理的な重さではなく「話がデカすぎる・深刻だ」というニュアンスで使うカジュアル表現。",
+      "casual": 3,
+      "alt": [
+        "This is huge.",
+        "That's pretty intense."
+      ]
+    },
+    {
+      "id": "bf-14",
+      "chapter": "ch02",
+      "text": "It actually works!",
+      "ja": "本当に動いた！（うまくいった！）",
+      "textbook": "It is functioning as intended!",
+      "pronunciationTip": "イット アクチュアリー ワークス（actually に驚きの強勢）",
+      "nuance": "半信半疑だった実験やアイデアが成功した瞬間の歓声。仕事の開発現場でもよく使われる。",
+      "casual": 2,
+      "alt": [
+        "It really worked!",
+        "We pulled it off!"
+      ]
+    },
+    {
+      "id": "bf-15",
+      "chapter": "ch02",
+      "text": "Watch this!",
+      "ja": "これ見てて！",
+      "textbook": "Please observe what I am about to do.",
+      "pronunciationTip": "ウォッチ ディス（短く弾むように）",
+      "nuance": "すごい技や面白いものを見せる直前に、相手の注目を一気に集めるひとこと。",
+      "casual": 3,
+      "alt": [
+        "Check this out!",
+        "Look closely!"
+      ]
+    },
+    {
+      "id": "bf-16",
+      "chapter": "ch02",
+      "text": "Hold on tight!",
+      "ja": "しっかりつかまって！",
+      "textbook": "Please grip firmly so you do not fall.",
+      "pronunciationTip": "ホウルド オン タイト（hold on がホウルドンにつながる）",
+      "nuance": "急発進するときや揺れる乗り物で、あるいは大きな変化に備えるときの比喩としても使える。",
+      "casual": 2,
+      "alt": [
+        "Hang on!",
+        "Brace yourself!"
+      ]
+    },
+    {
+      "id": "bf-17",
+      "chapter": "ch02",
+      "text": "Where did it go?",
+      "ja": "どこに行ったんだ？",
+      "textbook": "Where has it disappeared to?",
+      "pronunciationTip": "ウェア ディディット ゴウ（did it がディディットに）",
+      "nuance": "目の前にあったはずの物や人が消えたときに使う。日常の探し物でもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Where did it disappear to?",
+        "It's gone!"
+      ]
+    },
+    {
+      "id": "bf-18",
+      "chapter": "ch02",
+      "text": "I can't believe my eyes.",
+      "ja": "自分の目が信じられないよ。",
+      "textbook": "What I am witnessing seems impossible.",
+      "pronunciationTip": "アイ キャントゥ ビリーヴ マイ アイズ（my eyes がマイアイズと滑らかに）",
+      "nuance": "予想をはるかに超える光景を目の当たりにしたときの、少しドラマチックな驚きの表現。",
+      "casual": 2,
+      "alt": [
+        "Am I seeing things?",
+        "I have to see it to believe it."
+      ]
+    },
+    {
+      "id": "bf-19",
+      "chapter": "ch02",
+      "text": "Run for it!",
+      "ja": "逃げろ！",
+      "textbook": "Escape as quickly as possible!",
+      "pronunciationTip": "ラン フォー イット（for it がフォリットに）",
+      "nuance": "危険が迫ったときや、雨に降られて建物へダッシュするときに使う勢いのある表現。",
+      "casual": 3,
+      "alt": [
+        "Get out of there!",
+        "Make a run for it!"
+      ]
+    },
+    {
+      "id": "bf-20",
+      "chapter": "ch02",
+      "text": "What just happened?",
+      "ja": "今、何が起きたんだ？",
+      "textbook": "Could someone explain what occurred just now?",
+      "pronunciationTip": "ワット ジャスト ハプンド（just の t は軽く落ちる）",
+      "nuance": "一瞬の出来事に頭が追いつかないとき、呆然としてつぶやく超頻出フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Did that really just happen?",
+        "What on earth was that?"
+      ]
+    },
+    {
+      "id": "bf-21",
+      "chapter": "ch03",
+      "text": "Where am I?",
+      "ja": "ここはどこだ？",
+      "textbook": "Could you tell me my current location?",
+      "pronunciationTip": "ウェア アム アイ（am I がアマイにつながる）",
+      "nuance": "知らない場所で目を覚ましたときや、道に完全に迷ったときの基本フレーズ。",
+      "casual": 2,
+      "alt": [
+        "What is this place?",
+        "How did I get here?"
+      ]
+    },
+    {
+      "id": "bf-22",
+      "chapter": "ch03",
+      "text": "Is this a joke?",
+      "ja": "これって冗談だよね？",
+      "textbook": "Are you playing a prank on me?",
+      "pronunciationTip": "イズ ディス ア ジョウク（this a がディサにつながる）",
+      "nuance": "あり得ない状況に直面して「ドッキリかな？」と疑うときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Are you messing with me?",
+        "Is this some kind of prank?"
+      ]
+    },
+    {
+      "id": "bf-23",
+      "chapter": "ch03",
+      "text": "This can't be real.",
+      "ja": "これが現実なわけがない。",
+      "textbook": "This cannot possibly be happening.",
+      "pronunciationTip": "ディス キャントゥ ビー リアル（can't の t は軽く止める）",
+      "nuance": "夢を見ているような非現実的な状況に陥ったときのつぶやき。",
+      "casual": 2,
+      "alt": [
+        "I must be dreaming.",
+        "Pinch me."
+      ]
+    },
+    {
+      "id": "bf-24",
+      "chapter": "ch03",
+      "text": "What year is it?",
+      "ja": "今、何年？",
+      "textbook": "What is the current calendar year?",
+      "pronunciationTip": "ワット イヤー イズ イット（is it がイジットに）",
+      "nuance": "タイムトラベルものの定番だが、時代遅れの物を見たときのツッコミとしても日常でジョークとして使われる。",
+      "casual": 2,
+      "alt": [
+        "What's today's date?",
+        "What century are we in?"
+      ]
+    },
+    {
+      "id": "bf-25",
+      "chapter": "ch03",
+      "text": "You're kidding me.",
+      "ja": "冗談だろ。",
+      "textbook": "You must be joking.",
+      "pronunciationTip": "ユア キディング ミー（kidding の dd は軽くラ行に）",
+      "nuance": "相手の言ったことが信じられないときの軽いリアクション。イントネーション次第で驚きにも呆れにもなる。",
+      "casual": 3,
+      "alt": [
+        "No kidding!",
+        "Are you serious?"
+      ]
+    },
+    {
+      "id": "bf-26",
+      "chapter": "ch03",
+      "text": "What's with the outfit?",
+      "ja": "その服、どうしたの？",
+      "textbook": "Why are you wearing such unusual clothes?",
+      "pronunciationTip": "ワッツ ウィズ ジ アウトフィット（What's with 〜 は「〜はどうしたの？」）",
+      "nuance": "What's with 〜? は「〜ってどういうこと？」と不思議がる便利な口語パターン。",
+      "casual": 3,
+      "alt": [
+        "Why are you dressed like that?",
+        "What are you wearing?"
+      ]
+    },
+    {
+      "id": "bf-27",
+      "chapter": "ch03",
+      "text": "I don't belong here.",
+      "ja": "ここは自分の居場所じゃない。",
+      "textbook": "I feel completely out of place here.",
+      "pronunciationTip": "アイ ドントゥ ビロング ヒア（belong のロに強勢）",
+      "nuance": "場違いな場所に来てしまったときの違和感や、早く帰りたい気持ちを表す表現。",
+      "casual": 2,
+      "alt": [
+        "I'm out of place here.",
+        "I shouldn't be here."
+      ]
+    },
+    {
+      "id": "bf-28",
+      "chapter": "ch03",
+      "text": "I'm totally lost.",
+      "ja": "完全にわけがわからないよ（迷った）。",
+      "textbook": "I am completely confused.",
+      "pronunciationTip": "アイム トウタリー ロスト（totally で強調）",
+      "nuance": "道に迷ったときだけでなく、話についていけないときにもネイティブがよく使う便利な表現。",
+      "casual": 3,
+      "alt": [
+        "You lost me.",
+        "I have no idea what's going on."
+      ]
+    },
+    {
+      "id": "bf-29",
+      "chapter": "ch03",
+      "text": "Never mind.",
+      "ja": "いや、何でもない（気にしないで）。",
+      "textbook": "Please disregard what I just said.",
+      "pronunciationTip": "ネヴァー マインド（mind を軽く下げる）",
+      "nuance": "説明しても通じなさそうだと悟って話を切り上げるときに大活躍する定番ひとこと。",
+      "casual": 2,
+      "alt": [
+        "Forget I said anything.",
+        "It's not important."
+      ]
+    },
+    {
+      "id": "bf-30",
+      "chapter": "ch03",
+      "text": "It's a long story.",
+      "ja": "話すと長くなるんだ。",
+      "textbook": "It would take quite a while to explain everything.",
+      "pronunciationTip": "イッツ ア ロング ストーリー（long に強勢）",
+      "nuance": "複雑な事情を今すぐ説明できないときに、会話をスマートに先送りする必須表現。",
+      "casual": 2,
+      "alt": [
+        "I'll explain later.",
+        "You wouldn't believe me if I told you."
+      ]
+    },
+    {
+      "id": "bf-31",
+      "chapter": "ch04",
+      "text": "You're the only one who can help me.",
+      "ja": "助けてくれるのはあなたしかいないんだ。",
+      "textbook": "Only you have the ability to assist me.",
+      "pronunciationTip": "ユア ジ オウンリー ワン フー キャン ヘルプ ミー（only one に強勢）",
+      "nuance": "頼れる相手を見つけたときの切実なお願い。信頼を伝えるフレーズとしても強い。",
+      "casual": 2,
+      "alt": [
+        "I really need your help.",
+        "You're my only hope."
+      ]
+    },
+    {
+      "id": "bf-32",
+      "chapter": "ch04",
+      "text": "Hear me out.",
+      "ja": "最後まで話を聞いてくれ。",
+      "textbook": "Please listen to my entire explanation before judging.",
+      "pronunciationTip": "ヒア ミー アウト（out をはっきり）",
+      "nuance": "突拍子もない提案や言い訳をするときに「途中で遮らずに聞いて」と前置きする定番表現。",
+      "casual": 2,
+      "alt": [
+        "Just let me explain.",
+        "Listen to me for a second."
+      ]
+    },
+    {
+      "id": "bf-33",
+      "chapter": "ch04",
+      "text": "I know it sounds crazy.",
+      "ja": "おかしく聞こえるのはわかってる。",
+      "textbook": "I realize this may seem hard to believe.",
+      "pronunciationTip": "アイ ノウ イット サウンズ クレイジー（know it がノウイットに）",
+      "nuance": "信じてもらえなさそうな事実を打ち明ける前の完璧なクッション言葉。",
+      "casual": 2,
+      "alt": [
+        "Bear with me here.",
+        "It's hard to believe, I know."
+      ]
+    },
+    {
+      "id": "bf-34",
+      "chapter": "ch04",
+      "text": "Let me think.",
+      "ja": "ちょっと考えさせて。",
+      "textbook": "Please give me a moment to consider this.",
+      "pronunciationTip": "レミ シンク（Let me がレミに縮まる）",
+      "nuance": "答えをすぐに出せないときに間を取る、会話のつなぎとして超便利な表現。",
+      "casual": 2,
+      "alt": [
+        "Give me a second.",
+        "Let me figure this out."
+      ]
+    },
+    {
+      "id": "bf-35",
+      "chapter": "ch04",
+      "text": "We have a big problem.",
+      "ja": "大問題が発生したぞ。",
+      "textbook": "We are facing a serious issue.",
+      "pronunciationTip": "ウィ ハヴ ア ビッグ プロブレム（big に強勢）",
+      "nuance": "計画に深刻な穴が見つかったときに状況を共有するシンプルな表現。",
+      "casual": 2,
+      "alt": [
+        "We're in trouble.",
+        "We've got a situation."
+      ]
+    },
+    {
+      "id": "bf-36",
+      "chapter": "ch04",
+      "text": "There's got to be a way.",
+      "ja": "何か方法があるはずだ。",
+      "textbook": "There must be a solution to this.",
+      "pronunciationTip": "ゼアズ ガタ ビー ア ウェイ（got to がガタに縮まる）",
+      "nuance": "絶体絶命に見えても諦めずに突破口を探すときの、前向きで粘り強い表現。",
+      "casual": 3,
+      "alt": [
+        "We'll figure something out.",
+        "There has to be a solution."
+      ]
+    },
+    {
+      "id": "bf-37",
+      "chapter": "ch04",
+      "text": "That's brilliant!",
+      "ja": "それ、天才的だ！",
+      "textbook": "That is an exceptionally clever idea!",
+      "pronunciationTip": "ザッツ ブリリアント（ブリに強勢）",
+      "nuance": "名案が浮かんだときや相手のアイデアを絶賛するときに使う、勢いのある褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "That's genius!",
+        "What a great idea!"
+      ]
+    },
+    {
+      "id": "bf-38",
+      "chapter": "ch04",
+      "text": "Are you sure about this?",
+      "ja": "本当にこれで大丈夫？",
+      "textbook": "Are you completely certain about this plan?",
+      "pronunciationTip": "アー ユー シュア アバウト ディス（sure about がシュアラバウトに）",
+      "nuance": "リスクの高い作戦を実行する前に、念を押して確認するときの定番表現。",
+      "casual": 2,
+      "alt": [
+        "Do you really think this will work?",
+        "Are you positive?"
+      ]
+    },
+    {
+      "id": "bf-39",
+      "chapter": "ch04",
+      "text": "It's our only chance.",
+      "ja": "これが唯一のチャンスなんだ。",
+      "textbook": "This is the only opportunity we have.",
+      "pronunciationTip": "イッツ アワー オウンリー チャンス（only に強勢）",
+      "nuance": "他に選択肢がないからやるしかない、と覚悟を決めるときの説得フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We don't have a choice.",
+        "It's now or never."
+      ]
+    },
+    {
+      "id": "bf-40",
+      "chapter": "ch04",
+      "text": "Don't mess this up.",
+      "ja": "絶対に失敗するなよ。",
+      "textbook": "Please make sure not to make any mistakes.",
+      "pronunciationTip": "ドントゥ メス ディス アップ（mess の後に軽く区切る）",
+      "nuance": "大事な役目を任された自分や相棒に気合いを入れるときのカジュアル表現。",
+      "casual": 3,
+      "alt": [
+        "Don't blow this.",
+        "Stay focused."
+      ]
+    },
+    {
+      "id": "bf-41",
+      "chapter": "ch05",
+      "text": "This is so awkward.",
+      "ja": "めちゃくちゃ気まずいんだけど。",
+      "textbook": "This situation is very uncomfortable.",
+      "pronunciationTip": "ディス イズ ソウ オークワード（awkward のオーに強勢）",
+      "nuance": "会話が途切れたときや予想外の鉢合わせをしたときにネイティブが連発する必須語。",
+      "casual": 3,
+      "alt": [
+        "Well, this is uncomfortable.",
+        "That was awkward."
+      ]
+    },
+    {
+      "id": "bf-42",
+      "chapter": "ch05",
+      "text": "You've got the wrong idea.",
+      "ja": "勘違いしてるよ。",
+      "textbook": "You have misunderstood the situation.",
+      "pronunciationTip": "ユーヴ ガット ザ ロング アイディア（wrong の w は発音しない）",
+      "nuance": "恋愛や人間関係で変な誤解をされたときに、慌てて否定する実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "It's not what you think.",
+        "You're getting the wrong impression."
+      ]
+    },
+    {
+      "id": "bf-43",
+      "chapter": "ch05",
+      "text": "Just ask her out.",
+      "ja": "思い切ってデートに誘いなよ。",
+      "textbook": "Simply invite her on a date.",
+      "pronunciationTip": "ジャスト アスク ハー アウト（ask her がアスカーに近く）",
+      "nuance": "ask someone out は「デートに誘う」の超定番句動詞。恋の応援でそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Go talk to her.",
+        "Just tell her how you feel."
+      ]
+    },
+    {
+      "id": "bf-44",
+      "chapter": "ch05",
+      "text": "What do I say?",
+      "ja": "何て言えばいいんだ？",
+      "textbook": "What would be the right thing to say?",
+      "pronunciationTip": "ワット ドゥ アイ セイ（do I がドゥアイと滑らかに）",
+      "nuance": "緊張して頭が真っ白になったときに、友人へ助けを求めるリアルなひとこと。",
+      "casual": 2,
+      "alt": [
+        "I don't know what to say.",
+        "Help me out here."
+      ]
+    },
+    {
+      "id": "bf-45",
+      "chapter": "ch05",
+      "text": "Just be yourself.",
+      "ja": "ありのままの自分でいればいいよ。",
+      "textbook": "Simply act naturally.",
+      "pronunciationTip": "ジャスト ビー ユアセルフ（yourself に強勢）",
+      "nuance": "面接でもデートでも、緊張している相手にかける最も温かく定番のアドバイス。",
+      "casual": 2,
+      "alt": [
+        "Act natural.",
+        "Don't overthink it."
+      ]
+    },
+    {
+      "id": "bf-46",
+      "chapter": "ch05",
+      "text": "Smooth move.",
+      "ja": "やるね（ナイスな動き／皮肉で「やらかしたね」）。",
+      "textbook": "That was a very clever action.",
+      "pronunciationTip": "スムーズ ムーヴ（言い方で褒めにも皮肉にもなる）",
+      "nuance": "かっこよく決まったときにも、ドジを踏んだときのツッコミにも使えるアメリカ英語らしい表現。",
+      "casual": 3,
+      "alt": [
+        "Nice going.",
+        "Way to go."
+      ]
+    },
+    {
+      "id": "bf-47",
+      "chapter": "ch05",
+      "text": "It's not working.",
+      "ja": "うまくいってないぞ。",
+      "textbook": "This approach is not producing the desired result.",
+      "pronunciationTip": "イッツ ナット ワーキング（working のワに強勢）",
+      "nuance": "作戦や機械、やり方が機能していないときに即座に状況を伝える超実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "This isn't going as planned.",
+        "Time for Plan B."
+      ]
+    },
+    {
+      "id": "bf-48",
+      "chapter": "ch05",
+      "text": "Change of plans.",
+      "ja": "予定変更だ。",
+      "textbook": "We need to alter our original plan.",
+      "pronunciationTip": "チェインジ オブ プランズ（change of がチェインジョヴに）",
+      "nuance": "ハプニングが起きて急きょ作戦を切り替えるときの、短くて切れ味のいいひとこと。",
+      "casual": 2,
+      "alt": [
+        "We need a new plan.",
+        "Let's improvise."
+      ]
+    },
+    {
+      "id": "bf-49",
+      "chapter": "ch05",
+      "text": "Trust me on this.",
+      "ja": "これに関しては俺を信じて。",
+      "textbook": "Please have faith in my judgment on this matter.",
+      "pronunciationTip": "トラスト ミー オン ディス（on this がオンディスと軽く）",
+      "nuance": "相手が不安がっているときに「大丈夫だから任せて」と安心させる頼もしいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Just trust me.",
+        "I know what I'm doing."
+      ]
+    },
+    {
+      "id": "bf-50",
+      "chapter": "ch05",
+      "text": "Everything is gonna be fine.",
+      "ja": "全部うまくいくよ。",
+      "textbook": "Everything will turn out well.",
+      "pronunciationTip": "エヴリシング イズ ガナ ビー ファイン（going to がガナに）",
+      "nuance": "焦る相手や自分を落ち着かせるときに使う、安心感のある定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "It'll all work out.",
+        "Don't panic."
+      ]
+    },
+    {
+      "id": "bf-51",
+      "chapter": "ch06",
+      "text": "Hey, leave him alone!",
+      "ja": "おい、彼に手を出すな！",
+      "textbook": "Please stop bothering him immediately.",
+      "pronunciationTip": "ヘイ リーヴ ヒム アロウン（leave him がリーヴィムにつながる）",
+      "nuance": "誰かが絡まれたりいじめられたりしているときに、間に入って止める力強い表現。",
+      "casual": 3,
+      "alt": [
+        "Back off!",
+        "Pick on someone your own size!"
+      ]
+    },
+    {
+      "id": "bf-52",
+      "chapter": "ch06",
+      "text": "Mind your own business.",
+      "ja": "余計なお世話だ（首を突っ込むな）。",
+      "textbook": "Please do not interfere in my personal matters.",
+      "pronunciationTip": "マインド ユア オウン ビジネス（business はビズネス）",
+      "nuance": "お節介や干渉をきっぱり跳ね返すときの定番表現。少し強めなので使いどころに注意。",
+      "casual": 3,
+      "alt": [
+        "Stay out of this.",
+        "It's none of your business."
+      ]
+    },
+    {
+      "id": "bf-53",
+      "chapter": "ch06",
+      "text": "Nobody calls me chicken.",
+      "ja": "誰にも腰抜けとは言わせない。",
+      "textbook": "I will not let anyone call me a coward.",
+      "pronunciationTip": "ノウバディ コールズ ミー チキン（chicken は「臆病者」）",
+      "nuance": "挑発にカッとなってしまう主人公の象徴的なニュアンス。日常では冗談交じりの意地としても使われる。",
+      "casual": 3,
+      "alt": [
+        "I'm not a coward.",
+        "Don't underestimate me."
+      ]
+    },
+    {
+      "id": "bf-54",
+      "chapter": "ch06",
+      "text": "Stand up for yourself.",
+      "ja": "自分のために立ち上がれ（言い返せ）。",
+      "textbook": "Defend your own rights and dignity.",
+      "pronunciationTip": "スタンド アップ フォー ユアセルフ（stand up がスタンダップに）",
+      "nuance": "言いなりになっている相手に対し「自分を大切にしろ」と背中を押すとても前向きな表現。",
+      "casual": 2,
+      "alt": [
+        "Don't let them push you around.",
+        "Speak up for yourself."
+      ]
+    },
+    {
+      "id": "bf-55",
+      "chapter": "ch06",
+      "text": "Take your hands off her.",
+      "ja": "彼女から手を離せ。",
+      "textbook": "Let go of her immediately.",
+      "pronunciationTip": "テイク ユア ハンズ オフ ハー（hands off がハンゾフにつながる）",
+      "nuance": "大切な人を守るために、毅然とした態度で言い放つドラマチックなフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let her go!",
+        "Don't touch her!"
+      ]
+    },
+    {
+      "id": "bf-56",
+      "chapter": "ch06",
+      "text": "I've had enough of you.",
+      "ja": "お前にはもううんざりだ。",
+      "textbook": "I can no longer tolerate your behavior.",
+      "pronunciationTip": "アイヴ ハド イナフ オブ ユー（had enough がハディナフに）",
+      "nuance": "これまでずっと我慢してきた相手に対して、ついに一線を引くときの強い表現。",
+      "casual": 2,
+      "alt": [
+        "That's the last straw.",
+        "I'm done taking this from you."
+      ]
+    },
+    {
+      "id": "bf-57",
+      "chapter": "ch06",
+      "text": "You did it!",
+      "ja": "やったね！（やり遂げたね！）",
+      "textbook": "You actually succeeded!",
+      "pronunciationTip": "ユー ディディット（did に歓喜の強勢）",
+      "nuance": "大きな壁を乗り越えた相手を心から称える、シンプルで最高のリアクション。",
+      "casual": 2,
+      "alt": [
+        "Way to go!",
+        "I'm so proud of you!"
+      ]
+    },
+    {
+      "id": "bf-58",
+      "chapter": "ch06",
+      "text": "I didn't know you had it in you.",
+      "ja": "そんな度胸があるなんて知らなかったよ。",
+      "textbook": "I did not realize you were capable of that.",
+      "pronunciationTip": "アイ ディドゥントゥ ノウ ユー ハディット イン ユー（had it in がハディティンに）",
+      "nuance": "have it in oneself は「内に秘めた力を持っている」。相手を見直したときの粋な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "You really surprised me.",
+        "Look at you!"
+      ]
+    },
+    {
+      "id": "bf-59",
+      "chapter": "ch06",
+      "text": "That took guts.",
+      "ja": "すごい度胸だったね。",
+      "textbook": "That required a lot of courage.",
+      "pronunciationTip": "ザット トゥック ガッツ（guts は「勇気・根性」）",
+      "nuance": "怖い状況で一歩踏み出した相手を称賛する、こなれたネイティブ表現。",
+      "casual": 3,
+      "alt": [
+        "That was really brave.",
+        "You've got nerve."
+      ]
+    },
+    {
+      "id": "bf-60",
+      "chapter": "ch06",
+      "text": "Guess you guys aren't ready for that yet.",
+      "ja": "みんなにはまだちょっと早かったかな。",
+      "textbook": "I suppose the audience is not quite prepared for this yet.",
+      "pronunciationTip": "ゲス ユー ガイズ アーント レディ フォー ザット イェット（Guess は I guess の省略）",
+      "nuance": "先鋭的なアイデアやパフォーマンスに周囲がポカンとしたとき、茶目っ気たっぷりに締める名表現。",
+      "casual": 3,
+      "alt": [
+        "Maybe I went a little too far.",
+        "Ahead of my time, I guess."
+      ]
+    },
+    {
+      "id": "bf-61",
+      "chapter": "ch07",
+      "text": "We're running out of time!",
+      "ja": "時間がなくなってきた！",
+      "textbook": "We have very little time remaining.",
+      "pronunciationTip": "ウィア ラニング アウタ タイム（out of がアウタに縮まる）",
+      "nuance": "締切や本番が迫って焦っているときに、仕事でも日常でもよく使う緊迫フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Time is ticking!",
+        "We need to hurry!"
+      ]
+    },
+    {
+      "id": "bf-62",
+      "chapter": "ch07",
+      "text": "Hurry up!",
+      "ja": "急いで！",
+      "textbook": "Please move more quickly.",
+      "pronunciationTip": "ハリー アップ（短く勢いよく）",
+      "nuance": "一刻を争うときの基本中の基本。少し丁寧に言うなら Let's hurry. が自然。",
+      "casual": 3,
+      "alt": [
+        "Move it!",
+        "Step on it!"
+      ]
+    },
+    {
+      "id": "bf-63",
+      "chapter": "ch07",
+      "text": "Watch out!",
+      "ja": "危ない！気をつけて！",
+      "textbook": "Be careful of the immediate danger!",
+      "pronunciationTip": "ウォッチャウト（watch out がつながる）",
+      "nuance": "目の前に危険が迫ったときに反射的に叫ぶ必須フレーズ。Look out! も同じ。",
+      "casual": 3,
+      "alt": [
+        "Look out!",
+        "Heads up!"
+      ]
+    },
+    {
+      "id": "bf-64",
+      "chapter": "ch07",
+      "text": "Wait for my signal.",
+      "ja": "俺の合図を待って。",
+      "textbook": "Please wait until I give you the cue.",
+      "pronunciationTip": "ウェイト フォー マイ シグナル（for は弱く）",
+      "nuance": "チームでタイミングを合わせて行動するときの定番指示。イベント運営や撮影でも使える。",
+      "casual": 2,
+      "alt": [
+        "Go on my mark.",
+        "Wait until I say go."
+      ]
+    },
+    {
+      "id": "bf-65",
+      "chapter": "ch07",
+      "text": "Come on, start!",
+      "ja": "おい、エンジンかかってくれ！",
+      "textbook": "Please start working now!",
+      "pronunciationTip": "カモン スタート（Come on がカモンに）",
+      "nuance": "肝心なときに動かない車やパソコンに向かって祈るように声をかけるリアルな表現。",
+      "casual": 3,
+      "alt": [
+        "Don't fail me now!",
+        "Work, please!"
+      ]
+    },
+    {
+      "id": "bf-66",
+      "chapter": "ch07",
+      "text": "We're not gonna make it!",
+      "ja": "間に合わないよ！",
+      "textbook": "We will not be able to reach it in time.",
+      "pronunciationTip": "ウィア ナット ガナ メイキット（make it がメイキットに）",
+      "nuance": "make it は「間に合う・成功する」。電車や締切に間に合わなさそうなときの定番表現。",
+      "casual": 3,
+      "alt": [
+        "It's too late!",
+        "We're going to miss it!"
+      ]
+    },
+    {
+      "id": "bf-67",
+      "chapter": "ch07",
+      "text": "Just floor it!",
+      "ja": "アクセル全開で行け！",
+      "textbook": "Accelerate to maximum speed immediately!",
+      "pronunciationTip": "ジャスト フローリット（floor it がフローリットに）",
+      "nuance": "アクセルを床（floor）まで踏み込む、という意味の映画頻出イディオム。",
+      "casual": 3,
+      "alt": [
+        "Hit the gas!",
+        "Go faster!"
+      ]
+    },
+    {
+      "id": "bf-68",
+      "chapter": "ch07",
+      "text": "Now or never!",
+      "ja": "今しかない！",
+      "textbook": "This is our final and only chance.",
+      "pronunciationTip": "ナウ オア ネヴァー（now に強勢）",
+      "nuance": "迷いを断ち切って一気に飛び出すときの、短くて最高にかっこいい決断フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Here goes nothing!",
+        "This is it!"
+      ]
+    },
+    {
+      "id": "bf-69",
+      "chapter": "ch07",
+      "text": "That was close!",
+      "ja": "危なかったー！（ギリギリだった！）",
+      "textbook": "We barely avoided a disaster.",
+      "pronunciationTip": "ザット ワズ クロウス（close の s は濁らない）",
+      "nuance": "危機一髪で助かったあとにホッと息を吐きながら言う超定番表現。",
+      "casual": 2,
+      "alt": [
+        "What a close call!",
+        "Too close for comfort!"
+      ]
+    },
+    {
+      "id": "bf-70",
+      "chapter": "ch07",
+      "text": "We made it!",
+      "ja": "間に合った！／やり遂げたぞ！",
+      "textbook": "We successfully arrived in time.",
+      "pronunciationTip": "ウィ メイディット（made it がメイディットに）",
+      "nuance": "目的地に着いたときや困難な目標を達成したときの、喜び爆発のひとこと。",
+      "casual": 2,
+      "alt": [
+        "We did it!",
+        "Mission accomplished!"
+      ]
+    },
+    {
+      "id": "bf-71",
+      "chapter": "ch08",
+      "text": "Good to be back.",
+      "ja": "戻ってこられてよかった。",
+      "textbook": "It feels great to have returned home.",
+      "pronunciationTip": "グッド トゥ ビー バック（It's を省いた自然な口語）",
+      "nuance": "旅行や出張、長い挑戦から帰ってきたときにしみじみと言う定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "It's great to be home.",
+        "There's no place like home."
+      ]
+    },
+    {
+      "id": "bf-72",
+      "chapter": "ch08",
+      "text": "Are you okay?",
+      "ja": "大丈夫？怪我はない？",
+      "textbook": "Are you unharmed and feeling alright?",
+      "pronunciationTip": "アー ユー オウケイ（語尾を上げて心配そうに）",
+      "nuance": "転んだ人や大変な目に遭った人へ、真っ先に駆け寄ってかける優しい基本表現。",
+      "casual": 2,
+      "alt": [
+        "You alright?",
+        "Did you get hurt?"
+      ]
+    },
+    {
+      "id": "bf-73",
+      "chapter": "ch08",
+      "text": "I'm so glad you're safe.",
+      "ja": "無事で本当によかった。",
+      "textbook": "I am very relieved that you are unharmed.",
+      "pronunciationTip": "アイム ソウ グラッド ユア セイフ（glad の d は軽く）",
+      "nuance": "心配していた相手が無事だったとわかった瞬間の、心からの安堵を表すフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Thank goodness you're okay.",
+        "What a relief!"
+      ]
+    },
+    {
+      "id": "bf-74",
+      "chapter": "ch08",
+      "text": "What happened here?",
+      "ja": "ここで何があったの？",
+      "textbook": "Could you explain what changed here?",
+      "pronunciationTip": "ワット ハプンド ヒア（happened の d は軽く）",
+      "nuance": "見慣れた場所の様子がガラッと変わっていたときに驚く自然なひとこと。",
+      "casual": 2,
+      "alt": [
+        "Everything looks different.",
+        "What did I miss?"
+      ]
+    },
+    {
+      "id": "bf-75",
+      "chapter": "ch08",
+      "text": "Everything worked out.",
+      "ja": "全部うまく収まったね。",
+      "textbook": "All the problems have been resolved favorably.",
+      "pronunciationTip": "エヴリシング ワークト アウト（worked out がワークタウトに）",
+      "nuance": "ハラハラした出来事がハッピーエンドに落ち着いたときの安堵の表現。",
+      "casual": 2,
+      "alt": [
+        "All's well that ends well.",
+        "It turned out even better."
+      ]
+    },
+    {
+      "id": "bf-76",
+      "chapter": "ch08",
+      "text": "You saved my life.",
+      "ja": "命の恩人だよ（本当に助かったよ）。",
+      "textbook": "I owe you a tremendous debt of gratitude.",
+      "pronunciationTip": "ユー セイヴド マイ ライフ（saved の d は軽く）",
+      "nuance": "文字通りの命の危機だけでなく、日常で「大ピンチを救ってくれた！」と大げさに感謝するときにもよく使う。",
+      "casual": 2,
+      "alt": [
+        "You're a lifesaver!",
+        "I owe you one."
+      ]
+    },
+    {
+      "id": "bf-77",
+      "chapter": "ch08",
+      "text": "I can't thank you enough.",
+      "ja": "感謝してもしきれないよ。",
+      "textbook": "Words cannot express how grateful I am.",
+      "pronunciationTip": "アイ キャントゥ サンキュー イナフ（thank you がサンキューに）",
+      "nuance": "単なる Thank you. を超えた深い感謝を伝えるときに使える、覚えておきたい定番表現。",
+      "casual": 1,
+      "alt": [
+        "Thank you so much for everything.",
+        "I'm forever grateful."
+      ]
+    },
+    {
+      "id": "bf-78",
+      "chapter": "ch08",
+      "text": "Your future hasn't been written yet.",
+      "ja": "君の未来はまだ白紙なんだよ。",
+      "textbook": "Your destiny is not predetermined.",
+      "pronunciationTip": "ユア フューチャー ハズントゥ ビン リトゥン イェット（written の w は発音しない）",
+      "nuance": "未来は決まっていない、自分の手でどうにでも変えられるという希望に満ちたメッセージ。",
+      "casual": 2,
+      "alt": [
+        "The future is up to you.",
+        "You get to write your own future."
+      ]
+    },
+    {
+      "id": "bf-79",
+      "chapter": "ch08",
+      "text": "Make it a good one.",
+      "ja": "素晴らしいものにしてくれよ。",
+      "textbook": "Make the very best of your future.",
+      "pronunciationTip": "メイキット ア グッド ワン（Make it がメイキットに）",
+      "nuance": "新しい門出を迎える相手や、一日を始める相手に「良いものにしろよ」と贈る粋な言葉。",
+      "casual": 2,
+      "alt": [
+        "Make the most of it.",
+        "Have a great one."
+      ]
+    },
+    {
+      "id": "bf-80",
+      "chapter": "ch08",
+      "text": "Ready for the next adventure?",
+      "ja": "次の冒険の準備はいい？",
+      "textbook": "Are you prepared for what comes next?",
+      "pronunciationTip": "レディ フォー ザ ネクスト アドヴェンチャー（Are you を省いた軽快な口語）",
+      "nuance": "ひとつの物語が終わってすぐ次のワクワクへ向かう、爽快なラストにぴったりな表現。",
+      "casual": 2,
+      "alt": [
+        "Here we go again!",
+        "Let's see what's next!"
+      ]
+    }
+  ]
+}

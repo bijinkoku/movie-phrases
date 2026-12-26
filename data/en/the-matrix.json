@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "the-matrix",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "マトリックス",
+    "titleOriginal": "The Matrix",
+    "year": 1999,
+    "genre": [
+      "SFアクション",
+      "哲学・覚醒"
+    ],
+    "level": "初中級〜中級",
+    "tagline": "常識を疑い、自分の選択で未来を切り開く実用英語80選",
+    "description": "日常の小さな違和感から真実の選択、限界を超えるトレーニング、仲間との信頼と覚醒まで。『マトリックス』のスリリングな展開に沿って、仕事や日常の意思決定・挑戦の場面でそのまま使える実用英語80フレーズを収録しました。",
+    "themeColor": "#064e3b",
+    "accentColor": "#22c55e",
+    "bgGradient": [
+      "#020b06",
+      "#064e3b"
+    ],
+    "motifIcon": "💊",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "暗黒の空間に降り注ぐ緑色のデジタルコードの雨と、静かに浮かぶ赤と青の2つの光",
+      "coverPath": "assets/covers/en-the-matrix.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/the-matrix_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "違和感と現実への疑問",
+      "icon": "💻",
+      "desc": "日常の小さな違和感や、言葉にできない直感を語る表現"
+    },
+    {
+      "id": "ch02",
+      "title": "選択と覚悟",
+      "icon": "💊",
+      "desc": "重大な決断を迫られ、真実を受け入れるときの表現"
+    },
+    {
+      "id": "ch03",
+      "title": "現実の衝撃と目覚め",
+      "icon": "🔌",
+      "desc": "予想外の事実に向き合い、新しい世界に適応する表現"
+    },
+    {
+      "id": "ch04",
+      "title": "鍛錬と限界突破",
+      "icon": "🥋",
+      "desc": "思い込みを外し、新しいスキルに挑戦するときの表現"
+    },
+    {
+      "id": "ch05",
+      "title": "信頼とチームワーク",
+      "icon": "🕶️",
+      "desc": "仲間を信じ、緊迫した状況を連携して乗り切る表現"
+    },
+    {
+      "id": "ch06",
+      "title": "予言・直感・疑念",
+      "icon": "🔮",
+      "desc": "自分の可能性を疑ったり、誰かの言葉に揺れる表現"
+    },
+    {
+      "id": "ch07",
+      "title": "危機と救出の決断",
+      "icon": "🚁",
+      "desc": "窮地で仲間を守るために迷わず動くときの強い表現"
+    },
+    {
+      "id": "ch08",
+      "title": "覚醒と自由への宣言",
+      "icon": "⚡",
+      "desc": "恐れを乗り越え、自分のルールで未来を開く表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "mx-01",
+      "chapter": "ch01",
+      "text": "Something feels off.",
+      "ja": "何かがおかしい気がする。",
+      "textbook": "Something seems wrong.",
+      "pronunciationTip": "サムシング フィールズ オフ（feels off が軽くつながる）",
+      "nuance": "明確な証拠はないけれど直感的に違和感があるときにネイティブが非常によく使う自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Something doesn't feel right.",
+        "Something seems weird."
+      ]
+    },
+    {
+      "id": "mx-02",
+      "chapter": "ch01",
+      "text": "I can't explain it.",
+      "ja": "うまく説明できないんだ。",
+      "textbook": "I am unable to explain this clearly.",
+      "pronunciationTip": "アイ キャント イクスプレイン イット（explain it がつながる）",
+      "nuance": "不思議な感覚や複雑な気持ちを前に「理屈では言えないんだけど」と切り出す定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I don't know how to explain it.",
+        "It's hard to put into words."
+      ]
+    },
+    {
+      "id": "mx-03",
+      "chapter": "ch01",
+      "text": "Have you ever felt that way?",
+      "ja": "そういう感覚になったことはある？",
+      "textbook": "Have you ever experienced that feeling?",
+      "pronunciationTip": "ハヴ ユー エヴァー フェルト ザット ウェイ",
+      "nuance": "自分の不思議な体験や悩みを相手に共有し、共感を求めるときの柔らかい問いかけ。",
+      "casual": 2,
+      "alt": [
+        "Have you ever had that feeling?",
+        "Do you ever feel like that?"
+      ]
+    },
+    {
+      "id": "mx-04",
+      "chapter": "ch01",
+      "text": "It's been driving me crazy.",
+      "ja": "ずっとそれが気になって仕方ないんだ。",
+      "textbook": "It has been bothering me constantly.",
+      "pronunciationTip": "イッツ ビン ドライヴィング ミー クレイジー",
+      "nuance": "疑問や悩みが頭から離れず、イライラしたりモヤモヤしたりしている状態を生き生きと伝える表現。",
+      "casual": 3,
+      "alt": [
+        "It's been bugging me nonstop.",
+        "I can't stop thinking about it."
+      ]
+    },
+    {
+      "id": "mx-05",
+      "chapter": "ch01",
+      "text": "Is this even real?",
+      "ja": "これって本当に現実なのか？",
+      "textbook": "Is this actually happening?",
+      "pronunciationTip": "イズ ディス イーヴン リアル（even を少し強めに）",
+      "nuance": "信じられない出来事や夢のような状況を前に、思わず口に出るリアクション。even が驚きを強調する。",
+      "casual": 3,
+      "alt": [
+        "Am I dreaming?",
+        "Is this actually happening?"
+      ]
+    },
+    {
+      "id": "mx-06",
+      "chapter": "ch01",
+      "text": "You're not imagining things.",
+      "ja": "気のせいじゃないよ。",
+      "textbook": "What you noticed is actually real.",
+      "pronunciationTip": "ユア ノット イマジニング シングズ",
+      "nuance": "「自分の勘違いかも」と不安がる相手に対して、その違和感や気づきが正しいと後押しするひとこと。",
+      "casual": 2,
+      "alt": [
+        "It's not just in your head.",
+        "You're not making this up."
+      ]
+    },
+    {
+      "id": "mx-07",
+      "chapter": "ch01",
+      "text": "Follow the signs.",
+      "ja": "サインをたどってみて。",
+      "textbook": "Pay attention to the clues around you.",
+      "pronunciationTip": "フォロウ ザ サインズ",
+      "nuance": "目の前の手がかりや直感に従って進めば答えにたどり着く、と背中を押すシンプルで印象的な表現。",
+      "casual": 2,
+      "alt": [
+        "Follow the clues.",
+        "Trust the signs."
+      ]
+    },
+    {
+      "id": "mx-08",
+      "chapter": "ch01",
+      "text": "I've been looking for you.",
+      "ja": "ずっとあなたを探していた。",
+      "textbook": "I have been trying to find you.",
+      "pronunciationTip": "アイヴ ビン ルッキング フォー ユー",
+      "nuance": "待ち望んでいた相手についに会えたときの定番フレーズ。ビジネスや日常で人を探していた場面でも頻出。",
+      "casual": 2,
+      "alt": [
+        "I've been trying to reach you.",
+        "I was hoping to find you."
+      ]
+    },
+    {
+      "id": "mx-09",
+      "chapter": "ch01",
+      "text": "You know why you're here.",
+      "ja": "なぜ自分がここにいるか分かっているはずだ。",
+      "textbook": "You already understand your purpose here.",
+      "pronunciationTip": "ユー ノウ ワイ ユア ヒア",
+      "nuance": "相手自身が心の奥では答えや理由に気づいているはずだと静かに迫る表現。",
+      "casual": 2,
+      "alt": [
+        "Deep down, you already know why.",
+        "You know what brought you here."
+      ]
+    },
+    {
+      "id": "mx-10",
+      "chapter": "ch01",
+      "text": "There's more to this story.",
+      "ja": "この話にはまだ裏がある。",
+      "textbook": "There are hidden details to this situation.",
+      "pronunciationTip": "ゼアズ モア トゥ ディス ストーリィ",
+      "nuance": "表面に見えていることだけがすべてではないと匂わせるときに使える、会話でもビジネスでも便利なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's not the whole story.",
+        "There's more going on here."
+      ]
+    },
+    {
+      "id": "mx-11",
+      "chapter": "ch02",
+      "text": "It's your choice.",
+      "ja": "選ぶのは君次第だ。",
+      "textbook": "The decision is entirely up to you.",
+      "pronunciationTip": "イッツ ユア チョイス",
+      "nuance": "強制せず、最終的な判断を相手に委ねるときの短くて重みのある表現。日常の軽い選択から人生の決断まで幅広く使える。",
+      "casual": 2,
+      "alt": [
+        "It's up to you.",
+        "The call is yours."
+      ]
+    },
+    {
+      "id": "mx-12",
+      "chapter": "ch02",
+      "text": "There's no turning back.",
+      "ja": "もう後戻りはできない。",
+      "textbook": "Once you start, you cannot go back.",
+      "pronunciationTip": "ゼアズ ノウ ターニング バック",
+      "nuance": "一度踏み出したら元には戻れない重大な一歩を前に使う定番表現。転職・起業・大きな決断の場面でよく登場する。",
+      "casual": 2,
+      "alt": [
+        "There's no going back now.",
+        "We've passed the point of no return."
+      ]
+    },
+    {
+      "id": "mx-13",
+      "chapter": "ch02",
+      "text": "Are you ready for the truth?",
+      "ja": "真実を知る覚悟はできているか？",
+      "textbook": "Are you prepared to hear the reality?",
+      "pronunciationTip": "アー ユー レディ フォー ザ トゥルース",
+      "nuance": "耳の痛い事実や衝撃的な話を切り出す前に、相手の心構えを確認する印象的な問いかけ。",
+      "casual": 2,
+      "alt": [
+        "Can you handle the truth?",
+        "Do you really want to know?"
+      ]
+    },
+    {
+      "id": "mx-14",
+      "chapter": "ch02",
+      "text": "You have to see it for yourself.",
+      "ja": "自分の目で確かめるしかない。",
+      "textbook": "You need to experience it directly.",
+      "pronunciationTip": "ユー ハフトゥ シー イット フォー ユアセルフ",
+      "nuance": "言葉で説明するより実際に体験・確認する方が早いと伝えるときのネイティブ定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You have to experience it firsthand.",
+        "Seeing is believing."
+      ]
+    },
+    {
+      "id": "mx-15",
+      "chapter": "ch02",
+      "text": "Take a chance.",
+      "ja": "思い切って賭けてみろ。",
+      "textbook": "Take a risk and try it.",
+      "pronunciationTip": "テイク ア チャンス（take a がつながってテイカ）",
+      "nuance": "失敗を恐れて迷っている相手に「やってみる価値はあるよ」と前向きに背中を押す表現。",
+      "casual": 2,
+      "alt": [
+        "Give it a shot.",
+        "Take a leap of faith."
+      ]
+    },
+    {
+      "id": "mx-16",
+      "chapter": "ch02",
+      "text": "I want to know the truth.",
+      "ja": "本当のことを知りたい。",
+      "textbook": "I would like to know what is actually true.",
+      "pronunciationTip": "アイ ウォナ ノウ ザ トゥルース（want to は会話でウォナになりやすい）",
+      "nuance": "ごまかしや気遣いはいらないから事実を教えてほしい、と真っ直ぐに伝える表現。",
+      "casual": 2,
+      "alt": [
+        "Just tell me the truth.",
+        "I need to know what's really going on."
+      ]
+    },
+    {
+      "id": "mx-17",
+      "chapter": "ch02",
+      "text": "This is your last chance.",
+      "ja": "これが最後のチャンスだ。",
+      "textbook": "This is your final opportunity.",
+      "pronunciationTip": "ディス イズ ユア ラスト チャンス",
+      "nuance": "期限や分岐点が迫っていることをはっきり伝えるひとこと。警告にも、今しかないという後押しにも使える。",
+      "casual": 2,
+      "alt": [
+        "It's now or never.",
+        "You won't get another shot."
+      ]
+    },
+    {
+      "id": "mx-18",
+      "chapter": "ch02",
+      "text": "Don't overthink it.",
+      "ja": "考えすぎるな。",
+      "textbook": "Do not analyze it too much.",
+      "pronunciationTip": "ドウント オーヴァーシンク イット（think it がつながる）",
+      "nuance": "迷いすぎて動けなくなっている人にかける、日常会話で非常によく使われるアドバイス。",
+      "casual": 3,
+      "alt": [
+        "You're overthinking this.",
+        "Just go with your gut."
+      ]
+    },
+    {
+      "id": "mx-19",
+      "chapter": "ch02",
+      "text": "I'm all in.",
+      "ja": "全力で乗るよ（覚悟は決めた）。",
+      "textbook": "I am completely committed to this.",
+      "pronunciationTip": "アイム オール イン（all in がつながってオーリン）",
+      "nuance": "ポーカー由来で、中途半端ではなく全面的に参加・コミットする意思を示すかっこいい口語表現。",
+      "casual": 3,
+      "alt": [
+        "Count me in.",
+        "I'm fully committed."
+      ]
+    },
+    {
+      "id": "mx-20",
+      "chapter": "ch02",
+      "text": "Make up your mind.",
+      "ja": "決心しなよ。",
+      "textbook": "Please reach a decision.",
+      "pronunciationTip": "メイク アップ ユア マインド（make up がつながってメイカップ）",
+      "nuance": "優柔不断になっている相手や自分自身に「そろそろ決めよう」と促す定番イディオム。",
+      "casual": 2,
+      "alt": [
+        "Decide already.",
+        "Pick a side."
+      ]
+    },
+    {
+      "id": "mx-21",
+      "chapter": "ch03",
+      "text": "Welcome to the real world.",
+      "ja": "現実の世界へようこそ。",
+      "textbook": "This is what reality is actually like.",
+      "pronunciationTip": "ウェルカム トゥ ザ リアル ワールド",
+      "nuance": "理想と現実のギャップに直面した人へ、少し皮肉や励ましを込めてかける英語圏の超定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's the real world for you.",
+        "Welcome to reality."
+      ]
+    },
+    {
+      "id": "mx-22",
+      "chapter": "ch03",
+      "text": "Take it slow.",
+      "ja": "ゆっくりでいいよ。",
+      "textbook": "Proceed gradually without rushing.",
+      "pronunciationTip": "テイク イット スロウ（take it がつながってテイキッ）",
+      "nuance": "新しい環境や回復期にいる相手を気遣い、焦らなくていいと伝える優しいひとこと。",
+      "casual": 2,
+      "alt": [
+        "Take your time.",
+        "One step at a time."
+      ]
+    },
+    {
+      "id": "mx-23",
+      "chapter": "ch03",
+      "text": "It's a lot to take in.",
+      "ja": "一度に受け止めるには情報量が多すぎる。",
+      "textbook": "That is a great deal of information to process.",
+      "pronunciationTip": "イッツ ア ロット トゥ テイク イン（take in がつながる）",
+      "nuance": "驚きの事実や大量の新しい情報を聞いたときに「ちょっと整理する時間がほしい」と伝える超頻出表現。",
+      "casual": 2,
+      "alt": [
+        "That's a lot to process.",
+        "I need a minute to digest this."
+      ]
+    },
+    {
+      "id": "mx-24",
+      "chapter": "ch03",
+      "text": "I can't believe my eyes.",
+      "ja": "自分の目が信じられない。",
+      "textbook": "I am astonished by what I am seeing.",
+      "pronunciationTip": "アイ キャント ビリーヴ マイ アイズ",
+      "nuance": "想像をはるかに超える光景を目の当たりにしたときの素直な驚きを表す定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I can hardly believe what I'm seeing.",
+        "This is unbelievable."
+      ]
+    },
+    {
+      "id": "mx-25",
+      "chapter": "ch03",
+      "text": "Everything I knew was a lie.",
+      "ja": "今まで信じていたことは全部嘘だった。",
+      "textbook": "Everything I believed turned out to be false.",
+      "pronunciationTip": "エヴリシング アイ ニュー ワズ ア ライ",
+      "nuance": "前提や常識が根底から覆されたときの衝撃を表す表現。日常では大げさな冗談としてもよく使われる。",
+      "casual": 2,
+      "alt": [
+        "My whole world just turned upside down.",
+        "Nothing I believed was true."
+      ]
+    },
+    {
+      "id": "mx-26",
+      "chapter": "ch03",
+      "text": "Give me a second.",
+      "ja": "ちょっと待って（少し時間をくれ）。",
+      "textbook": "Please wait a moment.",
+      "pronunciationTip": "ギヴ ミー ア セカンド（会話ではギミア セカンドに近づく）",
+      "nuance": "気持ちを落ち着けたり、少し考えたりするために一瞬の猶予をもらう日常の必須フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Hold on a second.",
+        "Give me a moment."
+      ]
+    },
+    {
+      "id": "mx-27",
+      "chapter": "ch03",
+      "text": "How does this work?",
+      "ja": "これってどういう仕組みなの？",
+      "textbook": "Could you explain how this operates?",
+      "pronunciationTip": "ハウ ダズ ディス ワーク",
+      "nuance": "新しいツール、ルール、システムの仕組みを素直に尋ねるときに仕事でも日常でも大活躍する一言。",
+      "casual": 2,
+      "alt": [
+        "How does it function?",
+        "Walk me through how this works."
+      ]
+    },
+    {
+      "id": "mx-28",
+      "chapter": "ch03",
+      "text": "It takes time to adjust.",
+      "ja": "慣れるには時間がかかるよ。",
+      "textbook": "Adapting to a new environment requires time.",
+      "pronunciationTip": "イット テイクス タイム トゥ アジャスト",
+      "nuance": "新しい職場や環境に戸惑う人を安心させるときにぴったりの落ち着いた表現。",
+      "casual": 2,
+      "alt": [
+        "You'll get used to it eventually.",
+        "It takes a while to settle in."
+      ]
+    },
+    {
+      "id": "mx-29",
+      "chapter": "ch03",
+      "text": "You're safe now.",
+      "ja": "もう安全だよ。",
+      "textbook": "You are out of danger now.",
+      "pronunciationTip": "ユア セイフ ナウ",
+      "nuance": "危機や緊張から抜け出した相手を安心させる、短くて温かい言葉。",
+      "casual": 2,
+      "alt": [
+        "You're out of danger.",
+        "Nothing can hurt you here."
+      ]
+    },
+    {
+      "id": "mx-30",
+      "chapter": "ch03",
+      "text": "Let's start from the beginning.",
+      "ja": "最初から順を追って話そう。",
+      "textbook": "Let us review everything from the very start.",
+      "pronunciationTip": "レッツ スタート フロム ザ ビギニング",
+      "nuance": "混乱した状況を整理し、基本から丁寧に説明し直すときに仕事でも日常でも重宝するフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's go back to square one.",
+        "Let's take it from the top."
+      ]
+    },
+    {
+      "id": "mx-31",
+      "chapter": "ch04",
+      "text": "Free your mind.",
+      "ja": "思考を解き放て。",
+      "textbook": "Let go of your mental limitations.",
+      "pronunciationTip": "フリー ユア マインド",
+      "nuance": "固定観念や「どうせ無理」という思い込みを手放すよう促す、シンプルで力強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Open your mind.",
+        "Let go of your doubts."
+      ]
+    },
+    {
+      "id": "mx-32",
+      "chapter": "ch04",
+      "text": "Show me what you've got.",
+      "ja": "実力を見せてみろ。",
+      "textbook": "Demonstrate your abilities to me.",
+      "pronunciationTip": "ショウ ミー ワッチュヴ ガット（what you've がつながる）",
+      "nuance": "トレーニングや挑戦の場面で、相手の力を試したり鼓舞したりするときによく使われる表現。",
+      "casual": 3,
+      "alt": [
+        "Let's see what you can do.",
+        "Give it everything you've got."
+      ]
+    },
+    {
+      "id": "mx-33",
+      "chapter": "ch04",
+      "text": "Stop trying and just do it.",
+      "ja": "「やろうとする」のをやめて、ただやり切れ。",
+      "textbook": "Stop hesitating and take decisive action.",
+      "pronunciationTip": "ストップ トライイング アン ジャスト ドゥ イット",
+      "nuance": "遠慮やためらいを捨てて結果にコミットするよう促す、スポーツや仕事のコーチングでも刺さる言葉。",
+      "casual": 2,
+      "alt": [
+        "Don't hold back.",
+        "Commit to it fully."
+      ]
+    },
+    {
+      "id": "mx-34",
+      "chapter": "ch04",
+      "text": "You're faster than you think.",
+      "ja": "君は自分で思っているより速い。",
+      "textbook": "You have more speed than you realize.",
+      "pronunciationTip": "ユア ファースター ザン ユー シンク",
+      "nuance": "自信を持ちきれない相手の潜在能力を認め、引き出すときの定番パターン（stronger / smarter 等にも応用可能）。",
+      "casual": 2,
+      "alt": [
+        "You're more capable than you realize.",
+        "Don't underestimate yourself."
+      ]
+    },
+    {
+      "id": "mx-35",
+      "chapter": "ch04",
+      "text": "Everybody falls the first time.",
+      "ja": "最初は誰でも失敗するものだ。",
+      "textbook": "Everyone fails on their first attempt.",
+      "pronunciationTip": "エヴリバディ フォールズ ザ ファースト タイム",
+      "nuance": "初めての挑戦でつまずいた人を励ます、温かくて実用的なひとこと。",
+      "casual": 2,
+      "alt": [
+        "Nobody gets it right on the first try.",
+        "Mistakes are part of learning."
+      ]
+    },
+    {
+      "id": "mx-36",
+      "chapter": "ch04",
+      "text": "Let go of your fear.",
+      "ja": "恐れを手放せ。",
+      "textbook": "Release your anxiety and move forward.",
+      "pronunciationTip": "レット ゴウ オヴ ユア フィア",
+      "nuance": "不安やプレッシャーが行動のブレーキになっているときに使う。let go of ～（〜を手放す）は応用範囲が広い。",
+      "casual": 2,
+      "alt": [
+        "Don't let fear hold you back.",
+        "Push past your fear."
+      ]
+    },
+    {
+      "id": "mx-37",
+      "chapter": "ch04",
+      "text": "Rules can be bent.",
+      "ja": "ルールは曲げられることもある。",
+      "textbook": "Some rules are more flexible than they appear.",
+      "pronunciationTip": "ルールズ キャン ビー ベント",
+      "nuance": "常識やルールを絶対視せず、柔軟に工夫できる余地があると気づかせる表現。bend the rules は定番イディオム。",
+      "casual": 2,
+      "alt": [
+        "There's room to bend the rules.",
+        "Not every rule is set in stone."
+      ]
+    },
+    {
+      "id": "mx-38",
+      "chapter": "ch04",
+      "text": "Focus on what matters.",
+      "ja": "本当に大事なことに集中しろ。",
+      "textbook": "Concentrate on the most important things.",
+      "pronunciationTip": "フォーカス オン ワット マターズ",
+      "nuance": "雑音や枝葉末節に振り回されず本質に目を向けるよう促す、仕事でも毎日使える優秀なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Stay focused on the goal.",
+        "Keep your eyes on the prize."
+      ]
+    },
+    {
+      "id": "mx-39",
+      "chapter": "ch04",
+      "text": "I'm ready to try again.",
+      "ja": "もう一度挑戦する準備ができた。",
+      "textbook": "I am prepared to make another attempt.",
+      "pronunciationTip": "アイム レディ トゥ トライ アゲン",
+      "nuance": "一度失敗しても前向きに立ち上がる姿勢を示す、シンプルで気持ちのいい表現。",
+      "casual": 2,
+      "alt": [
+        "Let's run it back.",
+        "I want another shot at this."
+      ]
+    },
+    {
+      "id": "mx-40",
+      "chapter": "ch04",
+      "text": "Push past your limits.",
+      "ja": "自分の限界を超えろ。",
+      "textbook": "Go beyond what you think you can do.",
+      "pronunciationTip": "プッシュ パスト ユア リミッツ",
+      "nuance": "スポーツ・勉強・仕事の壁を突破しようとするときに使える力強いモチベーション表現。",
+      "casual": 2,
+      "alt": [
+        "Break through your limits.",
+        "Go beyond your comfort zone."
+      ]
+    },
+    {
+      "id": "mx-41",
+      "chapter": "ch05",
+      "text": "I've got your back.",
+      "ja": "後ろは任せて（僕が支えるよ）。",
+      "textbook": "I will support and protect you.",
+      "pronunciationTip": "アイヴ ガット ユア バック（ガッチャ バックに近くなる）",
+      "nuance": "仲間や同僚に「何かあっても味方だよ」と伝える、英語圏で最も親しまれている信頼のフレーズ。",
+      "casual": 3,
+      "alt": [
+        "I'm right behind you.",
+        "You can count on me."
+      ]
+    },
+    {
+      "id": "mx-42",
+      "chapter": "ch05",
+      "text": "Stay alert.",
+      "ja": "警戒を怠るな（集中を切らすな）。",
+      "textbook": "Remain attentive and watchful.",
+      "pronunciationTip": "ステイ アラート",
+      "nuance": "大事な局面やトラブルが起きそうな場面で「気を引き締めていこう」と伝える短い合図。",
+      "casual": 2,
+      "alt": [
+        "Stay sharp.",
+        "Keep your guard up."
+      ]
+    },
+    {
+      "id": "mx-43",
+      "chapter": "ch05",
+      "text": "We need an exit.",
+      "ja": "出口（撤退ルート）が必要だ。",
+      "textbook": "We need a way out of this situation.",
+      "pronunciationTip": "ウィー ニード アン イグジット（need an がつながる）",
+      "nuance": "ピンチの場面での脱出手段だけでなく、ビジネスで「撤退戦略・解決の出口が必要だ」と言うときにも使える。",
+      "casual": 2,
+      "alt": [
+        "We need a way out.",
+        "We need an escape plan."
+      ]
+    },
+    {
+      "id": "mx-44",
+      "chapter": "ch05",
+      "text": "Trust the plan.",
+      "ja": "計画を信じろ。",
+      "textbook": "Have confidence in our strategy.",
+      "pronunciationTip": "トラスト ザ プラン",
+      "nuance": "途中で不安が生じたときにチームを落ち着かせ、決めた方針をやり抜くよう促す一言。",
+      "casual": 2,
+      "alt": [
+        "Stick to the plan.",
+        "Have faith in the process."
+      ]
+    },
+    {
+      "id": "mx-45",
+      "chapter": "ch05",
+      "text": "Something just changed.",
+      "ja": "今、何かが変わった。",
+      "textbook": "There has just been a sudden change.",
+      "pronunciationTip": "サムシング ジャスト チェインジド",
+      "nuance": "状況や空気の異変をいち早く察知して仲間に知らせるときの緊迫感あるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Something shifted.",
+        "The situation just changed."
+      ]
+    },
+    {
+      "id": "mx-46",
+      "chapter": "ch05",
+      "text": "We're running out of time.",
+      "ja": "時間がなくなってきた。",
+      "textbook": "We have very little time remaining.",
+      "pronunciationTip": "ウィア ラニング アウト オヴ タイム（out of がアウタに近づく）",
+      "nuance": "締め切りやタイムリミットが迫っているときに日常でも仕事でも頻繁に使う定番表現。",
+      "casual": 2,
+      "alt": [
+        "Time is running short.",
+        "The clock is ticking."
+      ]
+    },
+    {
+      "id": "mx-47",
+      "chapter": "ch05",
+      "text": "Keep moving.",
+      "ja": "止まるな、動き続けろ。",
+      "textbook": "Continue moving forward without stopping.",
+      "pronunciationTip": "キープ ムーヴィング",
+      "nuance": "緊急時に足を止めないよう促すほか、「落ち込んでも前に進み続けよう」という比喩でもよく使われる。",
+      "casual": 2,
+      "alt": [
+        "Don't stop now.",
+        "Keep going."
+      ]
+    },
+    {
+      "id": "mx-48",
+      "chapter": "ch05",
+      "text": "I'm right here with you.",
+      "ja": "すぐそばにいるよ（一緒だよ）。",
+      "textbook": "I am staying right beside you.",
+      "pronunciationTip": "アイム ライト ヒア ウィズ ユー",
+      "nuance": "困難な局面で「ひとりじゃない」と相手を心強く支える温かい表現。",
+      "casual": 2,
+      "alt": [
+        "You're not alone in this.",
+        "I'm not leaving your side."
+      ]
+    },
+    {
+      "id": "mx-49",
+      "chapter": "ch05",
+      "text": "We're in this together.",
+      "ja": "僕たちは一蓮托生だ（みんなで一緒だ）。",
+      "textbook": "We share this challenge as a team.",
+      "pronunciationTip": "ウィア イン ディス トゥゲザー",
+      "nuance": "チームで困難に立ち向かうときの結束を高める定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We're on the same team.",
+        "We'll get through this together."
+      ]
+    },
+    {
+      "id": "mx-50",
+      "chapter": "ch05",
+      "text": "It was a trap.",
+      "ja": "罠だったんだ。",
+      "textbook": "We were deliberately misled into danger.",
+      "pronunciationTip": "イット ワズ ア トラップ",
+      "nuance": "予想外の落とし穴に気づいたときの短い一言。日常でも「うまい話に引っかかった！」と冗談交じりに使える。",
+      "casual": 2,
+      "alt": [
+        "We walked right into a trap.",
+        "We got set up."
+      ]
+    },
+    {
+      "id": "mx-51",
+      "chapter": "ch06",
+      "text": "Know yourself.",
+      "ja": "自分自身を知れ。",
+      "textbook": "Understand who you truly are.",
+      "pronunciationTip": "ノウ ユアセルフ",
+      "nuance": "他人の評価ではなく、自分の本質や強み・弱みを理解することが大切だと説く普遍的な言葉。",
+      "casual": 1,
+      "alt": [
+        "Be honest with yourself.",
+        "Understand who you are."
+      ]
+    },
+    {
+      "id": "mx-52",
+      "chapter": "ch06",
+      "text": "What if I'm not the right person?",
+      "ja": "もし僕が適任じゃなかったらどうする？",
+      "textbook": "What happens if I am not qualified for this role?",
+      "pronunciationTip": "ワット イフ アイム ノット ザ ライト パーソン",
+      "nuance": "大きな期待を背負ったときの素直な不安を打ち明けるフレーズ。What if ～? は仮定の不安を語る超頻出構文。",
+      "casual": 2,
+      "alt": [
+        "What if you picked the wrong person?",
+        "I'm not sure I'm up to this."
+      ]
+    },
+    {
+      "id": "mx-53",
+      "chapter": "ch06",
+      "text": "Don't worry about it.",
+      "ja": "気にしないで。",
+      "textbook": "There is no need to be concerned about it.",
+      "pronunciationTip": "ドウント ウォリィ アバウト イット（about it がアバウリッに近づく）",
+      "nuance": "失敗や小さなミスをしてしまった相手を軽く受け流して安心させる、日常会話の超定番。",
+      "casual": 3,
+      "alt": [
+        "No worries.",
+        "Forget about it."
+      ]
+    },
+    {
+      "id": "mx-54",
+      "chapter": "ch06",
+      "text": "You already know the answer.",
+      "ja": "答えはもう自分で分かっているはずだよ。",
+      "textbook": "You already have the answer within yourself.",
+      "pronunciationTip": "ユー オールレディ ノウ ジ アンサー",
+      "nuance": "相談してきた相手に対して、実は本人の心の中で結論が出ているとそっと気づかせる一言。",
+      "casual": 2,
+      "alt": [
+        "You know what you have to do.",
+        "The answer is right in front of you."
+      ]
+    },
+    {
+      "id": "mx-55",
+      "chapter": "ch06",
+      "text": "She told me what I needed to hear.",
+      "ja": "彼女は僕に必要な言葉をかけてくれた。",
+      "textbook": "She gave me the exact advice I needed.",
+      "pronunciationTip": "シー トウルド ミー ワット アイ ニーディッド トゥ ヒア",
+      "nuance": "望んでいた答えとは違っても、今の自分にとって一番大切な助言だったと振り返る深い表現。",
+      "casual": 2,
+      "alt": [
+        "That's exactly what I needed to hear.",
+        "Her advice hit home."
+      ]
+    },
+    {
+      "id": "mx-56",
+      "chapter": "ch06",
+      "text": "I'm not sure I believe in fate.",
+      "ja": "運命なんて信じられるか分からないよ。",
+      "textbook": "I am uncertain whether I believe in destiny.",
+      "pronunciationTip": "アイム ノット シュア アイ ビリーヴ イン フェイト",
+      "nuance": "自分の人生は自分でコントロールしたいという価値観を、柔らかく丁寧に伝える表現。",
+      "casual": 2,
+      "alt": [
+        "I don't really buy into fate.",
+        "I prefer to make my own luck."
+      ]
+    },
+    {
+      "id": "mx-57",
+      "chapter": "ch06",
+      "text": "I like being in control.",
+      "ja": "自分の手でコントロールしていたいんだ。",
+      "textbook": "I prefer to remain in charge of my own life.",
+      "pronunciationTip": "アイ ライク ビーイング イン コントロウル",
+      "nuance": "成り行き任せではなく主体的に動きたいという性格やスタンスを説明する実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I like to call my own shots.",
+        "I want to stay in the driver's seat."
+      ]
+    },
+    {
+      "id": "mx-58",
+      "chapter": "ch06",
+      "text": "There's a difference between knowing and doing.",
+      "ja": "知っていることと、実践することには違いがある。",
+      "textbook": "Understanding something is different from putting it into practice.",
+      "pronunciationTip": "ゼアズ ア ディファレンス ビトゥイーン ノウイング アン ドゥイング",
+      "nuance": "知識だけでは不十分で、行動して初めて意味があるという名言風の超実用フレーズ。",
+      "casual": 1,
+      "alt": [
+        "Knowing the path isn't the same as walking it.",
+        "Actions speak louder than knowledge."
+      ]
+    },
+    {
+      "id": "mx-59",
+      "chapter": "ch06",
+      "text": "Wait until you're ready.",
+      "ja": "準備ができるまで待てばいい。",
+      "textbook": "Take your time until you feel prepared.",
+      "pronunciationTip": "ウェイト アンティル ユア レディ",
+      "nuance": "無理に急かさず、相手のタイミングを尊重する落ち着いた気遣いのフレーズ。",
+      "casual": 2,
+      "alt": [
+        "There's no rush.",
+        "Do it when you're ready."
+      ]
+    },
+    {
+      "id": "mx-60",
+      "chapter": "ch06",
+      "text": "Everything happens for a reason.",
+      "ja": "すべての出来事には理由がある。",
+      "textbook": "Every event has a purpose behind it.",
+      "pronunciationTip": "エヴリシング ハプンズ フォー ア リーズン",
+      "nuance": "つらい出来事や予想外の展開を前向きに意味づけるとき、英語圏で非常によく使われる慰め・励ましの言葉。",
+      "casual": 2,
+      "alt": [
+        "Nothing happens by coincidence.",
+        "It'll all make sense eventually."
+      ]
+    },
+    {
+      "id": "mx-61",
+      "chapter": "ch07",
+      "text": "I'm going back for him.",
+      "ja": "彼を助けに戻るよ。",
+      "textbook": "I am going back to rescue him.",
+      "pronunciationTip": "アイム ゴウイング バック フォー ヒム",
+      "nuance": "大切な仲間を見捨てずに引き返す強い決意を表す表現。日常では忘れ物を取りに戻る場面にもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "I'm not leaving him behind.",
+        "I have to go back and get him."
+      ]
+    },
+    {
+      "id": "mx-62",
+      "chapter": "ch07",
+      "text": "That's insane.",
+      "ja": "正気じゃないよ（無茶すぎる）。",
+      "textbook": "That plan is completely unreasonable.",
+      "pronunciationTip": "ザッツ インセイン",
+      "nuance": "無謀な計画へのツッコミとしても、逆に「すごすぎる！」という感嘆としても日常で頻出する一言。",
+      "casual": 3,
+      "alt": [
+        "That's crazy.",
+        "Are you out of your mind?"
+      ]
+    },
+    {
+      "id": "mx-63",
+      "chapter": "ch07",
+      "text": "It's worth the risk.",
+      "ja": "リスクを冒す価値はある。",
+      "textbook": "The potential outcome justifies the risk.",
+      "pronunciationTip": "イッツ ワース ザ リスク",
+      "nuance": "危険や負担を承知の上で「それでもやるべきだ」と判断するときにビジネスでも日常でも使える名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "It's a risk I'm willing to take.",
+        "It's worth a shot."
+      ]
+    },
+    {
+      "id": "mx-64",
+      "chapter": "ch07",
+      "text": "I'm coming with you.",
+      "ja": "私も一緒に行く。",
+      "textbook": "I will accompany you.",
+      "pronunciationTip": "アイム カミング ウィズ ユー",
+      "nuance": "危ない場面でも一人にはさせないという連帯感を示す一言。日常のちょっとしたお出かけにもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "You're not going alone.",
+        "I'm going too."
+      ]
+    },
+    {
+      "id": "mx-65",
+      "chapter": "ch07",
+      "text": "No one has ever done this before.",
+      "ja": "こんなことを成し遂げた人は今までいない。",
+      "textbook": "This has never been accomplished previously.",
+      "pronunciationTip": "ノウ ワン ハズ エヴァー ダン ディス ビフォー",
+      "nuance": "前例のない挑戦の難しさを語るときに使う定番表現。逆に「だからこそやる」という流れにもつながる。",
+      "casual": 2,
+      "alt": [
+        "It's never been done before.",
+        "We're in uncharted territory."
+      ]
+    },
+    {
+      "id": "mx-66",
+      "chapter": "ch07",
+      "text": "That's why it's going to work.",
+      "ja": "だからこそ、うまくいくんだ。",
+      "textbook": "That is the exact reason it will succeed.",
+      "pronunciationTip": "ザッツ ワイ イッツ ゴナ ワーク（going to は会話でゴナ）",
+      "nuance": "相手の予想の裏をかく発想や、逆転の強みを自信たっぷりに語るときの痛快な切り返し。",
+      "casual": 2,
+      "alt": [
+        "That's the whole point.",
+        "That's what gives us the edge."
+      ]
+    },
+    {
+      "id": "mx-67",
+      "chapter": "ch07",
+      "text": "Hold on tight.",
+      "ja": "しっかりつかまっていろ。",
+      "textbook": "Grip tightly and do not let go.",
+      "pronunciationTip": "ホウルド オン タイト（hold on がつながってホウルドン）",
+      "nuance": "物理的にしっかりつかまる場面だけでなく、「ここから大変になるから踏ん張って」という比喩でも使える。",
+      "casual": 2,
+      "alt": [
+        "Hang on tight.",
+        "Brace yourself."
+      ]
+    },
+    {
+      "id": "mx-68",
+      "chapter": "ch07",
+      "text": "Don't let go.",
+      "ja": "手を離すな（諦めるな）。",
+      "textbook": "Keep holding on.",
+      "pronunciationTip": "ドウント レット ゴウ",
+      "nuance": "ギリギリの場面で踏ん張る相手に叫ぶ一言。希望や夢を手放さないでという応援にも使える。",
+      "casual": 2,
+      "alt": [
+        "Keep holding on.",
+        "Don't give up now."
+      ]
+    },
+    {
+      "id": "mx-69",
+      "chapter": "ch07",
+      "text": "We made it.",
+      "ja": "やり遂げた（間に合った）。",
+      "textbook": "We succeeded in getting through.",
+      "pronunciationTip": "ウィー メイド イット（made it がつながってメイディッ）",
+      "nuance": "危機を脱出した瞬間や、大変なプロジェクトを完遂したときの達成感あふれる超頻出フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We pulled it off.",
+        "We did it."
+      ]
+    },
+    {
+      "id": "mx-70",
+      "chapter": "ch07",
+      "text": "I knew you'd come through.",
+      "ja": "君ならやってくれると信じていたよ。",
+      "textbook": "I was confident that you would succeed.",
+      "pronunciationTip": "アイ ニュー ユード カム スルー",
+      "nuance": "期待に応えてくれた仲間を称える最高の褒め言葉。come through は「土壇場で期待に応える」という重要句動詞。",
+      "casual": 2,
+      "alt": [
+        "I knew I could count on you.",
+        "You really came through for us."
+      ]
+    },
+    {
+      "id": "mx-71",
+      "chapter": "ch08",
+      "text": "He's starting to believe.",
+      "ja": "彼は自分の力を信じ始めている。",
+      "textbook": "He is beginning to gain confidence in himself.",
+      "pronunciationTip": "ヒーズ スターティング トゥ ビリーヴ",
+      "nuance": "迷っていた人が殻を破り、自信をつかみ始めた瞬間を見守る印象的な表現。",
+      "casual": 2,
+      "alt": [
+        "He's finally finding his confidence.",
+        "Something just clicked for him."
+      ]
+    },
+    {
+      "id": "mx-72",
+      "chapter": "ch08",
+      "text": "I'm done running.",
+      "ja": "逃げるのはもう終わりだ。",
+      "textbook": "I will no longer run away from this.",
+      "pronunciationTip": "アイム ダン ラニング",
+      "nuance": "be done + -ing（〜するのはもう十分・終わりだ）は、決意表明や区切りをつけるときに非常に便利。",
+      "casual": 2,
+      "alt": [
+        "No more running away.",
+        "I'm facing this head-on."
+      ]
+    },
+    {
+      "id": "mx-73",
+      "chapter": "ch08",
+      "text": "It's time to face this.",
+      "ja": "正面から向き合うときだ。",
+      "textbook": "Now is the moment to confront this challenge.",
+      "pronunciationTip": "イッツ タイム トゥ フェイス ディス",
+      "nuance": "先延ばしにしていた課題や問題にいよいよ取り組む覚悟を決めたときの自然なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Let's face it head-on.",
+        "It's time to stand my ground."
+      ]
+    },
+    {
+      "id": "mx-74",
+      "chapter": "ch08",
+      "text": "I see it clearly now.",
+      "ja": "今ならはっきり見える（全体像がつかめた）。",
+      "textbook": "Everything has become completely clear to me now.",
+      "pronunciationTip": "アイ シー イット クリアリィ ナウ",
+      "nuance": "霧が晴れたように本質や構造を理解したときの爽快なひとこと。仕事で解決策が見えた瞬間にも使える。",
+      "casual": 2,
+      "alt": [
+        "It all makes sense now.",
+        "Now I get the full picture."
+      ]
+    },
+    {
+      "id": "mx-75",
+      "chapter": "ch08",
+      "text": "I'm not afraid anymore.",
+      "ja": "もう怖くない。",
+      "textbook": "I no longer feel any fear.",
+      "pronunciationTip": "アイム ノット アフレイド エニモア",
+      "nuance": "不安やトラウマを乗り越え、静かな強さを手に入れたことを示すまっすぐな表現。",
+      "casual": 2,
+      "alt": [
+        "I'm done being afraid.",
+        "Fear doesn't control me anymore."
+      ]
+    },
+    {
+      "id": "mx-76",
+      "chapter": "ch08",
+      "text": "You have no power over me.",
+      "ja": "もう僕を支配することはできない。",
+      "textbook": "You no longer have any control over me.",
+      "pronunciationTip": "ユー ハヴ ノウ パワー オーヴァー ミー",
+      "nuance": "過去の縛りや理不尽な圧力から完全に自立したことを宣言する力強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "You can't control me anymore.",
+        "You have no hold on me."
+      ]
+    },
+    {
+      "id": "mx-77",
+      "chapter": "ch08",
+      "text": "Anything is possible.",
+      "ja": "不可能なことなんてない。",
+      "textbook": "There is no limit to what can be achieved.",
+      "pronunciationTip": "エニシング イズ ポシブル",
+      "nuance": "限界を外した先にある無限の可能性を語る、前向きで覚えやすい定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "The sky's the limit.",
+        "Nothing is out of reach."
+      ]
+    },
+    {
+      "id": "mx-78",
+      "chapter": "ch08",
+      "text": "This is just the beginning.",
+      "ja": "これはまだ始まりにすぎない。",
+      "textbook": "This marks only the start of our journey.",
+      "pronunciationTip": "ディス イズ ジャスト ザ ビギニング",
+      "nuance": "ひとつの成功や節目を迎えたあと、さらなる未来への期待を込めて締めくくる王道フレーズ。",
+      "casual": 2,
+      "alt": [
+        "We're just getting started.",
+        "The best is yet to come."
+      ]
+    },
+    {
+      "id": "mx-79",
+      "chapter": "ch08",
+      "text": "I'm going to show them.",
+      "ja": "彼らに見せつけてやる（証明してやる）。",
+      "textbook": "I am going to prove what is possible to them.",
+      "pronunciationTip": "アイム ゴナ ショウ ゼム（going to はゴナ）",
+      "nuance": "可能性を疑う人たちに対して、結果で証明するという前向きな闘志を表す表現。",
+      "casual": 2,
+      "alt": [
+        "I'll prove them wrong.",
+        "Wait till they see what's next."
+      ]
+    },
+    {
+      "id": "mx-80",
+      "chapter": "ch08",
+      "text": "Where we go from here is up to you.",
+      "ja": "ここからどこへ向かうかは、君次第だ。",
+      "textbook": "Our future direction depends on your choices.",
+      "pronunciationTip": "ウェア ウィー ゴウ フロム ヒア イズ アップ トゥ ユー",
+      "nuance": "未来を自分の手で選び取る自由と責任を託す、余韻のある締めくくりの名フレーズ。",
+      "casual": 2,
+      "alt": [
+        "What happens next is up to us.",
+        "The next chapter is yours to write."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "la-la-land",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "ラ・ラ・ランド",
+    "titleOriginal": "La La Land",
+    "year": 2016,
+    "genre": [
+      "ミュージカル",
+      "ロマンス・夢"
+    ],
+    "level": "初級〜中級",
+    "tagline": "夢を追う情熱と、恋のときめき・すれ違いを語る実用英語80選",
+    "description": "ハリウッドの街角で夢を追いかける二人の出会い、心躍る恋の始まり、理想と現実の葛藤、そして互いの未来を応援する切ない選択。『ラ・ラ・ランド』の物語に沿って、恋愛や仕事・夢を語る日常会話でそのまま使える実用英語80フレーズを収録しました。",
+    "themeColor": "#3b1d6a",
+    "accentColor": "#facc15",
+    "bgGradient": [
+      "#13092b",
+      "#3b1d6a"
+    ],
+    "motifIcon": "🎹",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "マジックアワーの紫と群青のロサンゼルスの夜空、街灯の下で踊る二人のシルエットと輝く星々",
+      "coverPath": "assets/covers/en-la-la-land.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/la-la-land_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%BB%E3%83%A9%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%89+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "渋滞と都会の日常",
+      "icon": "🚗",
+      "desc": "忙しい毎日にため息をつきつつ、前を向くときのリアルな表現"
+    },
+    {
+      "id": "ch02",
+      "title": "夢とオーディションの現実",
+      "icon": "🎬",
+      "desc": "挑戦・不合格・悔しさを乗り越えて夢を語る表現"
+    },
+    {
+      "id": "ch03",
+      "title": "最悪の出会いから始まる恋",
+      "icon": "✨",
+      "desc": "ちょっとした言い合いや皮肉から距離が縮まる会話表現"
+    },
+    {
+      "id": "ch04",
+      "title": "夜空の下のときめき",
+      "icon": "🌃",
+      "desc": "デートや特別な夜に気持ちを伝えるロマンチックな表現"
+    },
+    {
+      "id": "ch05",
+      "title": "好きなことへの情熱",
+      "icon": "🎷",
+      "desc": "自分のこだわりや本当にやりたいことを熱く語る表現"
+    },
+    {
+      "id": "ch06",
+      "title": "理想と現実のすれ違い",
+      "icon": "🌧️",
+      "desc": "仕事や価値観の違いでぶつかり合うときの切実な表現"
+    },
+    {
+      "id": "ch07",
+      "title": "もう一度、自分を信じる",
+      "icon": "🌟",
+      "desc": "折れかけた心を支え合い、最後のチャンスに挑む表現"
+    },
+    {
+      "id": "ch08",
+      "title": "別れと感謝、それぞれの未来",
+      "icon": "🎹",
+      "desc": "大切な人への想いを胸に、それぞれの道を歩み出す表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "ll-01",
+      "chapter": "ch01",
+      "text": "What a day.",
+      "ja": "なんて一日だ。",
+      "textbook": "Today has been quite an exhausting day.",
+      "pronunciationTip": "ワラ デイ（What a がワラのように軽くつながる）",
+      "nuance": "良い意味でも疲れた意味でも使える万能のひとこと。仕事終わりや大変な出来事のあとにため息まじりでよく使われる。",
+      "casual": 2,
+      "alt": [
+        "It's been a long day.",
+        "What a crazy day."
+      ]
+    },
+    {
+      "id": "ll-02",
+      "chapter": "ch01",
+      "text": "I'm stuck in traffic.",
+      "ja": "渋滞にはまってるんだ。",
+      "textbook": "I am currently delayed due to heavy traffic.",
+      "pronunciationTip": "アイム スタック イン トラフィック（stuck in がスタキンとつながる）",
+      "nuance": "遅刻の連絡で最もよく使う定番フレーズ。stuck は「動けない・行き詰まった」のニュアンス。",
+      "casual": 2,
+      "alt": [
+        "Traffic is terrible right now.",
+        "I'm caught in a traffic jam."
+      ]
+    },
+    {
+      "id": "ll-03",
+      "chapter": "ch01",
+      "text": "I'm running late.",
+      "ja": "ちょっと遅れてるんだ。",
+      "textbook": "I will arrive later than scheduled.",
+      "pronunciationTip": "アイム ラニング レイト（running の g は弱く）",
+      "nuance": "「今向かっているけど遅れそう」という進行中の遅刻を伝える自然な表現。I'm late. より少し柔らかい。",
+      "casual": 2,
+      "alt": [
+        "I'm behind schedule.",
+        "I'll be a few minutes late."
+      ]
+    },
+    {
+      "id": "ll-04",
+      "chapter": "ch01",
+      "text": "Watch where you're going!",
+      "ja": "前を見て歩いてよ！",
+      "textbook": "Please pay attention to where you are walking.",
+      "pronunciationTip": "ウォッチ ウェア ユア ゴウイング（watch を強く発音）",
+      "nuance": "人とぶつかりそうになったときや、危ない運転を見たときに反射的に出るひとこと。",
+      "casual": 3,
+      "alt": [
+        "Look where you're going!",
+        "Be careful!"
+      ]
+    },
+    {
+      "id": "ll-05",
+      "chapter": "ch01",
+      "text": "Not my day.",
+      "ja": "今日はツイてないな。",
+      "textbook": "Nothing seems to be going right for me today.",
+      "pronunciationTip": "ナット マイ デイ（t を軽く止める）",
+      "nuance": "コーヒーをこぼしたり、電車を逃したり、小さな不運が続いたときに苦笑いしながら言う定番表現。",
+      "casual": 3,
+      "alt": [
+        "It's just not my day.",
+        "I can't catch a break today."
+      ]
+    },
+    {
+      "id": "ll-06",
+      "chapter": "ch01",
+      "text": "I need a break.",
+      "ja": "ちょっと休憩が必要だ。",
+      "textbook": "I need to take some time to rest.",
+      "pronunciationTip": "アイ ニードゥ ア ブレイク（need a がニーダとつながる）",
+      "nuance": "仕事の合間の小休止から、人生の息抜きまで幅広く使える。I could use a break. もよく使われる。",
+      "casual": 2,
+      "alt": [
+        "I could use a break.",
+        "I need some time off."
+      ]
+    },
+    {
+      "id": "ll-07",
+      "chapter": "ch01",
+      "text": "Let's get out of here.",
+      "ja": "ここを出よう。",
+      "textbook": "Let us leave this place now.",
+      "pronunciationTip": "レッツ ゲラウタ ヒア（get out of がゲラウタに縮まる）",
+      "nuance": "退屈なパーティーや居心地の悪い場所から抜け出したいときに、親しい相手にささやく定番フレーズ。",
+      "casual": 3,
+      "alt": [
+        "Let's take off.",
+        "Shall we head out?"
+      ]
+    },
+    {
+      "id": "ll-08",
+      "chapter": "ch01",
+      "text": "It's worth a shot.",
+      "ja": "試してみる価値はあるよ。",
+      "textbook": "It is worth trying.",
+      "pronunciationTip": "イッツ ワース ア ショット（worth a がワーサのようにつながる）",
+      "nuance": "成功する保証はないけれど、やってみるだけやってみようと背中を押すときの口語表現。",
+      "casual": 2,
+      "alt": [
+        "It's worth a try.",
+        "Why not give it a go?"
+      ]
+    },
+    {
+      "id": "ll-09",
+      "chapter": "ch01",
+      "text": "Keep your chin up.",
+      "ja": "元気を出して。",
+      "textbook": "Stay positive and do not lose hope.",
+      "pronunciationTip": "キープ ユア チン アップ（chin up がチナップとつながる）",
+      "nuance": "落ち込んでいる相手に「下を向かないで、顔を上げて」と温かく励ます英語らしいイディオム。",
+      "casual": 2,
+      "alt": [
+        "Cheer up.",
+        "Don't let it get you down."
+      ]
+    },
+    {
+      "id": "ll-10",
+      "chapter": "ch01",
+      "text": "Tomorrow is another day.",
+      "ja": "明日はまた新しい日だよ。",
+      "textbook": "We can start fresh tomorrow.",
+      "pronunciationTip": "トゥモロウ イズ アナザー デイ（is another がイザナザーにつながる）",
+      "nuance": "今日うまくいかなくても、気持ちを切り替えて明日に期待するときに使う前向きな定番表現。",
+      "casual": 2,
+      "alt": [
+        "Tomorrow is a new day.",
+        "Things will look better tomorrow."
+      ]
+    },
+    {
+      "id": "ll-11",
+      "chapter": "ch02",
+      "text": "How did it go?",
+      "ja": "どうだった？",
+      "textbook": "How was the result?",
+      "pronunciationTip": "ハウ ディディット ゴウ（did it がディディットにつながる）",
+      "nuance": "面接、プレゼン、オーディション、デートなど、相手が終えたばかりの出来事の結果を尋ねる超定番。",
+      "casual": 2,
+      "alt": [
+        "How did you do?",
+        "How did it turn out?"
+      ]
+    },
+    {
+      "id": "ll-12",
+      "chapter": "ch02",
+      "text": "It didn't go well.",
+      "ja": "うまくいかなかったよ。",
+      "textbook": "The outcome was not satisfactory.",
+      "pronunciationTip": "イット ディドゥントゥ ゴウ ウェル（didn't の t は軽く止める）",
+      "nuance": "期待外れの結果だったことを率直に伝える表現。It could have gone better. と少しぼかすことも多い。",
+      "casual": 2,
+      "alt": [
+        "It didn't work out.",
+        "It could have gone better."
+      ]
+    },
+    {
+      "id": "ll-13",
+      "chapter": "ch02",
+      "text": "I blew it.",
+      "ja": "やらかした、台無しにしちゃった。",
+      "textbook": "I made a serious mistake and missed the opportunity.",
+      "pronunciationTip": "アイ ブルー イット（blew it がブルーイットと滑らかに）",
+      "nuance": "せっかくのチャンスや大事な本番で失敗してしまったときに使う、ネイティブ頻出の口語表現。",
+      "casual": 3,
+      "alt": [
+        "I messed up.",
+        "I ruined my chance."
+      ]
+    },
+    {
+      "id": "ll-14",
+      "chapter": "ch02",
+      "text": "They didn't even listen.",
+      "ja": "話すら聞いてくれなかった。",
+      "textbook": "They did not pay any attention to me.",
+      "pronunciationTip": "ゼイ ディドゥントゥ イーヴン リスン（listen の t は発音しない）",
+      "nuance": "even を入れることで「せめて聞くくらいしてくれてもいいのに」という悔しさや呆れが強く出る。",
+      "casual": 2,
+      "alt": [
+        "They weren't paying attention.",
+        "They brushed me off."
+      ]
+    },
+    {
+      "id": "ll-15",
+      "chapter": "ch02",
+      "text": "I'm sick of this.",
+      "ja": "もうこれにはうんざりだ。",
+      "textbook": "I am completely tired of this situation.",
+      "pronunciationTip": "アイム シック オブ ディス（sick of がシッコブにつながる）",
+      "nuance": "同じ失敗や報われない状況が続いて我慢の限界にきたときの感情的なひとこと。",
+      "casual": 3,
+      "alt": [
+        "I've had enough of this.",
+        "I'm fed up with this."
+      ]
+    },
+    {
+      "id": "ll-16",
+      "chapter": "ch02",
+      "text": "Maybe I'm not good enough.",
+      "ja": "私には実力が足りないのかも。",
+      "textbook": "Perhaps I do not have sufficient talent.",
+      "pronunciationTip": "メイビー アイム ナット グッド イナフ（good enough がグディナフに）",
+      "nuance": "自信を失いかけたときの本音。仕事や創作で行き詰まったときの弱音としてリアルに使える。",
+      "casual": 2,
+      "alt": [
+        "Maybe I don't have what it takes.",
+        "Maybe this isn't for me."
+      ]
+    },
+    {
+      "id": "ll-17",
+      "chapter": "ch02",
+      "text": "Don't give up yet.",
+      "ja": "まだ諦めないで。",
+      "textbook": "Please do not stop trying just yet.",
+      "pronunciationTip": "ドントゥ ギヴ アップ イェット（give up がギヴァップにつながる）",
+      "nuance": "yet を添えることで「まだ終わっていない、これからだよ」という優しい励ましになる。",
+      "casual": 2,
+      "alt": [
+        "Don't throw in the towel.",
+        "Hang in there."
+      ]
+    },
+    {
+      "id": "ll-18",
+      "chapter": "ch02",
+      "text": "Your time will come.",
+      "ja": "きっとあなたの番が来るよ。",
+      "textbook": "You will eventually get your opportunity.",
+      "pronunciationTip": "ユア タイム ウィル カム（time に強勢を置く）",
+      "nuance": "なかなか報われない努力を続けている相手に対し、「必ずチャンスは巡ってくる」と信じて伝える言葉。",
+      "casual": 2,
+      "alt": [
+        "You'll get your chance.",
+        "It'll happen for you."
+      ]
+    },
+    {
+      "id": "ll-19",
+      "chapter": "ch02",
+      "text": "You've got this.",
+      "ja": "あなたならできるよ。",
+      "textbook": "I am confident that you will succeed.",
+      "pronunciationTip": "ユーヴ ガット ディス（got の t は軽く止める）",
+      "nuance": "本番前の相手を送り出すときにネイティブが最もよく使う、短くて力強い応援フレーズ。",
+      "casual": 3,
+      "alt": [
+        "You can do this.",
+        "Go get 'em."
+      ]
+    },
+    {
+      "id": "ll-20",
+      "chapter": "ch02",
+      "text": "Break a leg!",
+      "ja": "本番頑張って！（幸運を祈るよ！）",
+      "textbook": "Good luck with your performance!",
+      "pronunciationTip": "ブレイク ア レッグ（break a がブレイカとつながる）",
+      "nuance": "舞台やオーディションの前に「幸運を」と言う代わりに使う英語圏の伝統的なおまじない表現。",
+      "casual": 3,
+      "alt": [
+        "Good luck out there!",
+        "Knock 'em dead!"
+      ]
+    },
+    {
+      "id": "ll-21",
+      "chapter": "ch03",
+      "text": "Do I know you?",
+      "ja": "どこかでお会いしましたっけ？",
+      "textbook": "Have we met somewhere before?",
+      "pronunciationTip": "ドゥ アイ ノウ ユー（know you がノウユーと滑らかに）",
+      "nuance": "見覚えのある相手に声をかけるとき、または初対面なのに馴れ馴れしい相手に少し警戒して聞くときにも使える。",
+      "casual": 2,
+      "alt": [
+        "Have we met before?",
+        "You look familiar."
+      ]
+    },
+    {
+      "id": "ll-22",
+      "chapter": "ch03",
+      "text": "Fancy meeting you here.",
+      "ja": "こんなところで会うなんて奇遇だね。",
+      "textbook": "What a coincidence to run into you here.",
+      "pronunciationTip": "ファンシー ミーティング ユー ヒア（少し茶目っ気のある抑揚で）",
+      "nuance": "思いがけない場所で再会したときの、ちょっと洒落たユーモラスな挨拶。映画やドラマの定番。",
+      "casual": 2,
+      "alt": [
+        "What a small world.",
+        "I didn't expect to see you here."
+      ]
+    },
+    {
+      "id": "ll-23",
+      "chapter": "ch03",
+      "text": "Are you following me?",
+      "ja": "もしかして後をつけてる？",
+      "textbook": "Are you intentionally coming after me?",
+      "pronunciationTip": "アー ユー フォロウイング ミー（語尾を上げて疑問調に）",
+      "nuance": "偶然何度も顔を合わせた相手に、冗談めかして突っ込むときによく使われる軽いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "We keep running into each other.",
+        "You again?"
+      ]
+    },
+    {
+      "id": "ll-24",
+      "chapter": "ch03",
+      "text": "Don't flatter yourself.",
+      "ja": "うぬぼれないでよ。",
+      "textbook": "Do not think too highly of yourself.",
+      "pronunciationTip": "ドントゥ フラッター ユアセルフ（flatter の tt はラ行に近く）",
+      "nuance": "相手の軽口や勘違いを笑いながら切り返すときの、ウィットに富んだツッコミ表現。",
+      "casual": 3,
+      "alt": [
+        "In your dreams.",
+        "You wish."
+      ]
+    },
+    {
+      "id": "ll-25",
+      "chapter": "ch03",
+      "text": "I didn't mean it like that.",
+      "ja": "そういう意味で言ったんじゃないんだ。",
+      "textbook": "That was not what I intended to imply.",
+      "pronunciationTip": "アイ ディドゥントゥ ミーニット ライク ザット（mean it がミーニットに）",
+      "nuance": "発言が誤解されたときに慌ててフォローする超実用表現。日常会話で非常に出番が多い。",
+      "casual": 2,
+      "alt": [
+        "That came out wrong.",
+        "You took that the wrong way."
+      ]
+    },
+    {
+      "id": "ll-26",
+      "chapter": "ch03",
+      "text": "Let's start over.",
+      "ja": "最初からやり直そう。",
+      "textbook": "Let us begin again from the start.",
+      "pronunciationTip": "レッツ スタート オーヴァー（start over がスタードーヴァーに）",
+      "nuance": "最初の印象が悪かった相手と仕切り直したいときや、計画を一からやり直すときに使える。",
+      "casual": 2,
+      "alt": [
+        "Let's try that again.",
+        "Can we start fresh?"
+      ]
+    },
+    {
+      "id": "ll-27",
+      "chapter": "ch03",
+      "text": "You're not so bad.",
+      "ja": "意外と悪くないね。",
+      "textbook": "You are nicer than I originally thought.",
+      "pronunciationTip": "ユア ナット ソウ バッド（bad を少し伸ばして柔らかく）",
+      "nuance": "最初は苦手だと思っていた相手を見直したときに、照れ隠しを込めて褒める表現。",
+      "casual": 2,
+      "alt": [
+        "You're actually pretty cool.",
+        "I misjudged you."
+      ]
+    },
+    {
+      "id": "ll-28",
+      "chapter": "ch03",
+      "text": "Walk with me.",
+      "ja": "一緒に歩いてくれない？",
+      "textbook": "Would you like to walk together with me?",
+      "pronunciationTip": "ウォーク ウィズ ミー（walk の l は発音しない）",
+      "nuance": "移動しながらもう少し話したいときに自然に誘うフレーズ。デートでも仕事の立ち話でも使える。",
+      "casual": 2,
+      "alt": [
+        "Can I walk you to your car?",
+        "Come walk with me."
+      ]
+    },
+    {
+      "id": "ll-29",
+      "chapter": "ch03",
+      "text": "What a lovely night.",
+      "ja": "なんて素敵な夜だろう。",
+      "textbook": "It is a very pleasant evening.",
+      "pronunciationTip": "ワラ ラヴリー ナイト（What a がワラにつながる）",
+      "nuance": "夜景や涼しい夜風を楽しみながら、ふとこぼれる感嘆のひとこと。",
+      "casual": 2,
+      "alt": [
+        "It's a beautiful night.",
+        "What a gorgeous evening."
+      ]
+    },
+    {
+      "id": "ll-30",
+      "chapter": "ch03",
+      "text": "What a waste of a lovely night.",
+      "ja": "こんな素敵な夜なのに、もったいないね。",
+      "textbook": "It is a shame not to enjoy such a beautiful evening.",
+      "pronunciationTip": "ワラ ウェイスト オブ ア ラヴリー ナイト（waste of a がウェイストヴァに）",
+      "nuance": "ちょっと皮肉っぽく、でも心の中では相手との時間を楽しんでいるときの洒落たひとこと。",
+      "casual": 2,
+      "alt": [
+        "What a shame to waste a night like this.",
+        "We shouldn't waste such a nice evening."
+      ]
+    },
+    {
+      "id": "ll-31",
+      "chapter": "ch04",
+      "text": "Are you free tonight?",
+      "ja": "今夜、空いてる？",
+      "textbook": "Do you have any plans for this evening?",
+      "pronunciationTip": "アー ユー フリー トゥナイト（free に強勢）",
+      "nuance": "食事や映画に誘う前の最もシンプルで自然な確認フレーズ。友人にも気になる人にも使える。",
+      "casual": 2,
+      "alt": [
+        "Got plans tonight?",
+        "Are you doing anything tonight?"
+      ]
+    },
+    {
+      "id": "ll-32",
+      "chapter": "ch04",
+      "text": "I'd love to.",
+      "ja": "ぜひ行きたいよ。",
+      "textbook": "I would be delighted to join you.",
+      "pronunciationTip": "アイド ラヴ トゥ（love をしっかり響かせる）",
+      "nuance": "誘いに対して「喜んで！」と快諾する定番表現。Yes. だけよりずっと温かく前向きな印象になる。",
+      "casual": 2,
+      "alt": [
+        "Count me in.",
+        "Sounds great!"
+      ]
+    },
+    {
+      "id": "ll-33",
+      "chapter": "ch04",
+      "text": "You look amazing.",
+      "ja": "すごく素敵だね。",
+      "textbook": "You look very attractive tonight.",
+      "pronunciationTip": "ユー ルック アメイジング（look amazing がルッカメイジングに）",
+      "nuance": "ドレスアップした相手や、久しぶりに会った相手を心から褒めるときの万能フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You look stunning.",
+        "You look great tonight."
+      ]
+    },
+    {
+      "id": "ll-34",
+      "chapter": "ch04",
+      "text": "I've been thinking about you.",
+      "ja": "ずっと君のことを考えていたんだ。",
+      "textbook": "You have been on my mind recently.",
+      "pronunciationTip": "アイヴ ビン シンキング アバウト ユー（about you がアバウチュに）",
+      "nuance": "現在完了進行形を使うことで「会っていない間もずっと」という深い想いが伝わる。",
+      "casual": 2,
+      "alt": [
+        "You've been on my mind.",
+        "I couldn't stop thinking about you."
+      ]
+    },
+    {
+      "id": "ll-35",
+      "chapter": "ch04",
+      "text": "Just enjoy the moment.",
+      "ja": "ただこの瞬間を楽しもう。",
+      "textbook": "Let us appreciate the present moment.",
+      "pronunciationTip": "ジャスト エンジョイ ザ モウメント（just の t は軽く落ちる）",
+      "nuance": "先の不安をいったん忘れて、今目の前の幸せを味わおうと語りかける表現。",
+      "casual": 2,
+      "alt": [
+        "Live in the moment.",
+        "Let's just take it all in."
+      ]
+    },
+    {
+      "id": "ll-36",
+      "chapter": "ch04",
+      "text": "Look at the stars.",
+      "ja": "星を見てごらんよ。",
+      "textbook": "Look up at the starry sky.",
+      "pronunciationTip": "ルック アット ザ スターズ（look at がルッカットにつながる）",
+      "nuance": "夜空や夜景を二人で見上げるときのシンプルで美しいひとこと。",
+      "casual": 2,
+      "alt": [
+        "Look at that view.",
+        "Isn't the sky gorgeous?"
+      ]
+    },
+    {
+      "id": "ll-37",
+      "chapter": "ch04",
+      "text": "I can't stop smiling.",
+      "ja": "笑顔が止まらないよ。",
+      "textbook": "I feel so happy that I keep smiling.",
+      "pronunciationTip": "アイ キャントゥ ストップ スマイリング（can't の t は軽く止める）",
+      "nuance": "恋をしているときや、嬉しいニュースを聞いたときの弾む気持ちを素直に表す表現。",
+      "casual": 2,
+      "alt": [
+        "I'm on cloud nine.",
+        "You make me so happy."
+      ]
+    },
+    {
+      "id": "ll-38",
+      "chapter": "ch04",
+      "text": "Time flies with you.",
+      "ja": "君といると時間が経つのが早いね。",
+      "textbook": "Time seems to pass very quickly when I am with you.",
+      "pronunciationTip": "タイム フライズ ウィズ ユー（flies with がフライズウィズに）",
+      "nuance": "デートの帰り際や楽しい食事の終わりに添えると、相手がとても喜ぶ自然な褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "I lost track of time.",
+        "It's so late already."
+      ]
+    },
+    {
+      "id": "ll-39",
+      "chapter": "ch04",
+      "text": "I had a wonderful time.",
+      "ja": "本当に楽しい時間だったよ。",
+      "textbook": "I enjoyed spending time with you very much.",
+      "pronunciationTip": "アイ ハド ア ワンダフル タイム（had a がハダにつながる）",
+      "nuance": "別れ際や帰宅後のメッセージで必ず使える、温かくて丁寧な感謝の表現。",
+      "casual": 1,
+      "alt": [
+        "I had a great time tonight.",
+        "Thanks for a lovely evening."
+      ]
+    },
+    {
+      "id": "ll-40",
+      "chapter": "ch04",
+      "text": "When can I see you again?",
+      "ja": "次はいつ会える？",
+      "textbook": "When would you be available to meet next?",
+      "pronunciationTip": "ウェン キャン アイ シー ユー アゲイン（can I がキャナイに）",
+      "nuance": "別れ際に次の約束を取り付けたいときの、まっすぐで好感の持てるひとこと。",
+      "casual": 2,
+      "alt": [
+        "Let's do this again soon.",
+        "I can't wait to see you again."
+      ]
+    },
+    {
+      "id": "ll-41",
+      "chapter": "ch05",
+      "text": "You have to see this.",
+      "ja": "これ、絶対見てほしいんだ。",
+      "textbook": "I really want to show you this.",
+      "pronunciationTip": "ユー ハフタ シー ディス（have to がハフタと発音される）",
+      "nuance": "自分の好きなものや感動したものを、大切な人にどうしても共有したいときのワクワクした表現。",
+      "casual": 2,
+      "alt": [
+        "Wait till you see this.",
+        "Let me show you something."
+      ]
+    },
+    {
+      "id": "ll-42",
+      "chapter": "ch05",
+      "text": "It's my passion.",
+      "ja": "これが私の情熱（生きがい）なんだ。",
+      "textbook": "This is what I am deeply passionate about.",
+      "pronunciationTip": "イッツ マイ パッション（passion のパに強勢）",
+      "nuance": "音楽、映画、アート、仕事など、自分が心から愛しているものを語るときのキーワード。",
+      "casual": 2,
+      "alt": [
+        "It's what I love doing.",
+        "It means the world to me."
+      ]
+    },
+    {
+      "id": "ll-43",
+      "chapter": "ch05",
+      "text": "People love passion.",
+      "ja": "人は情熱に惹かれるものなんだ。",
+      "textbook": "People are naturally drawn to genuine enthusiasm.",
+      "pronunciationTip": "ピープル ラヴ パッション（love を強調）",
+      "nuance": "何かに本気で打ち込む姿は誰の心も動かす、と語るときの印象的なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Passion is contagious.",
+        "Everyone loves seeing someone do what they love."
+      ]
+    },
+    {
+      "id": "ll-44",
+      "chapter": "ch05",
+      "text": "That's the whole point.",
+      "ja": "そこが一番大事なところなんだよ。",
+      "textbook": "That is the main purpose of it.",
+      "pronunciationTip": "ザッツ ザ ホウル ポイント（whole の w は発音しない）",
+      "nuance": "相手が本質を見落としているときに「いや、まさにそれが肝なんだよ」と熱く伝える表現。",
+      "casual": 2,
+      "alt": [
+        "That's what it's all about.",
+        "You're missing the point."
+      ]
+    },
+    {
+      "id": "ll-45",
+      "chapter": "ch05",
+      "text": "Don't settle for less.",
+      "ja": "妥協しちゃだめだよ。",
+      "textbook": "Do not accept anything below what you deserve.",
+      "pronunciationTip": "ドントゥ セトル フォー レス（for は弱くファに近く）",
+      "nuance": "夢やキャリア、人間関係において「もっと良いものを手に入れる資格がある」と励ます定番表現。",
+      "casual": 2,
+      "alt": [
+        "Don't sell yourself short.",
+        "Aim higher."
+      ]
+    },
+    {
+      "id": "ll-46",
+      "chapter": "ch05",
+      "text": "You should write your own story.",
+      "ja": "自分で自分の物語を書くべきだよ。",
+      "textbook": "You ought to create your own original work.",
+      "pronunciationTip": "ユー シュド ライト ユア オウン ストーリー（should の l は発音しない）",
+      "nuance": "誰かに選ばれるのを待つのではなく、自分の手でチャンスを作ろうと背中を押す表現。",
+      "casual": 2,
+      "alt": [
+        "Make your own luck.",
+        "Create your own path."
+      ]
+    },
+    {
+      "id": "ll-47",
+      "chapter": "ch05",
+      "text": "I'm so proud of you.",
+      "ja": "本当に誇りに思うよ。",
+      "textbook": "I am very pleased with your achievement.",
+      "pronunciationTip": "アイム ソウ プラウド オブ ユー（proud of がプラウドヴに）",
+      "nuance": "頑張っているパートナーや友人、家族を心から称える英語圏で最も温かい褒め言葉のひとつ。",
+      "casual": 2,
+      "alt": [
+        "You should be proud of yourself.",
+        "I knew you could do it."
+      ]
+    },
+    {
+      "id": "ll-48",
+      "chapter": "ch05",
+      "text": "Follow your dream.",
+      "ja": "自分の夢を追いかけて。",
+      "textbook": "Pursue the goal you truly desire.",
+      "pronunciationTip": "フォロウ ユア ドリーム（dream をしっかり伸ばす）",
+      "nuance": "シンプルながら力強い応援の言葉。迷っている人の背中を押すときにそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Go after what you want.",
+        "Chase your dreams."
+      ]
+    },
+    {
+      "id": "ll-49",
+      "chapter": "ch05",
+      "text": "It feels so alive.",
+      "ja": "すごく生き生きとしてるね。",
+      "textbook": "It has a very vibrant energy.",
+      "pronunciationTip": "イット フィールズ ソウ アライヴ（feels so がフィールゾウに）",
+      "nuance": "ライブ演奏や熱気のある街、心を揺さぶる作品に触れたときの感動を表す表現。",
+      "casual": 2,
+      "alt": [
+        "The energy is incredible.",
+        "It's full of life."
+      ]
+    },
+    {
+      "id": "ll-50",
+      "chapter": "ch05",
+      "text": "You changed my mind.",
+      "ja": "君のおかげで考えが変わったよ。",
+      "textbook": "You persuaded me to see things differently.",
+      "pronunciationTip": "ユー チェインジド マイ マインド（changed の d は軽く）",
+      "nuance": "苦手だったジャンルや先入観を、相手の情熱によって好きになったときに伝える嬉しいひとこと。",
+      "casual": 2,
+      "alt": [
+        "I see it differently now.",
+        "You won me over."
+      ]
+    },
+    {
+      "id": "ll-51",
+      "chapter": "ch06",
+      "text": "We barely see each other.",
+      "ja": "私たち、ほとんど会えてないね。",
+      "textbook": "We rarely have time to spend together anymore.",
+      "pronunciationTip": "ウィ ベアリー シー イーチ アザー（each other がイーチャザーに）",
+      "nuance": "仕事が忙しくなってすれ違いが増えた恋人や夫婦、友人の間でよく出る切実な表現。",
+      "casual": 2,
+      "alt": [
+        "We hardly ever talk lately.",
+        "I feel like we never see each other."
+      ]
+    },
+    {
+      "id": "ll-52",
+      "chapter": "ch06",
+      "text": "Is this what you really want?",
+      "ja": "これって本当に君が望んでいることなの？",
+      "textbook": "Is this genuinely what you wish to do?",
+      "pronunciationTip": "イズ ディス ワット ユー リアリー ウォント（really に強勢）",
+      "nuance": "安定や妥協のために本来の夢から離れていく相手へ、核心を突く問いかけ。",
+      "casual": 2,
+      "alt": [
+        "Are you really happy with this?",
+        "Is this what you signed up for?"
+      ]
+    },
+    {
+      "id": "ll-53",
+      "chapter": "ch06",
+      "text": "I have to be realistic.",
+      "ja": "現実的にならなきゃいけないんだ。",
+      "textbook": "I need to make practical decisions.",
+      "pronunciationTip": "アイ ハフタ ビー リアリスティック（have to がハフタに）",
+      "nuance": "夢だけでは生活できないと自分に言い聞かせるとき、あるいは相手に現実を説明するときの表現。",
+      "casual": 2,
+      "alt": [
+        "I have to think about the future.",
+        "I need a steady income."
+      ]
+    },
+    {
+      "id": "ll-54",
+      "chapter": "ch06",
+      "text": "You're not even listening.",
+      "ja": "全然話聞いてないじゃない。",
+      "textbook": "You are not paying attention to what I am saying.",
+      "pronunciationTip": "ユア ナット イーヴン リスニング（not even がナッティーヴンに）",
+      "nuance": "口論やすれ違いの場面で、自分の気持ちが伝わらないもどかしさをぶつけるリアルな表現。",
+      "casual": 3,
+      "alt": [
+        "Are you even hearing me?",
+        "You're not taking me seriously."
+      ]
+    },
+    {
+      "id": "ll-55",
+      "chapter": "ch06",
+      "text": "That's not fair.",
+      "ja": "それはフェアじゃないよ（ひどいよ）。",
+      "textbook": "That is an unfair accusation.",
+      "pronunciationTip": "ザッツ ナット フェア（fair をしっかり発音）",
+      "nuance": "一方的に責められたときや、理不尽な言い分に対して反論するときの定番ひとこと。",
+      "casual": 2,
+      "alt": [
+        "That's uncalled for.",
+        "You're being unfair."
+      ]
+    },
+    {
+      "id": "ll-56",
+      "chapter": "ch06",
+      "text": "I'm doing this for us.",
+      "ja": "二人のためにやってるんだよ。",
+      "textbook": "I am making this effort for our future together.",
+      "pronunciationTip": "アイム ドゥイング ディス フォー アス（for us がフォラスに）",
+      "nuance": "相手のためを思って選んだ行動が、かえってすれ違いを生んでしまう場面の切ない言葉。",
+      "casual": 2,
+      "alt": [
+        "I'm trying to support us.",
+        "I thought this was what you wanted."
+      ]
+    },
+    {
+      "id": "ll-57",
+      "chapter": "ch06",
+      "text": "I never asked you to.",
+      "ja": "そんなこと頼んでないよ。",
+      "textbook": "I did not request that you do that.",
+      "pronunciationTip": "アイ ネヴァー アスクト ユー トゥ（asked you がアスクチュに）",
+      "nuance": "「君のため」という善意が重荷になったときに出る、本音の切り返し。",
+      "casual": 2,
+      "alt": [
+        "I didn't ask for that.",
+        "You didn't have to do that for me."
+      ]
+    },
+    {
+      "id": "ll-58",
+      "chapter": "ch06",
+      "text": "I'm sorry I missed it.",
+      "ja": "行けなくて本当にごめん。",
+      "textbook": "I sincerely apologize for not being able to attend.",
+      "pronunciationTip": "アイム ソーリー アイ ミスト イット（missed it がミスティットに）",
+      "nuance": "大切なイベントや約束に間に合わなかったときの謝罪。仕事でもプライベートでも頻出。",
+      "casual": 2,
+      "alt": [
+        "I'm so sorry I couldn't make it.",
+        "I feel terrible about missing it."
+      ]
+    },
+    {
+      "id": "ll-59",
+      "chapter": "ch06",
+      "text": "It doesn't matter anymore.",
+      "ja": "もういいの（どうでもいいよ）。",
+      "textbook": "It is no longer important.",
+      "pronunciationTip": "イット ダズントゥ マター エニモア（matter の tt は軽くラ行に）",
+      "nuance": "怒りを通り越して心が冷めてしまったときや、諦めが混ざったときの静かな表現。",
+      "casual": 2,
+      "alt": [
+        "Forget it.",
+        "It's too late now."
+      ]
+    },
+    {
+      "id": "ll-60",
+      "chapter": "ch06",
+      "text": "I need some space.",
+      "ja": "少し一人になる時間がほしい。",
+      "textbook": "I need some time alone to think.",
+      "pronunciationTip": "アイ ニード サム スペース（space をクリアに）",
+      "nuance": "感情を整理するために距離を置きたいとき、英語圏で非常によく使われる大人の表現。",
+      "casual": 2,
+      "alt": [
+        "I need some time to myself.",
+        "Let's cool off for a bit."
+      ]
+    },
+    {
+      "id": "ll-61",
+      "chapter": "ch07",
+      "text": "I have good news.",
+      "ja": "いい知らせがあるんだ。",
+      "textbook": "I have some positive news to share with you.",
+      "pronunciationTip": "アイ ハヴ グッド ニュース（good の d は軽く止める）",
+      "nuance": "落ち込んでいる相手のもとへ駆けつけて、希望のニュースを切り出すときの定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You're going to want to hear this.",
+        "Guess what!"
+      ]
+    },
+    {
+      "id": "ll-62",
+      "chapter": "ch07",
+      "text": "You got the call!",
+      "ja": "連絡が来たよ！（チャンスが来たよ！）",
+      "textbook": "They contacted us with an offer.",
+      "pronunciationTip": "ユー ガット ザ コール（got を強調）",
+      "nuance": "オーディションや採用の合格連絡・呼び出しが来たときに歓喜して伝える表現。",
+      "casual": 3,
+      "alt": [
+        "They want to see you!",
+        "You're in!"
+      ]
+    },
+    {
+      "id": "ll-63",
+      "chapter": "ch07",
+      "text": "I can't go through that again.",
+      "ja": "あんな思いはもう二度としたくない。",
+      "textbook": "I cannot endure another disappointment like that.",
+      "pronunciationTip": "アイ キャントゥ ゴウ スルー ザット アゲイン（that again がザラゲインに）",
+      "nuance": "go through は「辛い経験をくぐり抜ける」。傷つくのが怖くて一歩引いてしまう心の叫び。",
+      "casual": 2,
+      "alt": [
+        "I can't take another rejection.",
+        "I don't want to get my hopes up again."
+      ]
+    },
+    {
+      "id": "ll-64",
+      "chapter": "ch07",
+      "text": "This is your big chance.",
+      "ja": "これが君の大チャンスなんだよ。",
+      "textbook": "This is a major opportunity for your career.",
+      "pronunciationTip": "ディス イズ ユア ビッグ チャンス（big に強勢）",
+      "nuance": "怖気づく相手の肩を掴んで「今しかない」と励ますときの力強いひとこと。",
+      "casual": 2,
+      "alt": [
+        "This is the break you've been waiting for.",
+        "Don't let this slip away."
+      ]
+    },
+    {
+      "id": "ll-65",
+      "chapter": "ch07",
+      "text": "Just show up.",
+      "ja": "とにかく顔を出すだけでいいから。",
+      "textbook": "Simply attend and see what happens.",
+      "pronunciationTip": "ジャスト ショウ アップ（show up がショウアップに）",
+      "nuance": "完璧を目指さなくていい、まずその場に行くことが大事だと背中を押す実用表現。",
+      "casual": 2,
+      "alt": [
+        "Just be there.",
+        "Give it one more shot."
+      ]
+    },
+    {
+      "id": "ll-66",
+      "chapter": "ch07",
+      "text": "I'll be right there with you.",
+      "ja": "すぐそばについているよ。",
+      "textbook": "I will accompany and support you.",
+      "pronunciationTip": "アイル ビー ライト ゼア ウィズ ユー（right の t は止める）",
+      "nuance": "不安な挑戦に臨む相手に「一人じゃないよ」と安心感を与える優しいフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I've got your back.",
+        "You're not alone in this."
+      ]
+    },
+    {
+      "id": "ll-67",
+      "chapter": "ch07",
+      "text": "Tell me a story.",
+      "ja": "何か物語を聞かせて。",
+      "textbook": "Please share a story with me.",
+      "pronunciationTip": "テル ミー ア ストーリー（me a がミアとつながる）",
+      "nuance": "台本なしで「あなた自身の言葉で語って」と促す、面接やオーディションでも象徴的なひとこと。",
+      "casual": 2,
+      "alt": [
+        "Just speak from the heart.",
+        "Tell us about yourself."
+      ]
+    },
+    {
+      "id": "ll-68",
+      "chapter": "ch07",
+      "text": "Here's to the dreamers.",
+      "ja": "夢を追う人たちへ、乾杯。",
+      "textbook": "Let us toast to all those who pursue their dreams.",
+      "pronunciationTip": "ヒアズ トゥ ザ ドリーマーズ（Here's to は乾杯の定番）",
+      "nuance": "Here's to 〜 は「〜に乾杯／〜を称えて」。スピーチや乾杯の音頭でそのまま使える美しい表現。",
+      "casual": 2,
+      "alt": [
+        "Cheers to chasing dreams.",
+        "To everyone who dares to dream."
+      ]
+    },
+    {
+      "id": "ll-69",
+      "chapter": "ch07",
+      "text": "You have to go for it.",
+      "ja": "思い切って飛び込むべきだよ。",
+      "textbook": "You must seize this opportunity wholeheartedly.",
+      "pronunciationTip": "ユー ハフタ ゴウ フォー イット（for it がフォリットに）",
+      "nuance": "go for it は「迷わず挑戦する」。大きな転機にいる相手の背中を力強く押す定番表現。",
+      "casual": 2,
+      "alt": [
+        "You have to take the leap.",
+        "Go all in."
+      ]
+    },
+    {
+      "id": "ll-70",
+      "chapter": "ch07",
+      "text": "Give it everything you've got.",
+      "ja": "持っている力すべてを出し切って。",
+      "textbook": "Put all of your effort into this.",
+      "pronunciationTip": "ギヴ イット エヴリシング ユーヴ ガット（give it がギヴィットに）",
+      "nuance": "後悔のないように全力でぶつかってこい、と送り出すときの熱いエール。",
+      "casual": 2,
+      "alt": [
+        "Give it your all.",
+        "Leave it all on the stage."
+      ]
+    },
+    {
+      "id": "ll-71",
+      "chapter": "ch08",
+      "text": "Where are we?",
+      "ja": "私たち、これからどうなるのかな。",
+      "textbook": "What is the current status of our relationship?",
+      "pronunciationTip": "ウェア アー ウィ（優しく問いかける抑揚で）",
+      "nuance": "物理的な場所ではなく「二人の関係はどこに向かっているのか」を静かに確かめる表現。",
+      "casual": 2,
+      "alt": [
+        "Where do we go from here?",
+        "What happens to us now?"
+      ]
+    },
+    {
+      "id": "ll-72",
+      "chapter": "ch08",
+      "text": "We'll just have to wait and see.",
+      "ja": "どうなるか見守るしかないね。",
+      "textbook": "We will simply have to observe how things unfold.",
+      "pronunciationTip": "ウィル ジャスト ハフタ ウェイト アンド シー（wait and がウェイタンに）",
+      "nuance": "今は答えが出せない未来について、無理に結論を出さず受け入れるときの自然な表現。",
+      "casual": 2,
+      "alt": [
+        "Only time will tell.",
+        "Let's see how things play out."
+      ]
+    },
+    {
+      "id": "ll-73",
+      "chapter": "ch08",
+      "text": "I'm always gonna love you.",
+      "ja": "これからもずっと愛しているよ。",
+      "textbook": "I will always love you.",
+      "pronunciationTip": "アイム オールウェイズ ガナ ラヴ ユー（going to がガナに）",
+      "nuance": "たとえ別の道を歩むことになっても変わらない想いを伝える、切なくも温かいひとこと。",
+      "casual": 3,
+      "alt": [
+        "I'll always care about you.",
+        "You'll always have a place in my heart."
+      ]
+    },
+    {
+      "id": "ll-74",
+      "chapter": "ch08",
+      "text": "Thank you for believing in me.",
+      "ja": "私を信じてくれてありがとう。",
+      "textbook": "I am deeply grateful for your faith in me.",
+      "pronunciationTip": "サンキュー フォー ビリーヴィング イン ミー（believing in がビリーヴィンギンに）",
+      "nuance": "支えてくれたパートナー、恩師、家族への感謝を伝える最も心のこもったフレーズ。",
+      "casual": 1,
+      "alt": [
+        "I couldn't have done it without you.",
+        "Thank you for never giving up on me."
+      ]
+    },
+    {
+      "id": "ll-75",
+      "chapter": "ch08",
+      "text": "I'm happy for you.",
+      "ja": "本当によかったね（君の幸せが嬉しいよ）。",
+      "textbook": "I am genuinely glad about your success.",
+      "pronunciationTip": "アイム ハッピー フォー ユー（happy に温かく強勢）",
+      "nuance": "相手の成功や新しい人生を、心から祝福するときに使う大人の表現。",
+      "casual": 2,
+      "alt": [
+        "You deserve every bit of this.",
+        "I'm so glad it worked out for you."
+      ]
+    },
+    {
+      "id": "ll-76",
+      "chapter": "ch08",
+      "text": "You actually did it.",
+      "ja": "本当にやり遂げたんだね。",
+      "textbook": "You truly accomplished your goal.",
+      "pronunciationTip": "ユー アクチュアリー ディディット（did it がディディットに）",
+      "nuance": "かつて語り合った夢が現実になっているのを目の当たりにしたときの、感慨深いひとこと。",
+      "casual": 2,
+      "alt": [
+        "You made it happen.",
+        "Look how far you've come."
+      ]
+    },
+    {
+      "id": "ll-77",
+      "chapter": "ch08",
+      "text": "What if things had been different?",
+      "ja": "もし違う選択をしていたら、どうなってたかな。",
+      "textbook": "I wonder how things would have turned out differently.",
+      "pronunciationTip": "ワリフ シングズ ハド ビン ディファレント（What if がワリフに）",
+      "nuance": "過去の分岐点を静かに振り返るときの仮定法表現。人生の選択を語る会話でよく使われる。",
+      "casual": 2,
+      "alt": [
+        "I sometimes wonder what could have been.",
+        "What if we had made another choice?"
+      ]
+    },
+    {
+      "id": "ll-78",
+      "chapter": "ch08",
+      "text": "No regrets.",
+      "ja": "後悔はないよ。",
+      "textbook": "I do not regret any of my choices.",
+      "pronunciationTip": "ノウ リグレッツ（regrets のグレに強勢）",
+      "nuance": "選んだ道も、過ごした時間もすべて肯定するときの潔く美しいひとこと。",
+      "casual": 2,
+      "alt": [
+        "I wouldn't change a thing.",
+        "It was all worth it."
+      ]
+    },
+    {
+      "id": "ll-79",
+      "chapter": "ch08",
+      "text": "I'll never forget you.",
+      "ja": "君のことは絶対に忘れない。",
+      "textbook": "I will always remember you.",
+      "pronunciationTip": "アイル ネヴァー フォゲット ユー（forget you がフォゲッチュに近く）",
+      "nuance": "卒業、転勤、別れなど、人生の節目に大切な人へ贈る普遍的なメッセージ。",
+      "casual": 2,
+      "alt": [
+        "I'll always remember our time together.",
+        "You'll always stay with me."
+      ]
+    },
+    {
+      "id": "ll-80",
+      "chapter": "ch08",
+      "text": "Take care of yourself.",
+      "ja": "元気でね（体に気をつけて）。",
+      "textbook": "Please look after yourself well.",
+      "pronunciationTip": "テイク ケア オブ ユアセルフ（care of がケアロヴにつながる）",
+      "nuance": "笑顔で頷き合って別れるときにぴったりな、温かさと余韻を残す別れの挨拶。",
+      "casual": 2,
+      "alt": [
+        "Wish you all the best.",
+        "Be well."
+      ]
+    }
+  ]
+}

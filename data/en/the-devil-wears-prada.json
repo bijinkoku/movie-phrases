@@ -1,0 +1,1208 @@
+{
+  "movie": {
+    "id": "the-devil-wears-prada",
+    "lang": "en",
+    "region": "US",
+    "tier": 1,
+    "titleJa": "プラダを着た悪魔",
+    "titleOriginal": "The Devil Wears Prada",
+    "year": 2006,
+    "genre": [
+      "お仕事ドラマ",
+      "コメディ・成長"
+    ],
+    "level": "初中級〜中級",
+    "tagline": "一流の職場で鍛えられ、自分の道を選び取る実用英語80選",
+    "description": "厳しい面接とスピード感あふれるオフィス、容赦ない上司からの学び、プロ意識の芽生え、そして仕事と自分の価値観の選択まで。『プラダを着た悪魔』の軽快でリアルな職場ドラマに沿って、ビジネスや日常で即使える実用英語80フレーズを収録しました。",
+    "themeColor": "#881337",
+    "accentColor": "#f43f5e",
+    "bgGradient": [
+      "#19050b",
+      "#881337"
+    ],
+    "motifIcon": "👠",
+    "homageThumbnail": {
+      "status": "pending",
+      "motif": "真紅のハイヒールとニューヨークの摩天楼、洗練されたモノクロ雑誌表紙風のコントラスト",
+      "coverPath": "assets/covers/en-the-devil-wears-prada.png"
+    },
+    "media": {
+      "mp3Url": "audio/en/the-devil-wears-prada_full.mp3",
+      "youtubeId": "",
+      "duration": "約25分"
+    },
+    "watchUrl": "https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%A9%E3%83%80%E3%82%92%E7%9D%80%E3%81%9F%E6%82%AA%E9%AD%94+Prime+Video"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "面接と場違いなスタート",
+      "icon": "👠",
+      "desc": "未知の業界に飛び込み、厳しい面接や初日を迎える表現"
+    },
+    {
+      "id": "ch02",
+      "title": "厳しすぎる上司と無茶ぶり",
+      "icon": "☕",
+      "desc": "容赦ない指示とスピード勝負の職場で生き抜く表現"
+    },
+    {
+      "id": "ch03",
+      "title": "仕事へのプロ意識とこだわり",
+      "icon": "👗",
+      "desc": "妥協を許さない一流の基準や業界への敬意を語る表現"
+    },
+    {
+      "id": "ch04",
+      "title": "弱音と先輩からの喝",
+      "icon": "💡",
+      "desc": "愚痴をこぼす自分に喝を入れ、覚悟を決め直す表現"
+    },
+    {
+      "id": "ch05",
+      "title": "変身と自信の芽生え",
+      "icon": "✨",
+      "desc": "仕事ぶりと佇まいが磨かれ、周囲の評価が変わる表現"
+    },
+    {
+      "id": "ch06",
+      "title": "仕事とプライベートの揺らぎ",
+      "icon": "⚖️",
+      "desc": "多忙な仕事と大切な人とのバランスに悩む表現"
+    },
+    {
+      "id": "ch07",
+      "title": "パリでの選択と葛藤",
+      "icon": "🗼",
+      "desc": "華やかな成功の裏側を見て、譲れない価値観を問う表現"
+    },
+    {
+      "id": "ch08",
+      "title": "自分らしい道と巣立ち",
+      "icon": "🌟",
+      "desc": "経験を糧に自分の生き方を選び取る清々しい表現"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "dp-01",
+      "chapter": "ch01",
+      "text": "I'm a fast learner.",
+      "ja": "飲み込みが早いのが取り柄です。",
+      "textbook": "I learn new skills very quickly.",
+      "pronunciationTip": "アイム ア ファスト ラーナー",
+      "nuance": "英語の採用面接で未経験の分野に挑戦するときに必ず使える鉄板の自己PR表現。",
+      "casual": 1,
+      "alt": [
+        "I pick things up quickly.",
+        "I adapt fast."
+      ]
+    },
+    {
+      "id": "dp-02",
+      "chapter": "ch01",
+      "text": "I work really hard.",
+      "ja": "誰よりも一生懸命働きます。",
+      "textbook": "I am a very dedicated and hardworking person.",
+      "pronunciationTip": "アイ ワーク リアリィ ハード",
+      "nuance": "飾らない言葉だからこそ熱意が伝わる、面接や新しい職場での自己紹介にぴったりの一言。",
+      "casual": 2,
+      "alt": [
+        "I always give it my all.",
+        "You won't find anyone who works harder."
+      ]
+    },
+    {
+      "id": "dp-03",
+      "chapter": "ch01",
+      "text": "A million people would kill for this job.",
+      "ja": "何百万人もの人が喉から手が出るほど欲しがる仕事よ。",
+      "textbook": "Countless people would do anything to get this position.",
+      "pronunciationTip": "ア ミリオン ピープル ウッド キル フォー ディス ジョブ",
+      "nuance": "would kill for ～ は「〜のためなら何でもするほど欲しい」という日常の超定番誇張表現。",
+      "casual": 3,
+      "alt": [
+        "Everyone dreams of having this job.",
+        "People would do anything to be in your shoes."
+      ]
+    },
+    {
+      "id": "dp-04",
+      "chapter": "ch01",
+      "text": "I feel completely out of place.",
+      "ja": "完全に場違いな気がする。",
+      "textbook": "I feel like I do not belong here at all.",
+      "pronunciationTip": "アイ フィール コンプリートリィ アウト オヴ プレイス",
+      "nuance": "out of place＝場違い・浮いている。新しい環境やパーティーで馴染めないときのリアルな本音。",
+      "casual": 2,
+      "alt": [
+        "I don't fit in here at all.",
+        "I feel like a fish out of water."
+      ]
+    },
+    {
+      "id": "dp-05",
+      "chapter": "ch01",
+      "text": "Just stick it out for a year.",
+      "ja": "とにかく1年だけ踏ん張ってみよう。",
+      "textbook": "Try to endure it for one full year.",
+      "pronunciationTip": "ジャスト スティック イット アウト フォー ア イヤー",
+      "nuance": "stick it out は「大変な状況でも最後まで耐え抜く」という励ましや決意にぴったりの句動詞。",
+      "casual": 3,
+      "alt": [
+        "Hang in there for a year.",
+        "Just tough it out for a year."
+      ]
+    },
+    {
+      "id": "dp-06",
+      "chapter": "ch01",
+      "text": "That's all.",
+      "ja": "以上よ（もう下がっていいわ）。",
+      "textbook": "That is everything for now; you may leave.",
+      "pronunciationTip": "ザッツ オール（つながってザッツォール）",
+      "nuance": "話し合いの終わりを静かに、しかし有無を言わさず告げる短い決め台詞。日常では買い物で「以上で全部です」にも使える。",
+      "casual": 2,
+      "alt": [
+        "That will be all.",
+        "You can go now."
+      ]
+    },
+    {
+      "id": "dp-07",
+      "chapter": "ch01",
+      "text": "Take a chance on me.",
+      "ja": "私に賭けてみてください。",
+      "textbook": "Please give me an opportunity to prove myself.",
+      "pronunciationTip": "テイク ア チャンス オン ミー",
+      "nuance": "経歴だけでは測れない自分の可能性を信じて雇ってほしい・任せてほしいと訴える熱い一言。",
+      "casual": 2,
+      "alt": [
+        "Give me a shot.",
+        "You won't regret hiring me."
+      ]
+    },
+    {
+      "id": "dp-08",
+      "chapter": "ch01",
+      "text": "What did I get myself into?",
+      "ja": "私、一体どんなところに飛び込んじゃったんだろう？",
+      "textbook": "What kind of difficult situation have I entered?",
+      "pronunciationTip": "ワット ディド アイ ゲット マイセルフ イントゥ",
+      "nuance": "想像以上に大変な仕事やイベントを引き受けてしまったときに思わずこぼれるユーモラスな独り言。",
+      "casual": 3,
+      "alt": [
+        "What have I signed up for?",
+        "I'm in way over my head."
+      ]
+    },
+    {
+      "id": "dp-09",
+      "chapter": "ch01",
+      "text": "Don't take it personally.",
+      "ja": "個人的な悪意だと思わないで（気にしすぎないで）。",
+      "textbook": "Do not view this criticism as a personal attack.",
+      "pronunciationTip": "ドウント テイク イット パーソナリィ",
+      "nuance": "厳しいフィードバックや上司の冷たい態度に対して「仕事上のことだから」とフォローする職場定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "It's nothing personal.",
+        "Don't let it get to you."
+      ]
+    },
+    {
+      "id": "dp-10",
+      "chapter": "ch01",
+      "text": "Welcome to the team.",
+      "ja": "チームへようこそ。",
+      "textbook": "We are glad to have you join our team.",
+      "pronunciationTip": "ウェルカム トゥ ザ チーム",
+      "nuance": "新しい同僚を迎え入れるときの最も自然で気持ちのいい挨拶。",
+      "casual": 2,
+      "alt": [
+        "Glad to have you on board.",
+        "Welcome aboard."
+      ]
+    },
+    {
+      "id": "dp-11",
+      "chapter": "ch02",
+      "text": "Why is nobody moving?",
+      "ja": "なぜ誰も動いていないの？",
+      "textbook": "Why is everyone standing still instead of taking action?",
+      "pronunciationTip": "ワイ イズ ノウバディ ムーヴィング",
+      "nuance": "緊急時やスピードが求められる職場で、周囲にテキパキ動くよう促す緊迫感ある一言。",
+      "casual": 2,
+      "alt": [
+        "Let's pick up the pace!",
+        "Move it, everyone!"
+      ]
+    },
+    {
+      "id": "dp-12",
+      "chapter": "ch02",
+      "text": "By all means, move at a glacial pace.",
+      "ja": "どうぞごゆっくり、氷河のようなスピードでどうぞ。",
+      "textbook": "Please hurry up; you are moving far too slowly.",
+      "pronunciationTip": "バイ オール ミーンズ ムーヴ アット ア グレイシャル ペイス",
+      "nuance": "「急いで」を上品な皮肉で包んだおしゃれな表現。by all means（ぜひどうぞ）は丁寧な承諾としても頻出。",
+      "casual": 1,
+      "alt": [
+        "Could you move any slower?",
+        "Any day now would be great."
+      ]
+    },
+    {
+      "id": "dp-13",
+      "chapter": "ch02",
+      "text": "I need it yesterday.",
+      "ja": "大至急（昨日のうちにでも）必要なの。",
+      "textbook": "This task is extremely urgent.",
+      "pronunciationTip": "アイ ニード イット イェスタデイ（need it がニーディッ）",
+      "nuance": "「今すぐ、一刻も早く！」をユーモアと切迫感で伝える英語圏の定番ビジネスジョーク。",
+      "casual": 3,
+      "alt": [
+        "I need this ASAP.",
+        "This is top priority."
+      ]
+    },
+    {
+      "id": "dp-14",
+      "chapter": "ch02",
+      "text": "Don't ask questions, just do it.",
+      "ja": "質問はいいから、とにかくやって。",
+      "textbook": "Please execute this immediately without questioning it.",
+      "pronunciationTip": "ドウント アスク クエスチョンズ ジャスト ドゥ イット",
+      "nuance": "時間がない現場で、まず実行を優先してほしいときに飛び出す直球フレーズ。",
+      "casual": 2,
+      "alt": [
+        "Just get it done.",
+        "Figure it out."
+      ]
+    },
+    {
+      "id": "dp-15",
+      "chapter": "ch02",
+      "text": "I'm on it.",
+      "ja": "今すぐ取りかかります（任せて）。",
+      "textbook": "I am handling it right now.",
+      "pronunciationTip": "アイム オン イット（つながってアイモニッ）",
+      "nuance": "頼まれごとに対して「了解、すぐ動きます！」と即答できる、ビジネス英語で最も便利な一言。",
+      "casual": 2,
+      "alt": [
+        "Consider it done.",
+        "Right away."
+      ]
+    },
+    {
+      "id": "dp-16",
+      "chapter": "ch02",
+      "text": "Can you repeat that?",
+      "ja": "もう一度言っていただけますか？",
+      "textbook": "Could you please say that again?",
+      "pronunciationTip": "キャン ユー リピート ザット",
+      "nuance": "早口の指示を聞き逃したときに焦らず聞き返す必須フレーズ。Could you ～? にするとさらに丁寧。",
+      "casual": 2,
+      "alt": [
+        "Could you run that by me again?",
+        "Sorry, I didn't catch that."
+      ]
+    },
+    {
+      "id": "dp-17",
+      "chapter": "ch02",
+      "text": "Details matter.",
+      "ja": "細部こそが大切なの。",
+      "textbook": "Paying attention to small details is essential.",
+      "pronunciationTip": "ディーテイルズ マター",
+      "nuance": "「神は細部に宿る」というプロの仕事観を2語で端的に伝える、プレゼンでも使える名フレーズ。",
+      "casual": 1,
+      "alt": [
+        "The devil is in the details.",
+        "Every little detail counts."
+      ]
+    },
+    {
+      "id": "dp-18",
+      "chapter": "ch02",
+      "text": "Don't bore me with the details.",
+      "ja": "細かい言い訳（経緯）は省いて。",
+      "textbook": "Please skip the unnecessary details and get to the point.",
+      "pronunciationTip": "ドウント ボア ミー ウィズ ザ ディーテイルズ",
+      "nuance": "結果だけ手短に聞きたいときの鋭い一言。日常では冗談っぽく「長い前置きはいいから結論を言って」とも使える。",
+      "casual": 2,
+      "alt": [
+        "Just give me the bottom line.",
+        "Skip to the point."
+      ]
+    },
+    {
+      "id": "dp-19",
+      "chapter": "ch02",
+      "text": "Never leave your desk unattended.",
+      "ja": "絶対にデスクを空けないで。",
+      "textbook": "Always make sure someone is covering the desk.",
+      "pronunciationTip": "ネヴァー リーヴ ユア デスク アナテンディッド",
+      "nuance": "電話番や緊急対応が求められるアシスタント業務の鉄則。unattended＝無人・放置された。",
+      "casual": 1,
+      "alt": [
+        "Always stay by the phone.",
+        "Don't step away from your desk."
+      ]
+    },
+    {
+      "id": "dp-20",
+      "chapter": "ch02",
+      "text": "I'm doing my best.",
+      "ja": "精一杯やっているんです。",
+      "textbook": "I am making my very best effort.",
+      "pronunciationTip": "アイム ドゥイング マイ ベスト",
+      "nuance": "厳しい要求に追い詰められながらも必死に食らいつくときの素直なひとこと。",
+      "casual": 2,
+      "alt": [
+        "I'm trying as hard as I can.",
+        "I'm giving it everything I have."
+      ]
+    },
+    {
+      "id": "dp-21",
+      "chapter": "ch03",
+      "text": "You think this has nothing to do with you.",
+      "ja": "自分には関係ないと思っているんでしょう。",
+      "textbook": "You assume this does not affect you at all.",
+      "pronunciationTip": "ユー シンク ディス ハズ ナッシング トゥ ドゥ ウィズ ユー",
+      "nuance": "have nothing to do with ～（〜と全く無関係である）は日常でもビジネスでも超頻出の重要表現。",
+      "casual": 2,
+      "alt": [
+        "You think you're above all this.",
+        "This affects you more than you realize."
+      ]
+    },
+    {
+      "id": "dp-22",
+      "chapter": "ch03",
+      "text": "There's a lot more to it than you think.",
+      "ja": "あなたが思っているよりずっと奥が深いのよ。",
+      "textbook": "This field is far more complex than it appears.",
+      "pronunciationTip": "ゼアズ ア ロット モア トゥ イット ザン ユー シンク",
+      "nuance": "表面だけ見て軽んじる相手に対し、その仕事や業界の奥深さを知的に伝える表現。",
+      "casual": 2,
+      "alt": [
+        "It's not as shallow as it looks.",
+        "There's real craft behind this."
+      ]
+    },
+    {
+      "id": "dp-23",
+      "chapter": "ch03",
+      "text": "This isn't just a job to us.",
+      "ja": "私たちにとってこれは単なる仕事じゃないんだ。",
+      "textbook": "Our work means much more to us than just a paycheck.",
+      "pronunciationTip": "ディス イズント ジャスト ア ジョブ トゥ アス",
+      "nuance": "情熱と誇りを持って仕事に向き合うプロフェッショナルの気持ちを語る力強いフレーズ。",
+      "casual": 2,
+      "alt": [
+        "We take real pride in what we do.",
+        "This is our passion, not just a job."
+      ]
+    },
+    {
+      "id": "dp-24",
+      "chapter": "ch03",
+      "text": "It's not good enough.",
+      "ja": "これではまだ不十分ね。",
+      "textbook": "This does not meet our quality standards.",
+      "pronunciationTip": "イッツ ノット グッド イナフ（good enough がグディナフ）",
+      "nuance": "高いクオリティを求める現場で、妥協を許さない基準をはっきり伝えるシンプルな一言。",
+      "casual": 2,
+      "alt": [
+        "We can do better than this.",
+        "It falls short of our standards."
+      ]
+    },
+    {
+      "id": "dp-25",
+      "chapter": "ch03",
+      "text": "Start over.",
+      "ja": "最初からやり直して。",
+      "textbook": "Please redo this from the beginning.",
+      "pronunciationTip": "スタート オーヴァー（つながってスターロウヴァー）",
+      "nuance": "方向転換ややり直しを指示する2語の超実用表現。日常のゲームや料理などでもそのまま使える。",
+      "casual": 2,
+      "alt": [
+        "Let's go back to the drawing board.",
+        "Do it again from scratch."
+      ]
+    },
+    {
+      "id": "dp-26",
+      "chapter": "ch03",
+      "text": "We set the standard.",
+      "ja": "私たちが業界の基準を作るのよ。",
+      "textbook": "We define the benchmark for the entire industry.",
+      "pronunciationTip": "ウィー セット ザ スタンダード",
+      "nuance": "トップランナーとしてのプライドと責任感を端的に表すかっこいいビジネス表現。",
+      "casual": 1,
+      "alt": [
+        "We lead the industry.",
+        "Everyone else follows our lead."
+      ]
+    },
+    {
+      "id": "dp-27",
+      "chapter": "ch03",
+      "text": "Originality is everything.",
+      "ja": "独創性こそがすべてよ。",
+      "textbook": "Being original is the most important quality.",
+      "pronunciationTip": "オリジナリティ イズ エヴリシング",
+      "nuance": "クリエイティブな仕事や企画会議で、ありきたりな案を却下するときに映える一言。",
+      "casual": 1,
+      "alt": [
+        "We need something fresh.",
+        "Don't give me anything predictable."
+      ]
+    },
+    {
+      "id": "dp-28",
+      "chapter": "ch03",
+      "text": "It's all in the presentation.",
+      "ja": "見せ方がすべてよ。",
+      "textbook": "How you present something makes all the difference.",
+      "pronunciationTip": "イッツ オール イン ザ プレゼンテイション",
+      "nuance": "ファッションだけでなく、料理・資料作成・第一印象などあらゆる場面で使える実用フレーズ。",
+      "casual": 2,
+      "alt": [
+        "First impressions matter.",
+        "How you package it counts."
+      ]
+    },
+    {
+      "id": "dp-29",
+      "chapter": "ch03",
+      "text": "Respect the craft.",
+      "ja": "この仕事（技術）に敬意を払いなさい。",
+      "textbook": "Show respect for the skill and effort behind this work.",
+      "pronunciationTip": "リスペクト ザ クラフト",
+      "nuance": "どんな分野であれ、そこに注がれた職人の技や歴史を軽んじてはいけないと諭す言葉。",
+      "casual": 2,
+      "alt": [
+        "Appreciate the hard work behind it.",
+        "Take this seriously."
+      ]
+    },
+    {
+      "id": "dp-30",
+      "chapter": "ch03",
+      "text": "She has an eye for perfection.",
+      "ja": "彼女は完璧を見抜く目を持っている。",
+      "textbook": "She has an extraordinary ability to spot excellence.",
+      "pronunciationTip": "シー ハズ アン アイ フォー パーフェクション",
+      "nuance": "have an eye for ～（〜を見る目がある・センスがある）は褒め言葉として超優秀なイディオム。",
+      "casual": 2,
+      "alt": [
+        "She has impeccable taste.",
+        "Nothing gets past her."
+      ]
+    },
+    {
+      "id": "dp-31",
+      "chapter": "ch04",
+      "text": "She hates me.",
+      "ja": "彼女、私のこと嫌いなのよ。",
+      "textbook": "I feel like she strongly dislikes me.",
+      "pronunciationTip": "シー ヘイツ ミー",
+      "nuance": "うまくいかず落ち込んだときに思わず同僚へこぼす、とてもリアルな弱音のひとこと。",
+      "casual": 3,
+      "alt": [
+        "I can't do anything right in her eyes.",
+        "Nothing I do is ever good enough for her."
+      ]
+    },
+    {
+      "id": "dp-32",
+      "chapter": "ch04",
+      "text": "Wake up!",
+      "ja": "目を覚ましなさい（現実を見なよ）！",
+      "textbook": "Face reality and recognize what is happening.",
+      "pronunciationTip": "ウェイク アップ（つながってウェイカップ）",
+      "nuance": "被害者意識に浸っている後輩に対して、愛情を込めて現実を突きつける喝の一言。",
+      "casual": 3,
+      "alt": [
+        "Get real!",
+        "Snap out of it!"
+      ]
+    },
+    {
+      "id": "dp-33",
+      "chapter": "ch04",
+      "text": "You're not even trying.",
+      "ja": "君は本気で努力すらしていないよ。",
+      "textbook": "You are not putting in genuine effort.",
+      "pronunciationTip": "ユア ノット イーヴン トライイング",
+      "nuance": "文句を言う前に「本当に全力を出したか？」と痛いところを突く、成長のきっかけになる表現。",
+      "casual": 2,
+      "alt": [
+        "You're only whining, not trying.",
+        "Stop complaining and step up."
+      ]
+    },
+    {
+      "id": "dp-34",
+      "chapter": "ch04",
+      "text": "Quit whining and step up.",
+      "ja": "ぐちぐち言うのをやめて、一段ギアを上げなよ。",
+      "textbook": "Stop complaining and rise to the challenge.",
+      "pronunciationTip": "クイット ワイニング アン ステップ アップ",
+      "nuance": "step up（一歩踏み出す・レベルを上げる）は仕事でもスポーツでもよく使われる前向きな句動詞。",
+      "casual": 3,
+      "alt": [
+        "Stop complaining and own it.",
+        "Rise to the occasion."
+      ]
+    },
+    {
+      "id": "dp-35",
+      "chapter": "ch04",
+      "text": "She's just doing her job.",
+      "ja": "彼女も自分の仕事を全うしているだけだよ。",
+      "textbook": "She is simply fulfilling her professional responsibilities.",
+      "pronunciationTip": "シーズ ジャスト ドゥイング ハー ジョブ",
+      "nuance": "厳しい上司やクライアントの立場を客観的に理解させ、気持ちを切り替えさせる大人のフォロー。",
+      "casual": 2,
+      "alt": [
+        "She's under a lot of pressure too.",
+        "That's just how she works."
+      ]
+    },
+    {
+      "id": "dp-36",
+      "chapter": "ch04",
+      "text": "If you want to succeed, adapt.",
+      "ja": "成功したいなら、環境に合わせなさい。",
+      "textbook": "To succeed here, you must learn to adapt.",
+      "pronunciationTip": "イフ ユー ウォント トゥ サクシード アダプト",
+      "nuance": "プライドを少し脇に置いて、まずその世界のルールを吸収することの大切さを伝える一言。",
+      "casual": 2,
+      "alt": [
+        "Learn to play the game.",
+        "Adjust or get left behind."
+      ]
+    },
+    {
+      "id": "dp-37",
+      "chapter": "ch04",
+      "text": "Help me out here.",
+      "ja": "お願い、ここを助けてくれない？",
+      "textbook": "Could you please lend me a hand with this?",
+      "pronunciationTip": "ヘルプ ミー アウト ヒア",
+      "nuance": "自分ひとりではどうにもならないときに、素直に周囲の力を借りる自然な頼み方。",
+      "casual": 3,
+      "alt": [
+        "I could really use your help.",
+        "Give me a hand here."
+      ]
+    },
+    {
+      "id": "dp-38",
+      "chapter": "ch04",
+      "text": "I'm ready to take this seriously.",
+      "ja": "本気でこの仕事に向き合う覚悟ができた。",
+      "textbook": "I am now prepared to commit to this role fully.",
+      "pronunciationTip": "アイム レディ トゥ テイク ディス シリアスリィ",
+      "nuance": "take ～ seriously（〜を真剣に受け止める）は日常でも仕事でも頻繁に使う必須表現。",
+      "casual": 2,
+      "alt": [
+        "I'm going to give this my full effort.",
+        "No more half-measures."
+      ]
+    },
+    {
+      "id": "dp-39",
+      "chapter": "ch04",
+      "text": "Show me how it's done.",
+      "ja": "お手本を見せてください（やり方を教えてください）。",
+      "textbook": "Please demonstrate the proper way to do this.",
+      "pronunciationTip": "ショウ ミー ハウ イッツ ダン",
+      "nuance": "先輩やプロに素直に教えを請うときの、謙虚で前向きなフレーズ。",
+      "casual": 2,
+      "alt": [
+        "Teach me the ropes.",
+        "Show me what I'm missing."
+      ]
+    },
+    {
+      "id": "dp-40",
+      "chapter": "ch04",
+      "text": "I won't let you down.",
+      "ja": "期待は裏切りません。",
+      "textbook": "I will not disappoint you.",
+      "pronunciationTip": "アイ ウォウント レット ユー ダウン",
+      "nuance": "チャンスをくれた相手に対して信頼で応える決意を伝える、ビジネス・日常共通の定番フレーズ。",
+      "casual": 2,
+      "alt": [
+        "You can count on me.",
+        "I've got this covered."
+      ]
+    },
+    {
+      "id": "dp-41",
+      "chapter": "ch05",
+      "text": "Look at you!",
+      "ja": "まあ、見違えたじゃない！",
+      "textbook": "You look wonderful and completely transformed.",
+      "pronunciationTip": "ルック アット ユー（つながってルッカチュー）",
+      "nuance": "イメチェンした友人や成長した同僚を見たときに、驚きと称賛を込めてかける最高のリアクション。",
+      "casual": 3,
+      "alt": [
+        "You look amazing!",
+        "What a transformation!"
+      ]
+    },
+    {
+      "id": "dp-42",
+      "chapter": "ch05",
+      "text": "You're really getting the hang of this.",
+      "ja": "すっかりコツをつかんできたね。",
+      "textbook": "You are becoming very skilled at this work.",
+      "pronunciationTip": "ユア リアリィ ゲッティング ザ ハング オヴ ディス",
+      "nuance": "get the hang of ～（〜のコツをつかむ）は、仕事や趣味が上達した人を褒めるときのネイティブ定番。",
+      "casual": 3,
+      "alt": [
+        "You're a natural at this.",
+        "You've really leveled up."
+      ]
+    },
+    {
+      "id": "dp-43",
+      "chapter": "ch05",
+      "text": "Already taken care of.",
+      "ja": "もう手配済みです。",
+      "textbook": "That task has already been completed.",
+      "pronunciationTip": "オールレディ テイクン ケア オヴ",
+      "nuance": "上司に言われる前に先回りして仕事を終えていたときの、最高にかっこいいスマートな返答。",
+      "casual": 2,
+      "alt": [
+        "All handled.",
+        "Way ahead of you."
+      ]
+    },
+    {
+      "id": "dp-44",
+      "chapter": "ch05",
+      "text": "I'm two steps ahead.",
+      "ja": "二歩先を読んで動いています。",
+      "textbook": "I am anticipating what will be needed next.",
+      "pronunciationTip": "アイム トゥー ステップス アヘッド",
+      "nuance": "デキる仕事人の象徴的なフレーズ。指示待ちではなく先読みして動く姿勢をさらっと表現できる。",
+      "casual": 2,
+      "alt": [
+        "I anticipated that.",
+        "I've already got it covered."
+      ]
+    },
+    {
+      "id": "dp-45",
+      "chapter": "ch05",
+      "text": "That's impressive.",
+      "ja": "見事だね（大したものだよ）。",
+      "textbook": "That is truly admirable work.",
+      "pronunciationTip": "ザッツ インプレッシヴ",
+      "nuance": "普段なかなか褒めない人から出たときほど嬉しい、シンプルで汎用性の高い褒め言葉。",
+      "casual": 2,
+      "alt": [
+        "Well done.",
+        "I'm genuinely impressed."
+      ]
+    },
+    {
+      "id": "dp-46",
+      "chapter": "ch05",
+      "text": "How did you pull that off?",
+      "ja": "どうやってあれをやり遂げたんだ？",
+      "textbook": "How did you manage to accomplish that?",
+      "pronunciationTip": "ハウ ディド ユー プル ザット オフ（pull that off がつながる）",
+      "nuance": "pull off＝難しいことをうまくやってのける。無理難題を解決した相手への最大の賛辞。",
+      "casual": 3,
+      "alt": [
+        "How did you manage that?",
+        "You really pulled a miracle."
+      ]
+    },
+    {
+      "id": "dp-47",
+      "chapter": "ch05",
+      "text": "I have my ways.",
+      "ja": "私なりのやり方があるのよ（秘密よ）。",
+      "textbook": "I have my own methods for getting things done.",
+      "pronunciationTip": "アイ ハヴ マイ ウェイズ",
+      "nuance": "「どうやって解決したの？」と聞かれたときに、少し余裕とユーモアを込めて返す粋なひとこと。",
+      "casual": 2,
+      "alt": [
+        "Trade secret.",
+        "I know a few people."
+      ]
+    },
+    {
+      "id": "dp-48",
+      "chapter": "ch05",
+      "text": "You've earned my respect.",
+      "ja": "あなたには一目置いているわ。",
+      "textbook": "You have proven yourself worthy of my respect.",
+      "pronunciationTip": "ユーヴ アーンド マイ リスペクト",
+      "nuance": "結果を出した相手に対して、対等なプロとして敬意を伝える重みのある表現。",
+      "casual": 1,
+      "alt": [
+        "You've really proven yourself.",
+        "I have a lot of respect for you."
+      ]
+    },
+    {
+      "id": "dp-49",
+      "chapter": "ch05",
+      "text": "Everything is under control.",
+      "ja": "すべて順調に管理できています。",
+      "textbook": "All tasks are being managed smoothly.",
+      "pronunciationTip": "エヴリシング イズ アンダー コントロウル",
+      "nuance": "トラブルが起きそうな現場でも落ち着いて周囲を安心させる、ビジネス定番の報告表現。",
+      "casual": 2,
+      "alt": [
+        "We've got everything handled.",
+        "No need to worry—it's all set."
+      ]
+    },
+    {
+      "id": "dp-50",
+      "chapter": "ch05",
+      "text": "I actually love this.",
+      "ja": "正直、この仕事が楽しくなってきた。",
+      "textbook": "I have come to genuinely enjoy this work.",
+      "pronunciationTip": "アイ アクチュアリィ ラヴ ディス",
+      "nuance": "最初は苦手だったことに面白さを見出したときの素直な驚き。actually が「意外にも」のニュアンスを添える。",
+      "casual": 3,
+      "alt": [
+        "I'm starting to really enjoy this.",
+        "This is growing on me."
+      ]
+    },
+    {
+      "id": "dp-51",
+      "chapter": "ch06",
+      "text": "I had no choice.",
+      "ja": "仕方なかったのよ（選択肢がなかったの）。",
+      "textbook": "I did not have any other option.",
+      "pronunciationTip": "アイ ハド ノウ チョイス",
+      "nuance": "仕事のためにプライベートを犠牲にしてしまったとき、つい口にしてしまう切実な言い訳。",
+      "casual": 2,
+      "alt": [
+        "My hands were tied.",
+        "What else could I do?"
+      ]
+    },
+    {
+      "id": "dp-52",
+      "chapter": "ch06",
+      "text": "You always have a choice.",
+      "ja": "選択肢はいつだってあるはずだよ。",
+      "textbook": "You are always free to make your own decision.",
+      "pronunciationTip": "ユー オールウェイズ ハヴ ア チョイス",
+      "nuance": "「仕方ない」と言う相手に対して、自分の人生の主導権を手放さないでと気づかせる核心的な一言。",
+      "casual": 2,
+      "alt": [
+        "No one is forcing you.",
+        "You're the one choosing this."
+      ]
+    },
+    {
+      "id": "dp-53",
+      "chapter": "ch06",
+      "text": "I barely recognize you anymore.",
+      "ja": "もう昔の君がどこにいるのか分からないよ。",
+      "textbook": "You have changed so much that I hardly know you.",
+      "pronunciationTip": "アイ ベアリィ レコグナイズ ユー エニモア",
+      "nuance": "環境や仕事に染まって変わってしまった大切な人へ、寂しさと心配を込めて伝える表現。",
+      "casual": 2,
+      "alt": [
+        "You're not the person I knew.",
+        "What happened to you?"
+      ]
+    },
+    {
+      "id": "dp-54",
+      "chapter": "ch06",
+      "text": "Can't you turn off your phone for one night?",
+      "ja": "今夜くらいスマホの電源を切れないの？",
+      "textbook": "Could you please disconnect from work for just one evening?",
+      "pronunciationTip": "キャント ユー ターン オフ ユア フォウン フォー ワン ナイト",
+      "nuance": "プライベートな時間まで仕事に追われている相手への切実な訴え。現代のワークライフバランスそのもの。",
+      "casual": 2,
+      "alt": [
+        "Put your phone away for tonight.",
+        "Can we just unplug for a bit?"
+      ]
+    },
+    {
+      "id": "dp-55",
+      "chapter": "ch06",
+      "text": "I'm sorry I missed it.",
+      "ja": "間に合わなくて（行けなくて）本当にごめん。",
+      "textbook": "I sincerely apologize for not being able to attend.",
+      "pronunciationTip": "アイム ソリィ アイ ミスト イット（missed it がミスティッ）",
+      "nuance": "大事な誕生日や約束をすっぽかしてしまったときの素直なお詫びフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm so sorry I couldn't make it.",
+        "I really wish I could've been there."
+      ]
+    },
+    {
+      "id": "dp-56",
+      "chapter": "ch06",
+      "text": "I'm stretched too thin.",
+      "ja": "あちこち抱えすぎて限界なの。",
+      "textbook": "I have taken on too many responsibilities at once.",
+      "pronunciationTip": "アイム ストレッチト トゥー シン",
+      "nuance": "be stretched too thin は「仕事や予定を詰め込みすぎて余裕がない」を表すネイティブの超定番イディオム。",
+      "casual": 2,
+      "alt": [
+        "I have too much on my plate.",
+        "I'm burning out."
+      ]
+    },
+    {
+      "id": "dp-57",
+      "chapter": "ch06",
+      "text": "Let's take a break.",
+      "ja": "少し距離を置こう（一度立ち止まろう）。",
+      "textbook": "Let us pause and take some time apart.",
+      "pronunciationTip": "レッツ テイク ア ブレイク",
+      "nuance": "恋人同士の「少し距離を置こう」としても、仕事中の「ちょっと休憩しよう」としても文脈次第で広く使える。",
+      "casual": 2,
+      "alt": [
+        "We need some space.",
+        "Let's pause and figure things out."
+      ]
+    },
+    {
+      "id": "dp-58",
+      "chapter": "ch06",
+      "text": "My personal life is falling apart.",
+      "ja": "プライベートがボロボロになってる。",
+      "textbook": "My life outside of work is crumbling.",
+      "pronunciationTip": "マイ パーソナル ライフ イズ フォーリング アパート",
+      "nuance": "fall apart＝崩れ落ちる・ボロボロになる。仕事に没頭するあまり私生活が回らなくなったときのリアルな表現。",
+      "casual": 2,
+      "alt": [
+        "My life outside work is a mess.",
+        "Everything at home is falling apart."
+      ]
+    },
+    {
+      "id": "dp-59",
+      "chapter": "ch06",
+      "text": "You're just making excuses.",
+      "ja": "それはただの言い訳だよ。",
+      "textbook": "You are only offering excuses instead of facing the truth.",
+      "pronunciationTip": "ユア ジャスト メイキング イクスキューシズ",
+      "nuance": "make excuses（言い訳をする）は日常会話の定番。自分自身への戒めとしても使える。",
+      "casual": 2,
+      "alt": [
+        "Stop making excuses.",
+        "You're rationalizing it."
+      ]
+    },
+    {
+      "id": "dp-60",
+      "chapter": "ch06",
+      "text": "I'm trying to figure out what I want.",
+      "ja": "自分が本当に何を望んでいるのか見つけようとしているの。",
+      "textbook": "I am trying to clarify my true goals.",
+      "pronunciationTip": "アイム トライイング トゥ フィギュア アウト ワット アイ ウォント",
+      "nuance": "キャリアや人生の岐路で迷っているときの気持ちを素直に言葉にする定番表現。",
+      "casual": 2,
+      "alt": [
+        "I'm still figuring things out.",
+        "I need to know what really matters to me."
+      ]
+    },
+    {
+      "id": "dp-61",
+      "chapter": "ch07",
+      "text": "I can't believe we're in Paris.",
+      "ja": "私たちがパリにいるなんて信じられない。",
+      "textbook": "It is hard to believe we have actually arrived in Paris.",
+      "pronunciationTip": "アイ キャント ビリーヴ ウィア イン パリス",
+      "nuance": "憧れの舞台や夢の場所にたどり着いたときの高揚感を伝える、旅行でも仕事でも使える表現。",
+      "casual": 2,
+      "alt": [
+        "Pinch me, we're actually here.",
+        "I never imagined I'd be here."
+      ]
+    },
+    {
+      "id": "dp-62",
+      "chapter": "ch07",
+      "text": "This isn't fair to her.",
+      "ja": "彼女に対してフェアじゃないよ。",
+      "textbook": "This situation is unfair to her.",
+      "pronunciationTip": "ディス イズント フェア トゥ ハー",
+      "nuance": "努力してきた同僚が報われない状況に胸を痛め、良心から声を上げるときの表現。",
+      "casual": 2,
+      "alt": [
+        "She didn't deserve that.",
+        "That's not right."
+      ]
+    },
+    {
+      "id": "dp-63",
+      "chapter": "ch07",
+      "text": "You're just like me.",
+      "ja": "あなたも私と同じタイプね。",
+      "textbook": "You and I are very much alike.",
+      "pronunciationTip": "ユア ジャスト ライク ミー",
+      "nuance": "成功のために非情な選択も辞さない自分と相手を重ね合わせる、ハッとさせられる一言。",
+      "casual": 2,
+      "alt": [
+        "We're cut from the same cloth.",
+        "I see a lot of myself in you."
+      ]
+    },
+    {
+      "id": "dp-64",
+      "chapter": "ch07",
+      "text": "I don't want to become that person.",
+      "ja": "私はそういう人間にはなりたくない。",
+      "textbook": "I do not wish to turn into that kind of person.",
+      "pronunciationTip": "アイ ドウント ウォナ ビカム ザット パーソン",
+      "nuance": "成功と引き換えに大切な優しさや誠実さを失いたくない、という自分の軸を確かめるフレーズ。",
+      "casual": 2,
+      "alt": [
+        "That's not who I want to be.",
+        "I refuse to lose myself."
+      ]
+    },
+    {
+      "id": "dp-65",
+      "chapter": "ch07",
+      "text": "Not everyone wants this life.",
+      "ja": "誰もがこんな人生を望んでいるわけじゃないわ。",
+      "textbook": "Not everybody desires this kind of lifestyle.",
+      "pronunciationTip": "ノット エヴリワン ウォンツ ディス ライフ",
+      "nuance": "世間の憧れや華やかな地位が、必ずしも自分にとっての幸せとは限らないと静かに返す一言。",
+      "casual": 2,
+      "alt": [
+        "This isn't what everyone dreams of.",
+        "We want different things out of life."
+      ]
+    },
+    {
+      "id": "dp-66",
+      "chapter": "ch07",
+      "text": "Success isn't everything.",
+      "ja": "成功がすべてじゃない。",
+      "textbook": "Professional success is not the only thing that matters.",
+      "pronunciationTip": "サクセス イズント エヴリシング",
+      "nuance": "キャリアの頂点を目の前にして、本当に守りたいものは何かを思い出す普遍的なフレーズ。",
+      "casual": 2,
+      "alt": [
+        "There's more to life than work.",
+        "Status isn't everything."
+      ]
+    },
+    {
+      "id": "dp-67",
+      "chapter": "ch07",
+      "text": "I have to walk away.",
+      "ja": "ここで身を引かなきゃ（自分の足で立ち去るわ）。",
+      "textbook": "I need to leave this situation behind.",
+      "pronunciationTip": "アイ ハフトゥ ウォーク アウェイ",
+      "nuance": "walk away は「きっぱり立ち去る・手放す」。未練を断ち切って新しい一歩を踏み出す力強い表現。",
+      "casual": 2,
+      "alt": [
+        "It's time for me to leave.",
+        "I'm walking away from this."
+      ]
+    },
+    {
+      "id": "dp-68",
+      "chapter": "ch07",
+      "text": "Let the phone ring.",
+      "ja": "電話は鳴らしたままにしておこう。",
+      "textbook": "Ignore the incoming call and leave it unanswered.",
+      "pronunciationTip": "レット ザ フォウン リング",
+      "nuance": "仕事に縛られ続ける日々から自分を解放する象徴的な一言。日常でも「今は出なくていいよ」に使える。",
+      "casual": 2,
+      "alt": [
+        "Don't pick it up.",
+        "Just let it go to voicemail."
+      ]
+    },
+    {
+      "id": "dp-69",
+      "chapter": "ch07",
+      "text": "It was a tough call.",
+      "ja": "本当に難しい決断だった。",
+      "textbook": "That was a very difficult decision to make.",
+      "pronunciationTip": "イット ワズ ア タフ コール",
+      "nuance": "tough call＝難しい判断・苦渋の決断。ビジネスでも日常でも非常によく使われる自然な表現。",
+      "casual": 2,
+      "alt": [
+        "It wasn't an easy decision.",
+        "That was a hard choice to make."
+      ]
+    },
+    {
+      "id": "dp-70",
+      "chapter": "ch07",
+      "text": "I had to stay true to myself.",
+      "ja": "自分に正直でいたかったの。",
+      "textbook": "I needed to remain faithful to my own values.",
+      "pronunciationTip": "アイ ハド トゥ ステイ トゥルー トゥ マイセルフ",
+      "nuance": "stay true to oneself（自分らしさを貫く）は、転職・人生の選択を語るときに胸を張って使える名表現。",
+      "casual": 2,
+      "alt": [
+        "I couldn't compromise who I am.",
+        "I had to follow my own values."
+      ]
+    },
+    {
+      "id": "dp-71",
+      "chapter": "ch08",
+      "text": "I'm sorry about how I acted.",
+      "ja": "あのときの自分の振る舞い、本当にごめん。",
+      "textbook": "I apologize for the way I behaved.",
+      "pronunciationTip": "アイム ソリィ アバウト ハウ アイ アクティッド",
+      "nuance": "間違いや強がりを素直に認めて謝るときの誠実なフレーズ。人間関係を修復する大切な一言。",
+      "casual": 2,
+      "alt": [
+        "I owe you an apology.",
+        "I didn't handle that well."
+      ]
+    },
+    {
+      "id": "dp-72",
+      "chapter": "ch08",
+      "text": "I learned so much from her.",
+      "ja": "彼女からは本当にたくさんのことを学んだ。",
+      "textbook": "I gained invaluable experience working with her.",
+      "pronunciationTip": "アイ ラーンド ソウ マッチ フロム ハー",
+      "nuance": "厳しかった上司や環境への感謝を、恨みではなく自分の糧として語る大人の振り返り表現。",
+      "casual": 2,
+      "alt": [
+        "She taught me more than I ever expected.",
+        "Working for her made me stronger."
+      ]
+    },
+    {
+      "id": "dp-73",
+      "chapter": "ch08",
+      "text": "You'd be crazy not to hire her.",
+      "ja": "彼女を採用しないなんてどうかしてるわよ。",
+      "textbook": "You would be foolish to pass up the chance to hire her.",
+      "pronunciationTip": "ユード ビー クレイジー ノット トゥ ハイア ハー",
+      "nuance": "最高の推薦文・太鼓判として使える表現。口では厳しくても心では認めていた気持ちが伝わる。",
+      "casual": 2,
+      "alt": [
+        "Hire her immediately.",
+        "You won't find a better candidate."
+      ]
+    },
+    {
+      "id": "dp-74",
+      "chapter": "ch08",
+      "text": "I'm ready for a fresh start.",
+      "ja": "新しいスタートを切る準備ができた。",
+      "textbook": "I am ready to begin a new chapter.",
+      "pronunciationTip": "アイム レディ フォー ア フレッシュ スタート",
+      "nuance": "fresh start＝心機一転・再出発。転職や引っ越し、新年度など前向きな節目にぴったりのフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm ready for a new chapter.",
+        "Time to turn the page."
+      ]
+    },
+    {
+      "id": "dp-75",
+      "chapter": "ch08",
+      "text": "Thank you for everything.",
+      "ja": "これまで本当にありがとうございました。",
+      "textbook": "I sincerely thank you for all your support.",
+      "pronunciationTip": "サンキュー フォー エヴリシング",
+      "nuance": "お世話になった人や職場を離れるときに贈る、シンプルで温かみのある感謝の言葉。",
+      "casual": 2,
+      "alt": [
+        "I really appreciate everything you've done.",
+        "Thanks for all your guidance."
+      ]
+    },
+    {
+      "id": "dp-76",
+      "chapter": "ch08",
+      "text": "I'm proud of how far I've come.",
+      "ja": "ここまで成長できた自分を誇りに思う。",
+      "textbook": "I take pride in the progress I have made.",
+      "pronunciationTip": "アイム プラウド オヴ ハウ ファー アイヴ カム",
+      "nuance": "how far I've come（自分がどれだけ遠くまで来たか＝成長の歩み）を静かに肯定する素敵な表現。",
+      "casual": 2,
+      "alt": [
+        "I've grown so much since day one.",
+        "Look how far I've come."
+      ]
+    },
+    {
+      "id": "dp-77",
+      "chapter": "ch08",
+      "text": "Go get it.",
+      "ja": "さあ、つかみ取りに行きなさい。",
+      "textbook": "Go forward and achieve your goal.",
+      "pronunciationTip": "ゴウ ゲット イット（get it がゲリッに近づく）",
+      "nuance": "新たなステージへ向かう相手や自分の背中をポンと押す、軽快で力強い3語のエール。",
+      "casual": 3,
+      "alt": [
+        "Go for it.",
+        "Make it yours."
+      ]
+    },
+    {
+      "id": "dp-78",
+      "chapter": "ch08",
+      "text": "No regrets.",
+      "ja": "後悔はひとつもない。",
+      "textbook": "I have no regrets about my choices.",
+      "pronunciationTip": "ノウ リグレッツ",
+      "nuance": "全力で走り抜けた経験をまるごと肯定する、潔くてかっこいい2語フレーズ。",
+      "casual": 2,
+      "alt": [
+        "I wouldn't change a thing.",
+        "It was all worth it."
+      ]
+    },
+    {
+      "id": "dp-79",
+      "chapter": "ch08",
+      "text": "I finally know who I am.",
+      "ja": "やっと自分が何者か分かった気がする。",
+      "textbook": "I now have a clear understanding of my own identity.",
+      "pronunciationTip": "アイ ファイナリィ ノウ フー アイ アム",
+      "nuance": "迷いや試練を乗り越えて自分らしい軸を手に入れたときの清々しい実感。",
+      "casual": 2,
+      "alt": [
+        "I feel like myself again.",
+        "I know where I belong now."
+      ]
+    },
+    {
+      "id": "dp-80",
+      "chapter": "ch08",
+      "text": "The best is yet to come.",
+      "ja": "最高の日々はこれから待っている。",
+      "textbook": "Even greater things lie ahead in the future.",
+      "pronunciationTip": "ザ ベスト イズ イェット トゥ カム",
+      "nuance": "未来への希望とワクワクを込めて締めくくる、英語圏で最も愛される前向きなフレーズ。",
+      "casual": 2,
+      "alt": [
+        "I'm excited for what's next.",
+        "My story is just getting started."
+      ]
+    }
+  ]
+}
